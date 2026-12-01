@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-01T04:49:56.783408Z",
+  "last_run": "2026-12-01T05:09:14.826641Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -272582,6 +272582,86 @@
       "source_hash": "sha256:91f61935c111fb3dba43f9481eaa8275e51b60ff275e41578ee5b206f4228882",
       "translated_at": "2026-12-01T04:49:56.783388Z",
       "dest_path": "content/practice/leetcode/37xx/3702.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/37xx/3703.md": {
+      "source_hash": "sha256:5f29e8874de79837c383c595435986726c08af7b8d49b9faec0b803d4c010e31",
+      "translated_at": "2026-12-01T05:05:07.798864Z",
+      "dest_path": "content/practice/leetcode/37xx/3703.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/37xx/3704.md": {
+      "source_hash": "sha256:074d1ef03f7c72f64696e4c5a30684df0d43f292558bd5af283b1b584d67442e",
+      "translated_at": "2026-12-01T05:05:43.402596Z",
+      "dest_path": "content/practice/leetcode/37xx/3704.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/37xx/3705.md": {
+      "source_hash": "sha256:fca3a007da6d29e287df6d75dc969c6bf1607dcdb7cf7ef8b0d2606731eb31f1",
+      "translated_at": "2026-12-01T05:05:53.248625Z",
+      "dest_path": "content/practice/leetcode/37xx/3705.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/37xx/3706.md": {
+      "source_hash": "sha256:40125c9c2e2e95196f6aba242596980a82c5b9313f7a8c8226224548172fdf72",
+      "translated_at": "2026-12-01T05:06:39.884561Z",
+      "dest_path": "content/practice/leetcode/37xx/3706.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/37xx/3707.md": {
+      "source_hash": "sha256:86b9728291ee3ff564e25e0bb9a44a2662b4efc3d60792c63eb94cc4bd06c68e",
+      "translated_at": "2026-12-01T05:06:59.702891Z",
+      "dest_path": "content/practice/leetcode/37xx/3707.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/37xx/3708.md": {
+      "source_hash": "sha256:85a38a26de989cebba3bbcaaaf607d533279c0e77661943b2504e59dbdb08b0e",
+      "translated_at": "2026-12-01T05:07:38.063784Z",
+      "dest_path": "content/practice/leetcode/37xx/3708.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/37xx/3709.md": {
+      "source_hash": "sha256:6acaf0dfbb7d7beb0b153a71e711eca5bcca2114c02d1654ebbdd20ea0a3c3b8",
+      "translated_at": "2026-12-01T05:08:00.071001Z",
+      "dest_path": "content/practice/leetcode/37xx/3709.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/37xx/3710.md": {
+      "source_hash": "sha256:955397086a78a9b3421c813991be9ecbb7fb48115797819f5410457fc89aa76e",
+      "translated_at": "2026-12-01T05:08:10.359845Z",
+      "dest_path": "content/practice/leetcode/37xx/3710.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/37xx/3711.md": {
+      "source_hash": "sha256:d10f402f06fcf0cd26f9df1e2ee64a05fb89d8d442ba293739f893718fa0bf92",
+      "translated_at": "2026-12-01T05:08:28.574689Z",
+      "dest_path": "content/practice/leetcode/37xx/3711.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/37xx/3712.md": {
+      "source_hash": "sha256:ef524f292d0ce58970bd6f735bfdb251554adf6f0f6209fd42ecad4fad1ea58d",
+      "translated_at": "2026-12-01T05:09:14.826619Z",
+      "dest_path": "content/practice/leetcode/37xx/3712.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
