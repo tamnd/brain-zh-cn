@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-04T01:19:50.866061Z",
+  "last_run": "2026-12-04T01:53:28.723184Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -283222,6 +283222,86 @@
       "source_hash": "sha256:a6599212751af4aa3947ee0c3ea8b97bf2d29b2460f618f5ed3c61975b825a6d",
       "translated_at": "2026-12-04T01:19:50.866032Z",
       "dest_path": "content/practice/leetcode/old/10/1097.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/old/10/1098.md": {
+      "source_hash": "sha256:25329c8e46de48929cd001a44adf36359ee758a862e4ad9e52606e0ff501699b",
+      "translated_at": "2026-12-04T01:44:06.814640Z",
+      "dest_path": "content/practice/leetcode/old/10/1098.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/old/10/1099.md": {
+      "source_hash": "sha256:63e62cf15042ebd154d546d49c1c571684d419038b15b4bf7708d73c6d47f57d",
+      "translated_at": "2026-12-04T01:44:24.189419Z",
+      "dest_path": "content/practice/leetcode/old/10/1099.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/leetcode/old/10/1100.md": {
+      "source_hash": "sha256:7539c0dd72bf98b72ed185fed77933b408bae114851c4df4f41de5105eb9f704",
+      "translated_at": "2026-12-04T01:44:38.802661Z",
+      "dest_path": "content/practice/leetcode/old/10/1100.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/imo/1959/1.md": {
+      "source_hash": "sha256:4af71a48b22502c101bcabbf3d08a862ef19b616c85da5314f45d4973293f560",
+      "translated_at": "2026-12-04T01:45:45.898509Z",
+      "dest_path": "content/practice/maths/imo/1959/1.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/imo/1959/2.md": {
+      "source_hash": "sha256:6dc102095aecb101487571b4b4f71017e83fb87e219433a68d01672b5b02d24f",
+      "translated_at": "2026-12-04T01:46:52.683512Z",
+      "dest_path": "content/practice/maths/imo/1959/2.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/imo/1959/3.md": {
+      "source_hash": "sha256:5b4ad551a6d6e36b890f8097029b7237694cc37228e76b39fba1b7740359146c",
+      "translated_at": "2026-12-04T01:47:49.856148Z",
+      "dest_path": "content/practice/maths/imo/1959/3.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/imo/1959/4.md": {
+      "source_hash": "sha256:477e2fe289bff72f0d392c50d1df34e063a4704ed46a0c816e03f4ce52eab07d",
+      "translated_at": "2026-12-04T01:48:53.867081Z",
+      "dest_path": "content/practice/maths/imo/1959/4.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/imo/1959/5.md": {
+      "source_hash": "sha256:12fb3ac72c977461f2f3a52f6a78497c4fb3cea88a72cf2509c4623ab8af75f5",
+      "translated_at": "2026-12-04T01:50:27.194882Z",
+      "dest_path": "content/practice/maths/imo/1959/5.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/imo/1959/6.md": {
+      "source_hash": "sha256:ce17a42130e52d6ae0a1697cd383d01860c832dfae2eeddb087c8b62cac98de0",
+      "translated_at": "2026-12-04T01:52:00.973741Z",
+      "dest_path": "content/practice/maths/imo/1959/6.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/imo/1960/1.md": {
+      "source_hash": "sha256:068a9716c15fe6450227b1fa33ff3bc3cae5b4c3951b5ee5feab02301e51ea73",
+      "translated_at": "2026-12-04T01:53:28.723156Z",
+      "dest_path": "content/practice/maths/imo/1960/1.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
