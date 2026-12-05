@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-05T09:02:31.785311Z",
+  "last_run": "2026-12-05T09:32:07.670818Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -287382,6 +287382,86 @@
       "source_hash": "sha256:dabb7a02c97d3eed6cc3dd261041e10ea9b82ee9a251e531b48481cfb9c1eff2",
       "translated_at": "2026-12-05T09:02:31.785281Z",
       "dest_path": "content/practice/maths/imo/shortlist/2011/A1.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/imo/shortlist/2011/A2.md": {
+      "source_hash": "sha256:e16a093184e656d1b01d444cf8bd90d6f1829cb488d7e25251dffa94c45c3bf4",
+      "translated_at": "2026-12-05T09:31:35.756682Z",
+      "dest_path": "content/practice/maths/imo/shortlist/2011/A2.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/imo/shortlist/2011/A3.md": {
+      "source_hash": "sha256:fdcf5054e1bc28224778d9edf97eeb601ed8d584ffa6ef9f0949c9d6347cc220",
+      "translated_at": "2026-12-05T09:31:39.312661Z",
+      "dest_path": "content/practice/maths/imo/shortlist/2011/A3.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/imo/shortlist/2011/A4.md": {
+      "source_hash": "sha256:842e1c7068a76cb3de0b37eb32aedda65859b6b1997c5821de137a862ce34149",
+      "translated_at": "2026-12-05T09:31:42.485782Z",
+      "dest_path": "content/practice/maths/imo/shortlist/2011/A4.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/imo/shortlist/2011/A5.md": {
+      "source_hash": "sha256:80c52ee5a3c97a50123d512b37736ffac8005b636bb5363210efb420f799096b",
+      "translated_at": "2026-12-05T09:31:45.663886Z",
+      "dest_path": "content/practice/maths/imo/shortlist/2011/A5.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/imo/shortlist/2011/A6.md": {
+      "source_hash": "sha256:f8297243f48f0f5862e1f31b91dab5a84bc1af8082ff2f4a4bc0651694b6ac7c",
+      "translated_at": "2026-12-05T09:31:49.642630Z",
+      "dest_path": "content/practice/maths/imo/shortlist/2011/A6.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/imo/shortlist/2011/A7.md": {
+      "source_hash": "sha256:8dc7dd8cae2ef8585c025f0c7a14c6b851978de4f47e9f78ab5c877b19abc098",
+      "translated_at": "2026-12-05T09:31:51.979008Z",
+      "dest_path": "content/practice/maths/imo/shortlist/2011/A7.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/imo/shortlist/2011/C1.md": {
+      "source_hash": "sha256:71307953358b75243555ae825d704a609f633c50cf4c9eeffb02f28bea50c419",
+      "translated_at": "2026-12-05T09:31:56.232033Z",
+      "dest_path": "content/practice/maths/imo/shortlist/2011/C1.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/imo/shortlist/2011/C2.md": {
+      "source_hash": "sha256:af63161cc3e0ee6e273994bcd87fcf9ccb23a12b09e6f86fe5b5b7b504fe6607",
+      "translated_at": "2026-12-05T09:31:59.518728Z",
+      "dest_path": "content/practice/maths/imo/shortlist/2011/C2.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/imo/shortlist/2011/C3.md": {
+      "source_hash": "sha256:75eb7b1a56cb4e43670d5ec6304f230c87d89a6ca81b272ccf48e59b89eb907e",
+      "translated_at": "2026-12-05T09:32:04.315361Z",
+      "dest_path": "content/practice/maths/imo/shortlist/2011/C3.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/imo/shortlist/2011/C4.md": {
+      "source_hash": "sha256:a9721c56388bbd5ace48003b49eb35a3c19a5bc1aa27bf4b2e78014b11926523",
+      "translated_at": "2026-12-05T09:32:07.670797Z",
+      "dest_path": "content/practice/maths/imo/shortlist/2011/C4.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
