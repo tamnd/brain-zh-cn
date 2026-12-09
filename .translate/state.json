@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-06T07:32:08.385879Z",
+  "last_run": "2026-12-09T13:34:35.513583Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -290798,6 +290798,62 @@
       "source_hash": "sha256:8f6dc3ff1761f10b9b06c0990d29967af916c333859da829df0055651ecefefc",
       "translated_at": "2026-12-06T07:32:08.385845Z",
       "dest_path": "content/practice/maths/imo/shortlist/2024/N7.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1966/BUL12.md": {
+      "source_hash": "sha256:7e0ae15bebecb6a66c9da46d0c1cdc322e74870ea627a55b8a58be0d384e4532",
+      "translated_at": "2026-12-09T13:34:23.462549Z",
+      "dest_path": "content/practice/maths/longlist/1966/BUL12.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1966/BUL21.md": {
+      "source_hash": "sha256:23a6c4cc2efeb86411c2b49c058c0a522b8ae1246d491227aa44c1dc8dfbce81",
+      "translated_at": "2026-12-09T13:34:24.801962Z",
+      "dest_path": "content/practice/maths/longlist/1966/BUL21.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1966/BUL22.md": {
+      "source_hash": "sha256:e660f6786500c99ae99fba3c1531b61f1396807a717eef192d0581ccd4d67b8b",
+      "translated_at": "2026-12-09T13:34:26.315257Z",
+      "dest_path": "content/practice/maths/longlist/1966/BUL22.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1966/BUL23.md": {
+      "source_hash": "sha256:b164b650256e199738e1298eb66a3f2a62815f51bf373fd95ef06f9557ad6770",
+      "translated_at": "2026-12-09T13:34:29.542398Z",
+      "dest_path": "content/practice/maths/longlist/1966/BUL23.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1966/BUL3.md": {
+      "source_hash": "sha256:05a8889659fc8d2c093ad5afe8fe91f77fd76879eff57c7939370958c130b7f9",
+      "translated_at": "2026-12-09T13:34:30.837971Z",
+      "dest_path": "content/practice/maths/longlist/1966/BUL3.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1966/BUL32.md": {
+      "source_hash": "sha256:76497f658b9c0b4ab9e58149de6c71c879b6fa1f18bf651fb4f70e7172b30882",
+      "translated_at": "2026-12-09T13:34:33.897735Z",
+      "dest_path": "content/practice/maths/longlist/1966/BUL32.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1966/BUL33.md": {
+      "source_hash": "sha256:cf29df6a63403671da3aa1cca7af60e764ebb4b4b025685943125483c7d068f9",
+      "translated_at": "2026-12-09T13:34:35.513561Z",
+      "dest_path": "content/practice/maths/longlist/1966/BUL33.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
