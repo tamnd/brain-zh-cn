@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-11T14:03:09.002489Z",
+  "last_run": "2026-12-11T14:35:53.057257Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -298614,6 +298614,86 @@
       "source_hash": "sha256:865615fb5399b8aad87097e0ee5df0e48dc360d08628a5b937d2eee9ecd60b27",
       "translated_at": "2026-12-11T14:03:09.002464Z",
       "dest_path": "content/practice/maths/longlist/1989/USA103.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1989/USA104.md": {
+      "source_hash": "sha256:8c203cc24a9b81a43441cd8090f1bcdc9c06e2b9437b202009e45b64d053c8fb",
+      "translated_at": "2026-12-11T14:35:17.410855Z",
+      "dest_path": "content/practice/maths/longlist/1989/USA104.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1989/USA106.md": {
+      "source_hash": "sha256:921d7fcc0bf09ec2af232dcd5c54dbf72e5d3bcb3eaf5e3ecf90dd2d131f064f",
+      "translated_at": "2026-12-11T14:35:29.850973Z",
+      "dest_path": "content/practice/maths/longlist/1989/USA106.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1989/VIE107.md": {
+      "source_hash": "sha256:19ea02bf278ed181865e1d866e7cdead675ae7f0610f48f94d684fcb5d9e4650",
+      "translated_at": "2026-12-11T14:35:33.209446Z",
+      "dest_path": "content/practice/maths/longlist/1989/VIE107.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1989/VIE108.md": {
+      "source_hash": "sha256:a997b5bb1167f19c97b0f1e8e30a33f178e6a0c8e82d150127035f78f7668a5c",
+      "translated_at": "2026-12-11T14:35:37.519150Z",
+      "dest_path": "content/practice/maths/longlist/1989/VIE108.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1989/VIE109.md": {
+      "source_hash": "sha256:81c46ce40def0d176316c6d6c30336559820ae815bf33e0dcccd6bec6f1bd331",
+      "translated_at": "2026-12-11T14:35:39.144769Z",
+      "dest_path": "content/practice/maths/longlist/1989/VIE109.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1989/VIE110.md": {
+      "source_hash": "sha256:d744435d88d8cd5018a755250f14f37c0593465d1d8333b0e51a35216761cf1b",
+      "translated_at": "2026-12-11T14:35:42.460906Z",
+      "dest_path": "content/practice/maths/longlist/1989/VIE110.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1989/VIE111.md": {
+      "source_hash": "sha256:49acada14744ce27fbe0bcd30d6ea4ce2eb9bac821b400a51491bea77e5204f3",
+      "translated_at": "2026-12-11T14:35:45.466748Z",
+      "dest_path": "content/practice/maths/longlist/1989/VIE111.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1992/AUS1.md": {
+      "source_hash": "sha256:47e5a15718c7243cdd55ae50ff67457441dac329e205fbaa7389aa51bea8819c",
+      "translated_at": "2026-12-11T14:35:47.813968Z",
+      "dest_path": "content/practice/maths/longlist/1992/AUS1.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1992/AUS3.md": {
+      "source_hash": "sha256:ccb4b23de0d9f563454581eb11fb4caf9f6a1e0115df7256c8e63572b4bdba6d",
+      "translated_at": "2026-12-11T14:35:50.718796Z",
+      "dest_path": "content/practice/maths/longlist/1992/AUS3.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/longlist/1992/CAN4.md": {
+      "source_hash": "sha256:3a3df730190878120c8601f2f8e83520b134a54c11b1a933a8c1dd935e0ee0b0",
+      "translated_at": "2026-12-11T14:35:53.057233Z",
+      "dest_path": "content/practice/maths/longlist/1992/CAN4.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
