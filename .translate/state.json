@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-12T20:02:31.839774Z",
+  "last_run": "2026-12-12T20:32:46.626025Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -303414,6 +303414,86 @@
       "source_hash": "sha256:976ebc078348a344604414a1dbecbba7a80b2ec1e868dd3aa71692cb50930063",
       "translated_at": "2026-12-12T20:02:31.839745Z",
       "dest_path": "content/practice/maths/shortlist/1995/A2.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1995/A3.md": {
+      "source_hash": "sha256:62353e4cfd1c866853b2e3653a96a4d8812f824f065251eaae1abed5d52e95ba",
+      "translated_at": "2026-12-12T20:32:14.806264Z",
+      "dest_path": "content/practice/maths/shortlist/1995/A3.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1995/A4.md": {
+      "source_hash": "sha256:65ced11f136e1415938d3f55455505e71ce2f2c61462226ddae49b9da4f8436b",
+      "translated_at": "2026-12-12T20:32:17.861922Z",
+      "dest_path": "content/practice/maths/shortlist/1995/A4.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1995/A5.md": {
+      "source_hash": "sha256:9ec822ac4cc91d42f6036412c461ec40f197c6f3da01a029efdb86b5ca249463",
+      "translated_at": "2026-12-12T20:32:21.053798Z",
+      "dest_path": "content/practice/maths/shortlist/1995/A5.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1995/A6.md": {
+      "source_hash": "sha256:e8c6f1dfe1cc1962cdde00cf7d710954a3501812f1ad0c157d6af1aa246108a7",
+      "translated_at": "2026-12-12T20:32:28.936410Z",
+      "dest_path": "content/practice/maths/shortlist/1995/A6.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1995/G1.md": {
+      "source_hash": "sha256:579f3214265d3b21185819ff9056511b926aa381f33b1fcb160e45b5cacbfef8",
+      "translated_at": "2026-12-12T20:32:33.388324Z",
+      "dest_path": "content/practice/maths/shortlist/1995/G1.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1995/G2.md": {
+      "source_hash": "sha256:06d50e9e2c696a3403d776bf43cef0a727a60c31736c3aefc7922fba1edc1d6c",
+      "translated_at": "2026-12-12T20:32:36.118265Z",
+      "dest_path": "content/practice/maths/shortlist/1995/G2.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1995/G3.md": {
+      "source_hash": "sha256:697f022d05fdf6cd7054cd34a280d7dcf70d6bdf722891f47febe1b3087f889e",
+      "translated_at": "2026-12-12T20:32:39.285230Z",
+      "dest_path": "content/practice/maths/shortlist/1995/G3.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1995/G4.md": {
+      "source_hash": "sha256:6498b83697679c54472a58aa6b9b074f7ae57b9c33d522ae28d8e6ef5491cc51",
+      "translated_at": "2026-12-12T20:32:41.093280Z",
+      "dest_path": "content/practice/maths/shortlist/1995/G4.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1995/G5.md": {
+      "source_hash": "sha256:9c0fd54eda9270fa694cdba608d14ba51c07d6f34cb4b4c8184fa5abb25d7980",
+      "translated_at": "2026-12-12T20:32:43.083792Z",
+      "dest_path": "content/practice/maths/shortlist/1995/G5.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/1995/G6.md": {
+      "source_hash": "sha256:d9006695c08c84dedc8b291c8180eb27efdc0df6f484e8bc647f78f3636b1dac",
+      "translated_at": "2026-12-12T20:32:46.625996Z",
+      "dest_path": "content/practice/maths/shortlist/1995/G6.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
