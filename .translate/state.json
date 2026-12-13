@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-13T07:33:19.951287Z",
+  "last_run": "2026-12-13T08:03:58.611275Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -305254,6 +305254,86 @@
       "source_hash": "sha256:25f26ae91cd64a1027036ee6a11c53405e3c3b2e385bf1009c6c5d972c63d43a",
       "translated_at": "2026-12-13T07:33:19.951254Z",
       "dest_path": "content/practice/maths/shortlist/2003/G5.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/2003/G6.md": {
+      "source_hash": "sha256:fec04e5ef05dff2af81fa6836a30eb77f5a8197b5fd3e86675dd7770073c58d5",
+      "translated_at": "2026-12-13T08:03:33.670578Z",
+      "dest_path": "content/practice/maths/shortlist/2003/G6.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/2003/G7.md": {
+      "source_hash": "sha256:b6be1d07106207f498dd5b68fc98be0dcf2a75cc5e081c8602b92cecf23d92c0",
+      "translated_at": "2026-12-13T08:03:37.601848Z",
+      "dest_path": "content/practice/maths/shortlist/2003/G7.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/2003/N1.md": {
+      "source_hash": "sha256:d7a81a3899aa11a4112ed3191dc2fc0e637a97f21b44643f6818bd10c0d8f0c5",
+      "translated_at": "2026-12-13T08:03:39.632625Z",
+      "dest_path": "content/practice/maths/shortlist/2003/N1.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/2003/N2.md": {
+      "source_hash": "sha256:c553fa984393b23a66a788493e219aec698b54de9da1cf57a6f56b1a2a93aa8b",
+      "translated_at": "2026-12-13T08:03:42.358806Z",
+      "dest_path": "content/practice/maths/shortlist/2003/N2.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/2003/N3.md": {
+      "source_hash": "sha256:7cdecc463965f5e3c787c26cbac7b760e11b0c62cc314429131f5084abb74f30",
+      "translated_at": "2026-12-13T08:03:45.366357Z",
+      "dest_path": "content/practice/maths/shortlist/2003/N3.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/2003/N4.md": {
+      "source_hash": "sha256:80fe84c679c72448021d779b86ef90db2c3b3047f03e1baac12ce39cad5dd281",
+      "translated_at": "2026-12-13T08:03:48.009734Z",
+      "dest_path": "content/practice/maths/shortlist/2003/N4.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/2003/N5.md": {
+      "source_hash": "sha256:3f428b6e2c514400ff8e45c0f769ed00441c724c365240e7461b788d4b1ab9d9",
+      "translated_at": "2026-12-13T08:03:50.537819Z",
+      "dest_path": "content/practice/maths/shortlist/2003/N5.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/2003/N6.md": {
+      "source_hash": "sha256:e8996954153b1402b31b3e8fd9feb15cdb9380a1d452eff0862bae911c018e2f",
+      "translated_at": "2026-12-13T08:03:53.246814Z",
+      "dest_path": "content/practice/maths/shortlist/2003/N6.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/2003/N7.md": {
+      "source_hash": "sha256:2a37e9fc0368b4efe5983eb7ff1d0fa6cc370dc876d4e089b606287e3d3973ed",
+      "translated_at": "2026-12-13T08:03:54.839191Z",
+      "dest_path": "content/practice/maths/shortlist/2003/N7.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/shortlist/2003/N8.md": {
+      "source_hash": "sha256:99ce61255f0db4da6512897c3166ab20ef43f25e316d5203d6b664e6bbf9b44f",
+      "translated_at": "2026-12-13T08:03:58.611246Z",
+      "dest_path": "content/practice/maths/shortlist/2003/N8.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
