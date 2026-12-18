@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-18T15:37:13.581467Z",
+  "last_run": "2026-12-18T16:08:01.897616Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -319814,6 +319814,86 @@
       "source_hash": "sha256:7ce435c102bf954caf4425699788a2cac11148fbae8a15cfee7927b217408775",
       "translated_at": "2026-12-18T15:37:13.581438Z",
       "dest_path": "content/practice/maths/taocp/vol2/4.7/19.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol2/4.7/20.md": {
+      "source_hash": "sha256:e0dafdf5f4b9bc130fca1963d7c7a1d0517237a8d1bbfb94a72e2344016c4153",
+      "translated_at": "2026-12-18T16:02:36.331562Z",
+      "dest_path": "content/practice/maths/taocp/vol2/4.7/20.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol2/4.7/21.md": {
+      "source_hash": "sha256:b81c26233d31e2f2fc1e696e6d28ec824dc3fdf8a401b713ea1dd16efeb54288",
+      "translated_at": "2026-12-18T16:03:10.531691Z",
+      "dest_path": "content/practice/maths/taocp/vol2/4.7/21.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol2/4.7/22.md": {
+      "source_hash": "sha256:71dd76e0be77cc544f469e415a39215ef0aac6ca2723297b7a63efd57f30634e",
+      "translated_at": "2026-12-18T16:03:59.988781Z",
+      "dest_path": "content/practice/maths/taocp/vol2/4.7/22.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol2/4.7/23.md": {
+      "source_hash": "sha256:6a0a26609461ec72e4c8acea150ed7cb9b6520ca8a5b77c7b29111bd6f5cd4b5",
+      "translated_at": "2026-12-18T16:04:46.581533Z",
+      "dest_path": "content/practice/maths/taocp/vol2/4.7/23.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol2/4.7/24.md": {
+      "source_hash": "sha256:874afd87b56e8ffa160c1c18328e159d521a940907a9f40476a7eb57e97010e2",
+      "translated_at": "2026-12-18T16:05:31.567690Z",
+      "dest_path": "content/practice/maths/taocp/vol2/4.7/24.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol2/4.7/25.md": {
+      "source_hash": "sha256:b1d5e5207a23f7911c22baeda3f386f4a481d22f893f1fc53cf040b06e59d92f",
+      "translated_at": "2026-12-18T16:05:59.893740Z",
+      "dest_path": "content/practice/maths/taocp/vol2/4.7/25.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol2/4.7/26.md": {
+      "source_hash": "sha256:163bd8d97beceb1274e23031d1866c954da51402a3a0a23ecfc58fe138bbfb9c",
+      "translated_at": "2026-12-18T16:06:14.828058Z",
+      "dest_path": "content/practice/maths/taocp/vol2/4.7/26.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol2/4.7/27.md": {
+      "source_hash": "sha256:6dc40f194852d7a25e9e6d69b77be263ba34f7087bba056080e9d815c8273d0d",
+      "translated_at": "2026-12-18T16:06:42.324131Z",
+      "dest_path": "content/practice/maths/taocp/vol2/4.7/27.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol2/4.7/28.md": {
+      "source_hash": "sha256:026fed1ab607ba0836ed435ab2d087f563f2e9a49c6ecb4e18b248ae795d7fc6",
+      "translated_at": "2026-12-18T16:07:21.936016Z",
+      "dest_path": "content/practice/maths/taocp/vol2/4.7/28.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol3/5.1.1/01.md": {
+      "source_hash": "sha256:03a38d3cade8b45aec603d24a1e158774deac8f1c9429b765d38259bf73b5d20",
+      "translated_at": "2026-12-18T16:08:01.897590Z",
+      "dest_path": "content/practice/maths/taocp/vol3/5.1.1/01.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
