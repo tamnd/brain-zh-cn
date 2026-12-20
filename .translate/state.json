@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-20T05:43:59.626663Z",
+  "last_run": "2026-12-20T06:08:15.940514Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -325014,6 +325014,86 @@
       "source_hash": "sha256:1a2d898731ad49d1cf94eceed5795421782fbc6f4bb9111bd3cdc23a00c03401",
       "translated_at": "2026-12-20T05:43:59.626630Z",
       "dest_path": "content/practice/maths/taocp/vol3/5/08.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol3/5/09.md": {
+      "source_hash": "sha256:1ff5866a5d65a19add05953b783ecbed37ef6506e5452c14ea8e1542420586d4",
+      "translated_at": "2026-12-20T06:03:28.348280Z",
+      "dest_path": "content/practice/maths/taocp/vol3/5/09.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol3/5/10.md": {
+      "source_hash": "sha256:ffb900a046589ee71ee0a6dfca5ece0110aa29bf3c66cbd312cf03d7f59689f6",
+      "translated_at": "2026-12-20T06:04:03.556600Z",
+      "dest_path": "content/practice/maths/taocp/vol3/5/10.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol3/5/11.md": {
+      "source_hash": "sha256:f8abc0d3f8d178fa1973eed636fcba78a8b7738dd414cdde787d7e52fa4d56e0",
+      "translated_at": "2026-12-20T06:04:51.442647Z",
+      "dest_path": "content/practice/maths/taocp/vol3/5/11.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol3/5/12.md": {
+      "source_hash": "sha256:36033693812af0512eb0568bfc62506ad2105bc6fbb8f8b6413ce7ceeead69f3",
+      "translated_at": "2026-12-20T06:05:35.287366Z",
+      "dest_path": "content/practice/maths/taocp/vol3/5/12.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol3/5/13.md": {
+      "source_hash": "sha256:ec5d851ce727134344ac2f61e17c27aff597e7ee72537e5520ad7a878853521f",
+      "translated_at": "2026-12-20T06:06:03.042914Z",
+      "dest_path": "content/practice/maths/taocp/vol3/5/13.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol3/5/14.md": {
+      "source_hash": "sha256:bb524267d574fba5fdba41337008a8cd9916650ca4634d690efde2601cb846a3",
+      "translated_at": "2026-12-20T06:06:34.905876Z",
+      "dest_path": "content/practice/maths/taocp/vol3/5/14.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol3/5/15.md": {
+      "source_hash": "sha256:358d202042ed9e9977a4742d13bbc8f4dedc32a70bec7dc19b839d63d9fa5115",
+      "translated_at": "2026-12-20T06:06:55.307778Z",
+      "dest_path": "content/practice/maths/taocp/vol3/5/15.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol3/5/16.md": {
+      "source_hash": "sha256:2f9cfe46b914ab5a98baf12b4d78096fe1db5b79490a45277b5b06581b970f95",
+      "translated_at": "2026-12-20T06:07:20.437524Z",
+      "dest_path": "content/practice/maths/taocp/vol3/5/16.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol3/5/17.md": {
+      "source_hash": "sha256:69459a52bd3298f89f0d71c2424d7c28ff16fc3a19486c9496634c60ca52255f",
+      "translated_at": "2026-12-20T06:07:51.562203Z",
+      "dest_path": "content/practice/maths/taocp/vol3/5/17.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol3/5/18.md": {
+      "source_hash": "sha256:61c1ccc29c3b4351e0e183dda7050239461d1281f5b15533a09f5858f19ae92b",
+      "translated_at": "2026-12-20T06:08:15.940487Z",
+      "dest_path": "content/practice/maths/taocp/vol3/5/18.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
