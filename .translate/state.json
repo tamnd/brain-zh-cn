@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-25T08:32:56.531447Z",
+  "last_run": "2026-12-25T09:03:07.087981Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -344454,6 +344454,86 @@
       "source_hash": "sha256:d33644b4307c264515ed6ed88f7296c6b44fa9f203f420b297db6d2c1721780a",
       "translated_at": "2026-12-25T08:32:56.531418Z",
       "dest_path": "content/practice/maths/taocp/vol4/7.2.2.2/415.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol4/7.2.2.2/416.md": {
+      "source_hash": "sha256:332737aac964aba3401c3b7a105fd2c30daf1ef6a568922f8eddb0481fc437d0",
+      "translated_at": "2026-12-25T09:02:37.357425Z",
+      "dest_path": "content/practice/maths/taocp/vol4/7.2.2.2/416.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol4/7.2.2.2/417.md": {
+      "source_hash": "sha256:4b1da3e3505428e653781667b96a532721b56492d51f2a57d987543af5483542",
+      "translated_at": "2026-12-25T09:02:39.833604Z",
+      "dest_path": "content/practice/maths/taocp/vol4/7.2.2.2/417.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol4/7.2.2.2/418.md": {
+      "source_hash": "sha256:87ed173e117f6ae83b961295265815ee0c9583b1bb502140361bcd0443f0a80f",
+      "translated_at": "2026-12-25T09:02:44.271176Z",
+      "dest_path": "content/practice/maths/taocp/vol4/7.2.2.2/418.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol4/7.2.2.2/419.md": {
+      "source_hash": "sha256:907d8294d910781e44088533943ee2f54c79f925d4ec8b1564f05938a36a5c33",
+      "translated_at": "2026-12-25T09:02:47.243065Z",
+      "dest_path": "content/practice/maths/taocp/vol4/7.2.2.2/419.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol4/7.2.2.2/42.md": {
+      "source_hash": "sha256:f4e155dbe530c4edfa654fa83f967f179b48af823d414e36446927e00886ae9f",
+      "translated_at": "2026-12-25T09:02:50.290291Z",
+      "dest_path": "content/practice/maths/taocp/vol4/7.2.2.2/42.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol4/7.2.2.2/420.md": {
+      "source_hash": "sha256:21d4720a184687fe531f019f825260b8d30fcec79276ac905b0bbe0a4ac55455",
+      "translated_at": "2026-12-25T09:02:53.074445Z",
+      "dest_path": "content/practice/maths/taocp/vol4/7.2.2.2/420.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol4/7.2.2.2/421.md": {
+      "source_hash": "sha256:265f416fe33dc85fb47446ade13ef8b68a96983e8c14f0653f13286709ceeea2",
+      "translated_at": "2026-12-25T09:02:56.080466Z",
+      "dest_path": "content/practice/maths/taocp/vol4/7.2.2.2/421.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol4/7.2.2.2/422.md": {
+      "source_hash": "sha256:590a3ebe60ff9f46bf045639062e383b23791a63570a739171bbaa9397c87578",
+      "translated_at": "2026-12-25T09:02:59.669038Z",
+      "dest_path": "content/practice/maths/taocp/vol4/7.2.2.2/422.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol4/7.2.2.2/423.md": {
+      "source_hash": "sha256:e23a7d0228199df370bd8f36f589ae37d1063f7210e0f2ff030bfac51a142d50",
+      "translated_at": "2026-12-25T09:03:04.078993Z",
+      "dest_path": "content/practice/maths/taocp/vol4/7.2.2.2/423.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol4/7.2.2.2/424.md": {
+      "source_hash": "sha256:b961719f70f7d094b5a04a960babb6c84081b435434a7a94924c9455842abbba",
+      "translated_at": "2026-12-25T09:03:07.087956Z",
+      "dest_path": "content/practice/maths/taocp/vol4/7.2.2.2/424.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
