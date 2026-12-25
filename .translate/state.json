@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-25T20:39:46.455745Z",
+  "last_run": "2026-12-25T21:10:51.661345Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -346374,6 +346374,86 @@
       "source_hash": "sha256:b1f1fb9d9d390f43c5c3c26613ce23abeb7dfcae22ef1e023881655f6ff149c0",
       "translated_at": "2026-12-25T20:39:46.455719Z",
       "dest_path": "content/practice/maths/taocp/vol4/7.2.2/71.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol4/7.2.2/72.md": {
+      "source_hash": "sha256:6d28c7971a37c9a361f4dec4d12c5a6e1b4abfe957d2d9467f10afc80b86bcae",
+      "translated_at": "2026-12-25T21:02:30.511498Z",
+      "dest_path": "content/practice/maths/taocp/vol4/7.2.2/72.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol4/7.2.2/73.md": {
+      "source_hash": "sha256:3449a20f6937a5fb0ae513c6326730609e62876fbcf47f147471957075a3730e",
+      "translated_at": "2026-12-25T21:02:41.353827Z",
+      "dest_path": "content/practice/maths/taocp/vol4/7.2.2/73.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol4/7.2.2/74.md": {
+      "source_hash": "sha256:86d16caa7a0fbab0d62d961023f66dcbfd941d3bcd3d3c73bc522600d3692e29",
+      "translated_at": "2026-12-25T21:02:54.075856Z",
+      "dest_path": "content/practice/maths/taocp/vol4/7.2.2/74.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol4/7.2.2/75.md": {
+      "source_hash": "sha256:b9709a8b5a460f9d22e9c2c80e0e57b4bdbd1eb36266ddb87ba46ed980572ab8",
+      "translated_at": "2026-12-25T21:03:12.616129Z",
+      "dest_path": "content/practice/maths/taocp/vol4/7.2.2/75.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol4/7.2.2/76.md": {
+      "source_hash": "sha256:f3a43f984011d3eb1b6a7a9fdeea286bf545d8e94a60e20d34b6f7ca2c20a2a8",
+      "translated_at": "2026-12-25T21:03:43.570350Z",
+      "dest_path": "content/practice/maths/taocp/vol4/7.2.2/76.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol4/7.2.2/77.md": {
+      "source_hash": "sha256:1cde0a396ed2ceb7e0a1fc0642ce3b7a86183b754fa683951c622e805e03acbf",
+      "translated_at": "2026-12-25T21:10:05.780063Z",
+      "dest_path": "content/practice/maths/taocp/vol4/7.2.2/77.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol4/7.2.2/78.md": {
+      "source_hash": "sha256:0b6d59c30a23c50151ee90ff07f1a9f30bf75def0479e07d9eb743988cec5bda",
+      "translated_at": "2026-12-25T21:10:14.333308Z",
+      "dest_path": "content/practice/maths/taocp/vol4/7.2.2/78.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/practice/maths/taocp/vol4/7.2.2/79.md": {
+      "source_hash": "sha256:678b3174e8f4f90e789be6e80032e3fe7bd096376efea4670cd326ec1fce1c24",
+      "translated_at": "2026-12-25T21:10:43.597373Z",
+      "dest_path": "content/practice/maths/taocp/vol4/7.2.2/79.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/algorithms/01/01.01.md": {
+      "source_hash": "sha256:c71bccaa53beef0a5cbeacabc346c8bd6c13229dc2cefa15ff3160a02db4d049",
+      "translated_at": "2026-12-25T21:10:45.804623Z",
+      "dest_path": "content/programming/algorithms/01/01.01.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/algorithms/01/01.02.md": {
+      "source_hash": "sha256:060378209126587a75d5b2c13c6de07dd7f018d8cb98010fab74515bbc511e39",
+      "translated_at": "2026-12-25T21:10:51.661313Z",
+      "dest_path": "content/programming/algorithms/01/01.02.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
