@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-26T20:06:24.693448Z",
+  "last_run": "2026-12-26T20:35:07.282739Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -350134,6 +350134,86 @@
       "source_hash": "sha256:58f68665c881e52b663d30bd3d180700f256ded790f4d85e5450ef25fe6fa7e8",
       "translated_at": "2026-12-26T20:06:24.693420Z",
       "dest_path": "content/programming/algorithms/20/20.10.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/algorithms/20/20.11.md": {
+      "source_hash": "sha256:ac9dabcc8a06af10f75e6658aac6ca1c1a6a33ee1c118adb851c5a19f4bb6af4",
+      "translated_at": "2026-12-26T20:31:51.202093Z",
+      "dest_path": "content/programming/algorithms/20/20.11.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/algorithms/20/20.12.md": {
+      "source_hash": "sha256:6dfca88abd51b9c2403a07a84841caa1525ba68f9b7d86136e243851b755e27f",
+      "translated_at": "2026-12-26T20:32:13.498809Z",
+      "dest_path": "content/programming/algorithms/20/20.12.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/algorithms/20/20.13.md": {
+      "source_hash": "sha256:7c4a526f4b771cc58e39bbbcaa8b9bf15073b3e6df3daccd851adfa5d14d491a",
+      "translated_at": "2026-12-26T20:32:29.857788Z",
+      "dest_path": "content/programming/algorithms/20/20.13.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/algorithms/20/20.14.md": {
+      "source_hash": "sha256:1c5617b0e23bd513e3fe7945ba14b97fd81c9c0898287b5543ff9d531d5b94c2",
+      "translated_at": "2026-12-26T20:32:54.817369Z",
+      "dest_path": "content/programming/algorithms/20/20.14.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/algorithms/20/20.15.md": {
+      "source_hash": "sha256:53fe36daacf75cc3c7a2fbe72553e75af31b189e26322eee4ec2f17722fa29ca",
+      "translated_at": "2026-12-26T20:33:18.090178Z",
+      "dest_path": "content/programming/algorithms/20/20.15.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/algorithms/20/20.16.md": {
+      "source_hash": "sha256:b5044a0942befe24b8f5c15b8031a62e3ce0084dedabf58878a0aa140857f84d",
+      "translated_at": "2026-12-26T20:33:44.491514Z",
+      "dest_path": "content/programming/algorithms/20/20.16.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/algorithms/20/20.17.md": {
+      "source_hash": "sha256:a276590b24c0fe85bb880ea59644d7f6626eaeab75b52270464889005019571f",
+      "translated_at": "2026-12-26T20:34:08.327604Z",
+      "dest_path": "content/programming/algorithms/20/20.17.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/algorithms/20/20.18.md": {
+      "source_hash": "sha256:dcf2bae51e4ae95653a3967d8d9a4986a5a664d1afc50b1f240506f607d22013",
+      "translated_at": "2026-12-26T20:34:28.340872Z",
+      "dest_path": "content/programming/algorithms/20/20.18.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/algorithms/20/20.19.md": {
+      "source_hash": "sha256:fa0caecaf25a9c2bf56dda01019a8b06c56ae5ce5fd592d6f906a291458a9f13",
+      "translated_at": "2026-12-26T20:34:45.807700Z",
+      "dest_path": "content/programming/algorithms/20/20.19.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/algorithms/20/20.20.md": {
+      "source_hash": "sha256:a73b3ef9aa5f498d08665b104134e9ed10959fec5b8dc331e3c8f895929b5420",
+      "translated_at": "2026-12-26T20:35:07.282707Z",
+      "dest_path": "content/programming/algorithms/20/20.20.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
