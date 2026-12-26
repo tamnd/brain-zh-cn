@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-26T20:35:07.282739Z",
+  "last_run": "2026-12-26T21:05:56.659112Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -350214,6 +350214,86 @@
       "source_hash": "sha256:a73b3ef9aa5f498d08665b104134e9ed10959fec5b8dc331e3c8f895929b5420",
       "translated_at": "2026-12-26T20:35:07.282707Z",
       "dest_path": "content/programming/algorithms/20/20.20.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/algorithms/20/20.21.md": {
+      "source_hash": "sha256:01875b25c34504858f7d340d1daffd55888edfd8599f706ea052f0d785072764",
+      "translated_at": "2026-12-26T21:02:06.373609Z",
+      "dest_path": "content/programming/algorithms/20/20.21.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/algorithms/20/20.22.md": {
+      "source_hash": "sha256:93bfb9fc41795a869bcb2b565512392fb07dc627f856f8e9f24463979d97a22f",
+      "translated_at": "2026-12-26T21:02:31.906169Z",
+      "dest_path": "content/programming/algorithms/20/20.22.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/algorithms/20/20.23.md": {
+      "source_hash": "sha256:3c8f42bfcc42e0947cd352fbeac495a69a747e730d087bf664e053d3d8ef3025",
+      "translated_at": "2026-12-26T21:02:53.792253Z",
+      "dest_path": "content/programming/algorithms/20/20.23.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/algorithms/20/20.24.md": {
+      "source_hash": "sha256:8e6b41eec1ecb94553083ce161615174af274e30b558c6728f9f11aae75bb376",
+      "translated_at": "2026-12-26T21:03:33.720600Z",
+      "dest_path": "content/programming/algorithms/20/20.24.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/algorithms/20/20.25.md": {
+      "source_hash": "sha256:4f6a24bc5148cae0f2d457c6e419930bf996555ff4ece30a5a5c812231242bfd",
+      "translated_at": "2026-12-26T21:04:09.800686Z",
+      "dest_path": "content/programming/algorithms/20/20.25.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/lean/00.md": {
+      "source_hash": "sha256:ddf427142ff783a9654d5a53868617acdc87bff3338f4daf8d47048b7e2277eb",
+      "translated_at": "2026-12-26T21:04:11.231775Z",
+      "dest_path": "content/programming/lean/00.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/lean/01/01.01.md": {
+      "source_hash": "sha256:4b7db4158b18768206cadb31528b5f97b5f4f393506cb78e0b97a9a0fcb572ae",
+      "translated_at": "2026-12-26T21:04:33.986201Z",
+      "dest_path": "content/programming/lean/01/01.01.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/lean/01/01.02.md": {
+      "source_hash": "sha256:53a86478fd8ad25ef6bef25e2f55316b784ca3522bdf91e000db0fdcc6235f73",
+      "translated_at": "2026-12-26T21:05:01.038974Z",
+      "dest_path": "content/programming/lean/01/01.02.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/lean/01/01.03.md": {
+      "source_hash": "sha256:046f0c227f15c8ea898427ac558f2a18839a4f6c334407c483ecb3cd94731906",
+      "translated_at": "2026-12-26T21:05:14.194458Z",
+      "dest_path": "content/programming/lean/01/01.03.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/lean/01/01.04.md": {
+      "source_hash": "sha256:e2555d0efc888eaa74d4096e3c05017381c4f9767dac578f1dd579ad51fa6110",
+      "translated_at": "2026-12-26T21:05:56.659082Z",
+      "dest_path": "content/programming/lean/01/01.04.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
