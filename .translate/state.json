@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-27T08:14:40.921843Z",
+  "last_run": "2026-12-27T08:35:51.626782Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -351974,6 +351974,86 @@
       "source_hash": "sha256:7fcf7da04203af40c2c92c7641eec7ef2126e814c2ed60b5e0e2c583acc89e65",
       "translated_at": "2026-12-27T08:14:40.921818Z",
       "dest_path": "content/research/transpiler-c/08-dataset-pipeline.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/transpiler-c/09-agent-streams.md": {
+      "source_hash": "sha256:d1ce7de7e477e8ac42cd67ce54523d513fa78fb427e9f2ebed48d9442ee96af5",
+      "translated_at": "2026-12-27T08:32:11.829118Z",
+      "dest_path": "content/research/transpiler-c/09-agent-streams.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/transpiler-c/10-build-system.md": {
+      "source_hash": "sha256:775c410e452d00831c93977054a5d1b9f9e0c363a46c3bf2e1d99d95de74ecf8",
+      "translated_at": "2026-12-27T08:32:49.724608Z",
+      "dest_path": "content/research/transpiler-c/10-build-system.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/transpiler-c/11-testing-gates.md": {
+      "source_hash": "sha256:168206b6c966958d87cf0b1d1ddb912fee0dd1592452f3ee0c33c9524022aa4e",
+      "translated_at": "2026-12-27T08:33:07.909878Z",
+      "dest_path": "content/research/transpiler-c/11-testing-gates.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/transpiler-c/12-risks-and-alternatives.md": {
+      "source_hash": "sha256:924a185540bc36e3bfcb1d3180e45e5162c863bdfb7662c09b531489557f99c9",
+      "translated_at": "2026-12-27T08:33:22.265943Z",
+      "dest_path": "content/research/transpiler-c/12-risks-and-alternatives.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/autodiff/01/1.md": {
+      "source_hash": "sha256:0785c25a01a77a811430504834238ffbdc0cc8afafaa46ae26c6c5b7a41f62f2",
+      "translated_at": "2026-12-27T08:33:49.831771Z",
+      "dest_path": "content/write/book/autodiff/01/1.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/autodiff/01/2.md": {
+      "source_hash": "sha256:9a727120e4f130bdb525d73707d84d183ac4bc0e8972a0ac8aa8b323caa20cee",
+      "translated_at": "2026-12-27T08:34:32.158829Z",
+      "dest_path": "content/write/book/autodiff/01/2.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/autodiff/01/3.md": {
+      "source_hash": "sha256:b44df6f7e4d856843d5e866962dd9b0b08935c5412714e3e7e912a79ae2ccb85",
+      "translated_at": "2026-12-27T08:34:51.685316Z",
+      "dest_path": "content/write/book/autodiff/01/3.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/autodiff/01/4.md": {
+      "source_hash": "sha256:2c0184d1813a36b800eea8b52b4db37bad03f704a3a31a8e40f9c92738482e52",
+      "translated_at": "2026-12-27T08:35:19.654036Z",
+      "dest_path": "content/write/book/autodiff/01/4.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/autodiff/01/5.md": {
+      "source_hash": "sha256:47a504d5b37e32a13e2f35d649409f484cf20891d985f683c4ea2f490e844a26",
+      "translated_at": "2026-12-27T08:35:44.432095Z",
+      "dest_path": "content/write/book/autodiff/01/5.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/autodiff/01/6.md": {
+      "source_hash": "sha256:a782144361ff6eb6f0ce9a6bd42e5b923a972e2345ba2a258c8099c86bb9af8c",
+      "translated_at": "2026-12-27T08:35:51.626751Z",
+      "dest_path": "content/write/book/autodiff/01/6.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
