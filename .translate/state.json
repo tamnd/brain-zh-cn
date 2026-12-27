@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-27T01:33:32.803480Z",
+  "last_run": "2026-12-27T02:05:18.165963Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -351014,6 +351014,86 @@
       "source_hash": "sha256:b49ea650597dbf287139536a471cbef9bf2f62dfb8eb627f46cff11adf04bf24",
       "translated_at": "2026-12-27T01:33:32.803454Z",
       "dest_path": "content/research/assembly/backends/05_libgccjit.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/backends/06_copy_and_patch.md": {
+      "source_hash": "sha256:06a3d6e635453a6ab212b5fb4082b781133b81d43e73a25a84c321163b1a22c0",
+      "translated_at": "2026-12-27T02:03:24.615987Z",
+      "dest_path": "content/research/assembly/backends/06_copy_and_patch.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/backends/07_dynasm.md": {
+      "source_hash": "sha256:ff092663dfff70248146aa694d40f666dd260b7562aad2fa8bf594c900845cc4",
+      "translated_at": "2026-12-27T02:03:33.939949Z",
+      "dest_path": "content/research/assembly/backends/07_dynasm.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/backends/08_golang_asm.md": {
+      "source_hash": "sha256:871c1147c13bb2e2cbb16ce3f1d5013adf05d8b6711f606d7c5dbad744b1567b",
+      "translated_at": "2026-12-27T02:03:48.438390Z",
+      "dest_path": "content/research/assembly/backends/08_golang_asm.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/backends/09_mlir.md": {
+      "source_hash": "sha256:d4949cda34bd44ad758dce7037c16a0dc9eab034399fc5c00a422114ff7110db",
+      "translated_at": "2026-12-27T02:03:55.423414Z",
+      "dest_path": "content/research/assembly/backends/09_mlir.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/backends/10_c_as_backend.md": {
+      "source_hash": "sha256:4ab7f894b1d1182246dbc75d87aca0651d64c63dbf86d62351a12825291f5e5f",
+      "translated_at": "2026-12-27T02:04:07.218551Z",
+      "dest_path": "content/research/assembly/backends/10_c_as_backend.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/backends/11_tcc_chibicc.md": {
+      "source_hash": "sha256:b729e0d063c49d189db9afd3930e3ee07512f4e8d3ded9921e9ea5e05de563d8",
+      "translated_at": "2026-12-27T02:04:15.168621Z",
+      "dest_path": "content/research/assembly/backends/11_tcc_chibicc.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/backends/12_wasmtime_aot.md": {
+      "source_hash": "sha256:c75ba5092d4ea8957f3698d077f40494581faacbcee39e9fc37169892c6c0577",
+      "translated_at": "2026-12-27T02:04:27.636147Z",
+      "dest_path": "content/research/assembly/backends/12_wasmtime_aot.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/backends/13_emitting_object_files.md": {
+      "source_hash": "sha256:003bf80b7b2913209ac858e11dc6ed7dab11e6cdef26e1d380995a036cc520e3",
+      "translated_at": "2026-12-27T02:04:48.098095Z",
+      "dest_path": "content/research/assembly/backends/13_emitting_object_files.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/backends/14_jit_libraries_survey.md": {
+      "source_hash": "sha256:7fc44ffab587ca14c440b60befed51bbc0eb45044757df3e7ba57bdb2e27acd4",
+      "translated_at": "2026-12-27T02:04:54.130577Z",
+      "dest_path": "content/research/assembly/backends/14_jit_libraries_survey.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/debug/01_dwarf_5.md": {
+      "source_hash": "sha256:ea8efea38c11cfd8cd5ebc59e73f97d95cb7faeb72556464fd2a4a2f1c7f06c2",
+      "translated_at": "2026-12-27T02:05:18.165938Z",
+      "dest_path": "content/research/assembly/debug/01_dwarf_5.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
