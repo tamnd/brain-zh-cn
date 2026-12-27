@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-27T00:46:54.032024Z",
+  "last_run": "2026-12-27T01:04:16.186877Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -350854,6 +350854,86 @@
       "source_hash": "sha256:5c181f7fa3e216298bf41e25a7385b04bd9077a63add54359a258f054f80efe0",
       "translated_at": "2026-12-27T00:46:54.031995Z",
       "dest_path": "content/programming/lean/04/04.24.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/lean/04/04.25.md": {
+      "source_hash": "sha256:82da957e3e2a23769cc0c90068006e5ee728428293a5bcc256bb91f76e35e2dd",
+      "translated_at": "2026-12-27T01:02:30.340822Z",
+      "dest_path": "content/programming/lean/04/04.25.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/aot/00_aot_summary.md": {
+      "source_hash": "sha256:256d0797381b7869918a733b90e9769cdd651124dd9a2b10f4443c80d0e76f55",
+      "translated_at": "2026-12-27T01:02:50.072034Z",
+      "dest_path": "content/research/assembly/aot/00_aot_summary.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/aot/01_graalvm_native_image.md": {
+      "source_hash": "sha256:1f5d86a85223643eaed15fa0fd4d9904a3764828317eb4f550434e767dc38b2a",
+      "translated_at": "2026-12-27T01:02:59.277221Z",
+      "dest_path": "content/research/assembly/aot/01_graalvm_native_image.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/aot/02_dotnet_nativeaot.md": {
+      "source_hash": "sha256:53d3762232c9b98c612afab55c2480d05a4cfbb79cc817a976c9203e5e56aa8a",
+      "translated_at": "2026-12-27T01:03:12.409878Z",
+      "dest_path": "content/research/assembly/aot/02_dotnet_nativeaot.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/aot/03_zig_self_hosted.md": {
+      "source_hash": "sha256:25be8a8dfaa13c60081b99cf3e2685a73ad3751bc18bd20d6d21fb601c64e116",
+      "translated_at": "2026-12-27T01:03:22.742976Z",
+      "dest_path": "content/research/assembly/aot/03_zig_self_hosted.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/aot/04_crystal.md": {
+      "source_hash": "sha256:7c579c32e491745b56159ef0cbcb7f2359096b6b95120fa6e639577f7773d874",
+      "translated_at": "2026-12-27T01:03:30.739861Z",
+      "dest_path": "content/research/assembly/aot/04_crystal.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/aot/05_nim.md": {
+      "source_hash": "sha256:e48336a36e936ade0a16f95e76ac9b1e0c672dbe101a811b1ca3fc50991405bc",
+      "translated_at": "2026-12-27T01:03:41.902130Z",
+      "dest_path": "content/research/assembly/aot/05_nim.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/aot/06_hare.md": {
+      "source_hash": "sha256:517a0b702905c641e8482e4cf0f70c5f3f48019d6090985f6183ad7b654c3bfe",
+      "translated_at": "2026-12-27T01:03:47.203974Z",
+      "dest_path": "content/research/assembly/aot/06_hare.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/aot/07_v_language.md": {
+      "source_hash": "sha256:b2480f10769acf69632dfd6c7d39a985e931083476b747e5469eb0ec1e0452b1",
+      "translated_at": "2026-12-27T01:04:03.535461Z",
+      "dest_path": "content/research/assembly/aot/07_v_language.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/aot/08_julia.md": {
+      "source_hash": "sha256:416d2a15848924de73a86f602fe8a1a5d7cf8f6dd72e7eb0ec1b90485a413c6a",
+      "translated_at": "2026-12-27T01:04:16.186851Z",
+      "dest_path": "content/research/assembly/aot/08_julia.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
