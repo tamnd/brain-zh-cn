@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-27T05:39:33.212613Z",
+  "last_run": "2026-12-27T06:06:21.569990Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -351574,6 +351574,86 @@
       "source_hash": "sha256:63703766ce734e1c655374a962814e76dda9ddcefe15c7c6dc52a80cd7d475f1",
       "translated_at": "2026-12-27T05:39:33.212583Z",
       "dest_path": "content/research/memory-management/industry/06_dod_safe_languages_2026.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/industry/07_eu_cra_memory_safety.md": {
+      "source_hash": "sha256:b869af5c4b58e84c9297c8fabfeb1b524dd1b088df7e58d0e9de171c98b9b197",
+      "translated_at": "2026-12-27T06:03:01.240930Z",
+      "dest_path": "content/research/memory-management/industry/07_eu_cra_memory_safety.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/industry/08_chrome_memory_safety_data.md": {
+      "source_hash": "sha256:9d518c242e18561e933b1d9ac6067d45149e483afe86f19faec0d6128cb47d5c",
+      "translated_at": "2026-12-27T06:03:08.308148Z",
+      "dest_path": "content/research/memory-management/industry/08_chrome_memory_safety_data.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/industry/09_curl_memory_safety.md": {
+      "source_hash": "sha256:42e3deaabb111c80084f4d551f0322ba5f7babb95b24384f0ebe480710c05504",
+      "translated_at": "2026-12-27T06:03:13.230250Z",
+      "dest_path": "content/research/memory-management/industry/09_curl_memory_safety.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/industry/10_use_after_free_landscape.md": {
+      "source_hash": "sha256:56a04e51b5ca21ed2192916f519044a71f90276965783cdcc7c3fcef44f8a458",
+      "translated_at": "2026-12-27T06:03:23.019713Z",
+      "dest_path": "content/research/memory-management/industry/10_use_after_free_landscape.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/overview/00_research_substrate_2023_2026.md": {
+      "source_hash": "sha256:16409146f7f5c49a263ef867c2b87a576b205873c025cd7dce5b31db27e49164",
+      "translated_at": "2026-12-27T06:04:10.327435Z",
+      "dest_path": "content/research/memory-management/overview/00_research_substrate_2023_2026.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/ownership/01_rust_polonius_2026.md": {
+      "source_hash": "sha256:62c2b9e90d30fc9f9ab79595bcc894d48d6c28bde3cf93047e7ebd8f071d4cdb",
+      "translated_at": "2026-12-27T06:04:38.240995Z",
+      "dest_path": "content/research/memory-management/ownership/01_rust_polonius_2026.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/ownership/02_vale_generational_references.md": {
+      "source_hash": "sha256:1313ee65380330bc5ed4cd6f772bd6e700886438a262a3eefbc6ad58f2ae02ad",
+      "translated_at": "2026-12-27T06:05:06.673084Z",
+      "dest_path": "content/research/memory-management/ownership/02_vale_generational_references.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/ownership/03_hylo_val.md": {
+      "source_hash": "sha256:9da7423355921a23e104adf97f62807ad5733d40c0ad54b54d119089775c5697",
+      "translated_at": "2026-12-27T06:05:36.820658Z",
+      "dest_path": "content/research/memory-management/ownership/03_hylo_val.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/ownership/04_mojo_2026.md": {
+      "source_hash": "sha256:bb550be85faf7db2a6077fbb110d727350c1e6a01c87e23b64c2d5c02872b4d5",
+      "translated_at": "2026-12-27T06:06:02.616960Z",
+      "dest_path": "content/research/memory-management/ownership/04_mojo_2026.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/ownership/05_austral_linear.md": {
+      "source_hash": "sha256:5bb8d0c398f756fdea7c2722e5a80f417075609bb4fc8ec587d43e81c18997c5",
+      "translated_at": "2026-12-27T06:06:21.569963Z",
+      "dest_path": "content/research/memory-management/ownership/05_austral_linear.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
