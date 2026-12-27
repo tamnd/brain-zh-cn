@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-27T02:38:07.461142Z",
+  "last_run": "2026-12-27T03:06:57.174838Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -351174,6 +351174,86 @@
       "source_hash": "sha256:a9b56ef3647d0c36ee24cf038d200ab897d5f14f3844415980d4360cb5c00020",
       "translated_at": "2026-12-27T02:38:07.461120Z",
       "dest_path": "content/research/assembly/linkers/02_mold.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/linkers/03_apple_ld_prime.md": {
+      "source_hash": "sha256:b1b71cacceb7dabc7f4a35d4c09f3883cdcd3f1ace61ca4dd91e9dece7d5add6",
+      "translated_at": "2026-12-27T03:04:11.984654Z",
+      "dest_path": "content/research/assembly/linkers/03_apple_ld_prime.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/linkers/04_gnu_ld_and_gold.md": {
+      "source_hash": "sha256:a94550d88b50d394ed5e8cc8ffaf05404d4fc604f7cb2dcdfa5ce34668d14af8",
+      "translated_at": "2026-12-27T03:04:28.467461Z",
+      "dest_path": "content/research/assembly/linkers/04_gnu_ld_and_gold.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/linkers/05_skipping_linkers.md": {
+      "source_hash": "sha256:35d389ff2db53521d00042d2657310b80f77c2ce031b901c270fa4df95799795",
+      "translated_at": "2026-12-27T03:04:51.418029Z",
+      "dest_path": "content/research/assembly/linkers/05_skipping_linkers.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/naive/00_naive_summary.md": {
+      "source_hash": "sha256:167ce0d7e8ac0b2d7904a47593655ed495671816b64a119443a9fa7f412fbfbb",
+      "translated_at": "2026-12-27T03:05:15.215958Z",
+      "dest_path": "content/research/assembly/naive/00_naive_summary.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/naive/01_sparkplug_baseline.md": {
+      "source_hash": "sha256:c074abd319553d46ffcfee77e932b214747ecc98ecca5fb9ef76f8ec9f04b612",
+      "translated_at": "2026-12-27T03:05:32.239416Z",
+      "dest_path": "content/research/assembly/naive/01_sparkplug_baseline.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/naive/02_jsc_baseline_jit.md": {
+      "source_hash": "sha256:b2055f440cfd3b36f56dd1719d2ad6b92e540290a40dfa6d96ac3ab8d265141c",
+      "translated_at": "2026-12-27T03:05:42.085786Z",
+      "dest_path": "content/research/assembly/naive/02_jsc_baseline_jit.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/naive/03_copy_and_patch_xu_kjolstad.md": {
+      "source_hash": "sha256:fdb5acef2d5249a2868a3791488172d7821c0dff54cb3e4e4ba8610d432e916c",
+      "translated_at": "2026-12-27T03:06:04.431423Z",
+      "dest_path": "content/research/assembly/naive/03_copy_and_patch_xu_kjolstad.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/naive/04_single_pass_classic.md": {
+      "source_hash": "sha256:3a17a6a11148f68a400d38de232091932094f42fb93325b712c90f00befa75b1",
+      "translated_at": "2026-12-27T03:06:25.490991Z",
+      "dest_path": "content/research/assembly/naive/04_single_pass_classic.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/naive/05_wasm_baseline_compilers.md": {
+      "source_hash": "sha256:86836be4ff0191f39000b7be7f13cab9046cf611029b9f79452d4f5544009c99",
+      "translated_at": "2026-12-27T03:06:41.773820Z",
+      "dest_path": "content/research/assembly/naive/05_wasm_baseline_compilers.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/naive/06_template_jit_per_opcode.md": {
+      "source_hash": "sha256:eca887d1c032eb83299906c77e2504e1dd5338b69113cd621116e5bab308bb27",
+      "translated_at": "2026-12-27T03:06:57.174812Z",
+      "dest_path": "content/research/assembly/naive/06_template_jit_per_opcode.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
