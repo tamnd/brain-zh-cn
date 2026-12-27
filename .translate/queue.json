@@ -1,66 +1,6 @@
 {
   "pending": [
     {
-      "source_path": "content/en/research/assembly/debug/02_codeview_pdb.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:03.709692Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/research/assembly/debug/03_source_maps_wasm.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:03.709738Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/research/assembly/formats/01_elf.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:03.709819Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/research/assembly/formats/02_mach_o.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:03.709884Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/research/assembly/formats/03_pe_coff.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:03.709937Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/research/assembly/formats/04_wasm_module.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:03.709987Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/research/assembly/formats/05_ape_cosmopolitan.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:03.710033Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/research/assembly/linkers/00_linkers_summary.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:03.710119Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/research/assembly/linkers/01_lld.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:03.710163Z",
-      "retries": 0
-    },
-    {
-      "source_path": "content/en/research/assembly/linkers/02_mold.md",
-      "priority": 20,
-      "added_at": "2026-06-01T12:15:03.710206Z",
-      "retries": 0
-    },
-    {
       "source_path": "content/en/research/assembly/linkers/03_apple_ld_prime.md",
       "priority": 20,
       "added_at": "2026-06-01T12:15:03.710250Z",

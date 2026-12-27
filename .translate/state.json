@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-27T02:05:18.165963Z",
+  "last_run": "2026-12-27T02:38:07.461142Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -351094,6 +351094,86 @@
       "source_hash": "sha256:ea8efea38c11cfd8cd5ebc59e73f97d95cb7faeb72556464fd2a4a2f1c7f06c2",
       "translated_at": "2026-12-27T02:05:18.165938Z",
       "dest_path": "content/research/assembly/debug/01_dwarf_5.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/debug/02_codeview_pdb.md": {
+      "source_hash": "sha256:1847aaefb173a57f275ecc0de4411678fd90f3aec759be2d03b683f4f4b874f7",
+      "translated_at": "2026-12-27T02:34:12.545344Z",
+      "dest_path": "content/research/assembly/debug/02_codeview_pdb.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/debug/03_source_maps_wasm.md": {
+      "source_hash": "sha256:64c2255bd2f238d3b26c26f7743ca788965176944ae922295e1916139043f452",
+      "translated_at": "2026-12-27T02:34:43.962635Z",
+      "dest_path": "content/research/assembly/debug/03_source_maps_wasm.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/formats/01_elf.md": {
+      "source_hash": "sha256:3207da6ce158fc0c631f32a4c6f0d2e81e1a3109b4cbdeed85ab13ada9aec16e",
+      "translated_at": "2026-12-27T02:35:01.416450Z",
+      "dest_path": "content/research/assembly/formats/01_elf.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/formats/02_mach_o.md": {
+      "source_hash": "sha256:068bd28ed823f70d538fed26f55567b96f3d49ebf5df9aa4d95ffd29e86d5429",
+      "translated_at": "2026-12-27T02:35:34.101362Z",
+      "dest_path": "content/research/assembly/formats/02_mach_o.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/formats/03_pe_coff.md": {
+      "source_hash": "sha256:32193faee9d7e8992716c3825418752b7e5108524413fdced718e9d5a2298c6c",
+      "translated_at": "2026-12-27T02:35:56.135350Z",
+      "dest_path": "content/research/assembly/formats/03_pe_coff.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/formats/04_wasm_module.md": {
+      "source_hash": "sha256:ab9acac5424aec4c5ae32e0b40f97945329c896833268380dd5cf41b42724234",
+      "translated_at": "2026-12-27T02:36:11.906853Z",
+      "dest_path": "content/research/assembly/formats/04_wasm_module.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/formats/05_ape_cosmopolitan.md": {
+      "source_hash": "sha256:1a45a2cfcc1bca60b7b8e689932970e78f0ef4da3bbcdbf5d80169dd4f47583a",
+      "translated_at": "2026-12-27T02:36:30.402280Z",
+      "dest_path": "content/research/assembly/formats/05_ape_cosmopolitan.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/linkers/00_linkers_summary.md": {
+      "source_hash": "sha256:3ac5164bbad80966014ac13431f125756bca5124b8d9e285991da1cb19f19559",
+      "translated_at": "2026-12-27T02:36:39.375557Z",
+      "dest_path": "content/research/assembly/linkers/00_linkers_summary.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/linkers/01_lld.md": {
+      "source_hash": "sha256:1c79fef202a528d6af7f2d4b929db5e2a64597edc3d1fd5c1f687de72bf4ff94",
+      "translated_at": "2026-12-27T02:37:37.580948Z",
+      "dest_path": "content/research/assembly/linkers/01_lld.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/linkers/02_mold.md": {
+      "source_hash": "sha256:a9b56ef3647d0c36ee24cf038d200ab897d5f14f3844415980d4360cb5c00020",
+      "translated_at": "2026-12-27T02:38:07.461120Z",
+      "dest_path": "content/research/assembly/linkers/02_mold.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
