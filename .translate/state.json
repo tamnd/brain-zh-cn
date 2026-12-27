@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-27T07:32:39.592400Z",
+  "last_run": "2026-12-27T08:14:40.921843Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -351894,6 +351894,86 @@
       "source_hash": "sha256:2e932c990daaa6a8e53796a53f5654ef9479a5a0f4a56cc82814dd94930de340",
       "translated_at": "2026-12-27T07:32:39.592367Z",
       "dest_path": "content/research/memory-management/verification/08_formal_models_of_borrow_check.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/verification/09_separation_logic_for_managed_heaps.md": {
+      "source_hash": "sha256:9789d617df85e7f336acb48782320830a3c40f8863b9180d580a1dcf6993e6c4",
+      "translated_at": "2026-12-27T08:03:01.440380Z",
+      "dest_path": "content/research/memory-management/verification/09_separation_logic_for_managed_heaps.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/verification/10_endorsement_relations_capability_safety.md": {
+      "source_hash": "sha256:e2fe62f99da44c92b4e535ee8f2d8ff060231a121d639310e3eb239470512c3e",
+      "translated_at": "2026-12-27T08:03:06.151560Z",
+      "dest_path": "content/research/memory-management/verification/10_endorsement_relations_capability_safety.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/transpiler-c/01-language-surface.md": {
+      "source_hash": "sha256:7b4dafaafaf9a04eb14256bc1722f8cae2e0d6a260d9fdd5086466c06e31c1ac",
+      "translated_at": "2026-12-27T08:05:30.004030Z",
+      "dest_path": "content/research/transpiler-c/01-language-surface.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/transpiler-c/02-design-philosophy.md": {
+      "source_hash": "sha256:fe8e680365af9a4f8ea014b612e54cd0d3cead0cb15cef9e5e47742c98042bef",
+      "translated_at": "2026-12-27T08:06:16.765834Z",
+      "dest_path": "content/research/transpiler-c/02-design-philosophy.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/transpiler-c/03-prior-art-transpilers.md": {
+      "source_hash": "sha256:9fcccff91d5cb57050194b982b618f52ab857d35e443f44969ccc9e04d1214c6",
+      "translated_at": "2026-12-27T08:08:01.650698Z",
+      "dest_path": "content/research/transpiler-c/03-prior-art-transpilers.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/transpiler-c/04-runtime.md": {
+      "source_hash": "sha256:17375bdbffb936e68ac162b8bae662f521c65ce18c0e40d3f5b2349142855758",
+      "translated_at": "2026-12-27T08:08:59.290715Z",
+      "dest_path": "content/research/transpiler-c/04-runtime.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/transpiler-c/05-codegen-design.md": {
+      "source_hash": "sha256:468a1133700f0da1836b4e0d64d7ef4199dcff288f40119556f1357334753055",
+      "translated_at": "2026-12-27T08:10:49.311877Z",
+      "dest_path": "content/research/transpiler-c/05-codegen-design.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/transpiler-c/06-type-lowering.md": {
+      "source_hash": "sha256:6db74a757d028a6234a5867833203167891d7568a7de3fb7b7d5dbc669768af5",
+      "translated_at": "2026-12-27T08:12:05.453543Z",
+      "dest_path": "content/research/transpiler-c/06-type-lowering.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/transpiler-c/07-c-target-portability.md": {
+      "source_hash": "sha256:5064ffdd706e46233f7238a9965363471d04db982331f039490f77579dccbbea",
+      "translated_at": "2026-12-27T08:13:54.803091Z",
+      "dest_path": "content/research/transpiler-c/07-c-target-portability.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/transpiler-c/08-dataset-pipeline.md": {
+      "source_hash": "sha256:7fcf7da04203af40c2c92c7641eec7ef2126e814c2ed60b5e0e2c583acc89e65",
+      "translated_at": "2026-12-27T08:14:40.921818Z",
+      "dest_path": "content/research/transpiler-c/08-dataset-pipeline.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
