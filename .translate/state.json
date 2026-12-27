@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-26T23:34:56.898230Z",
+  "last_run": "2026-12-27T00:07:20.455785Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -350694,6 +350694,86 @@
       "source_hash": "sha256:b212761d1bab9e299086c4269ff5d64bd3295b9511477c89a1453c1c6f18e950",
       "translated_at": "2026-12-26T23:34:56.898198Z",
       "dest_path": "content/programming/lean/04/04.04.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/lean/04/04.05.md": {
+      "source_hash": "sha256:b125e1c373814a895c78655faaea93ceb170fc2e5cc4c1a4903c44551546015c",
+      "translated_at": "2026-12-27T00:05:31.325040Z",
+      "dest_path": "content/programming/lean/04/04.05.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/lean/04/04.06.md": {
+      "source_hash": "sha256:2e374d6e101c742cf7609b097b4548f6ecf6f57aa99a68c885b89d4669ddba16",
+      "translated_at": "2026-12-27T00:05:47.230060Z",
+      "dest_path": "content/programming/lean/04/04.06.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/lean/04/04.07.md": {
+      "source_hash": "sha256:a8c0a9a5d349d1cb1561ef135b894543cdf652b6290769afc056df804bc6b2a3",
+      "translated_at": "2026-12-27T00:05:59.136971Z",
+      "dest_path": "content/programming/lean/04/04.07.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/lean/04/04.08.md": {
+      "source_hash": "sha256:a538427a91bee607a9a8aec47d3382d00f32f2b3d45a514c0be8a8471c6e0f0b",
+      "translated_at": "2026-12-27T00:06:13.128895Z",
+      "dest_path": "content/programming/lean/04/04.08.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/lean/04/04.09.md": {
+      "source_hash": "sha256:4eb880ff281f2b6266f4ad2e833fe9c82853c15752abad37596614b8a9a68a10",
+      "translated_at": "2026-12-27T00:06:23.917538Z",
+      "dest_path": "content/programming/lean/04/04.09.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/lean/04/04.10.md": {
+      "source_hash": "sha256:2dafd55b7605c7bf7f06acbeab1849cc78a9b73fb909d79810c4b467442f9802",
+      "translated_at": "2026-12-27T00:06:35.794435Z",
+      "dest_path": "content/programming/lean/04/04.10.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/lean/04/04.11.md": {
+      "source_hash": "sha256:56d5a13b879bc09d1cdd561669645ff97286f7da147eb5c5391d4505ebc1db31",
+      "translated_at": "2026-12-27T00:06:46.368890Z",
+      "dest_path": "content/programming/lean/04/04.11.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/lean/04/04.12.md": {
+      "source_hash": "sha256:f78f6e24023ff3ae0e4b05973faf7619dba8b9cd74dc56067f09f018309a7006",
+      "translated_at": "2026-12-27T00:06:54.561583Z",
+      "dest_path": "content/programming/lean/04/04.12.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/lean/04/04.13.md": {
+      "source_hash": "sha256:18854124a55fd30584d40c1f4ffd104dc998b021508f65e95ed3d5526ceac558",
+      "translated_at": "2026-12-27T00:07:08.674231Z",
+      "dest_path": "content/programming/lean/04/04.13.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/programming/lean/04/04.14.md": {
+      "source_hash": "sha256:9721c499914b56b56e6190f5d55ad176995ad4dbbc869b9b12c83ad5a03bdf5a",
+      "translated_at": "2026-12-27T00:07:20.455758Z",
+      "dest_path": "content/programming/lean/04/04.14.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
