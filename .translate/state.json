@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-27T04:12:06.178797Z",
+  "last_run": "2026-12-27T04:35:04.024256Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -351260,7 +351260,7 @@
     },
     "content/en/research/assembly/naive/07_chibicc_walkthrough.md": {
       "source_hash": "sha256:f00829fa28cf541445be04cac189dcb980bbdd78244690d93654e26a4d764077",
-      "translated_at": "2026-12-27T04:10:27.789672Z",
+      "translated_at": "2026-12-27T04:33:39.862659Z",
       "dest_path": "content/research/assembly/naive/07_chibicc_walkthrough.md",
       "status": "done",
       "tokens_used": 0,
@@ -351268,7 +351268,7 @@
     },
     "content/en/research/assembly/naive/08_qbe_for_naive_emit.md": {
       "source_hash": "sha256:19d74c9f1234039e26c2dde16fabe49ba4c21d19c923bcc357cb8e26473b2201",
-      "translated_at": "2026-12-27T04:10:41.943902Z",
+      "translated_at": "2026-12-27T04:33:52.920441Z",
       "dest_path": "content/research/assembly/naive/08_qbe_for_naive_emit.md",
       "status": "done",
       "tokens_used": 0,
@@ -351276,7 +351276,7 @@
     },
     "content/en/research/assembly/papers/01_pldi_2024_2025_codegen.md": {
       "source_hash": "sha256:16a06a7a19bd2f33bfc5f23f14d595c2c0e033feb130434f17068cbaf0373dae",
-      "translated_at": "2026-12-27T04:10:46.987467Z",
+      "translated_at": "2026-12-27T04:34:00.411643Z",
       "dest_path": "content/research/assembly/papers/01_pldi_2024_2025_codegen.md",
       "status": "done",
       "tokens_used": 0,
@@ -351284,7 +351284,7 @@
     },
     "content/en/research/assembly/papers/02_popl_2024_2025_compiler.md": {
       "source_hash": "sha256:29fca33aa54b0e63ca60dcc1ffc4da099fc56c1f5e9f52ab6e802d2ee17c497e",
-      "translated_at": "2026-12-27T04:10:53.890090Z",
+      "translated_at": "2026-12-27T04:34:05.383320Z",
       "dest_path": "content/research/assembly/papers/02_popl_2024_2025_compiler.md",
       "status": "done",
       "tokens_used": 0,
@@ -351292,7 +351292,7 @@
     },
     "content/en/research/assembly/papers/03_mlir_dialects_2026.md": {
       "source_hash": "sha256:be750b8e1d6f7ebadddadbe37dda6c305a7763a1019ffebe1256cf9acfb18d87",
-      "translated_at": "2026-12-27T04:11:04.712613Z",
+      "translated_at": "2026-12-27T04:34:14.887881Z",
       "dest_path": "content/research/assembly/papers/03_mlir_dialects_2026.md",
       "status": "done",
       "tokens_used": 0,
@@ -351300,7 +351300,7 @@
     },
     "content/en/research/assembly/papers/04_cranelift_design.md": {
       "source_hash": "sha256:13ff6f1767d874814794816c5c622611b8c569907657eb474705029d9f4a9d81",
-      "translated_at": "2026-12-27T04:11:14.144521Z",
+      "translated_at": "2026-12-27T04:34:21.652059Z",
       "dest_path": "content/research/assembly/papers/04_cranelift_design.md",
       "status": "done",
       "tokens_used": 0,
@@ -351308,7 +351308,7 @@
     },
     "content/en/research/assembly/papers/05_compiler_textbooks_2026.md": {
       "source_hash": "sha256:a0c623c206ff72030dcd3bbfe2863d49215599d36f0be8edbfe285e3e7719092",
-      "translated_at": "2026-12-27T04:11:20.743834Z",
+      "translated_at": "2026-12-27T04:34:27.400417Z",
       "dest_path": "content/research/assembly/papers/05_compiler_textbooks_2026.md",
       "status": "done",
       "tokens_used": 0,
@@ -351316,7 +351316,7 @@
     },
     "content/en/research/assembly/papers/06_compile_time_vs_runtime_tradeoff.md": {
       "source_hash": "sha256:4ec009e6e30ce1ce1cf7af549d92772b14482bebd2e3d5a281d42054924dfd3d",
-      "translated_at": "2026-12-27T04:11:27.952798Z",
+      "translated_at": "2026-12-27T04:34:34.112593Z",
       "dest_path": "content/research/assembly/papers/06_compile_time_vs_runtime_tradeoff.md",
       "status": "done",
       "tokens_used": 0,
@@ -351324,7 +351324,7 @@
     },
     "content/en/research/assembly/runtime/01_musl_static.md": {
       "source_hash": "sha256:b63a435ce0542c934d9a6d884f19b96d3bd23ee12b2432ea59b86aa81f2d658a",
-      "translated_at": "2026-12-27T04:11:45.927937Z",
+      "translated_at": "2026-12-27T04:34:47.915937Z",
       "dest_path": "content/research/assembly/runtime/01_musl_static.md",
       "status": "done",
       "tokens_used": 0,
@@ -351332,7 +351332,7 @@
     },
     "content/en/research/assembly/runtime/02_glibc.md": {
       "source_hash": "sha256:903180284f9558eaff3e965087f787604b856e4100c9efeb376d784372a3e680",
-      "translated_at": "2026-12-27T04:12:06.178772Z",
+      "translated_at": "2026-12-27T04:35:04.024230Z",
       "dest_path": "content/research/assembly/runtime/02_glibc.md",
       "status": "done",
       "tokens_used": 0,

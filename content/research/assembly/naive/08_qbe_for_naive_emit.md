@@ -89,7 +89,7 @@ function w $sum(l %array, w %n) {
 - 1周：司机。 
 - 总计：约 5 周，加上超出 QBE 已支持范围的每个架构的零成本。 
 
-路径 B 是首选，因为 Mochi 可以保持纯 Go-no-cgo（libqbe 是 Go 端口，没有原生 QBE 依赖项）。 
+路径 B 是首选，因为 Mochi 可以保持纯 Go-no-cgo（libqbe 是 Go 端口，没有原生 QBE 依赖）。 
 
 这比编写我们自己的发射器便宜得多，并且代码质量底线明显更高（QBE 内置了标准优化）。 
 

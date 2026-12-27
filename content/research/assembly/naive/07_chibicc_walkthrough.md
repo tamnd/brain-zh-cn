@@ -80,7 +80,7 @@ void gen_expr(Node *node) {
  Mochi 的 chibicc 风格后端意味着：
 
  1.添加`compiler3/emit/asm_x86_64.go`（~3000 LOC）。 
-2. 添加`compiler3/emit/asm_arm64.go`（~3500 LOC；ARM 有更多指令怪癖）。 
+2.添加`compiler3/emit/asm_arm64.go`（~3500 LOC；ARM 有更多指令怪癖）。 
 3.步行`compiler3/ir/`逐个节点，发出汇编文本。 
 4. 掏钱去`cc`（系统编译器）用于汇编和链接。 在 macOS 上，这是 Apple clang； 在 Linux 上是任意的`cc`决心； 在 Windows 上我们需要`cl.exe`或者`clang-cl`。 
 
@@ -92,7 +92,7 @@ void gen_expr(Node *node) {
 
 总计：两种架构约 11 周。 
 
-输出二进制文件将比 vm3 解释为热循环慢 3-10 倍（因为堆栈推入/弹出规则很残酷），但它有效。 稍后我们可以用真正的寄存器分配器替换堆栈规则，而无需更改发射器 API。 
+输出二进制文件将比 vm3 解释为热循环慢 3-10 倍（因为堆栈推送/弹出规则很残酷），但它有效。 稍后我们可以用真正的寄存器分配器替换堆栈规则，而无需更改发射器 API。 
 
 ## §6 Mochi 适配说明
 

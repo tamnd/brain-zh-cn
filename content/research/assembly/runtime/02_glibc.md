@@ -71,7 +71,7 @@ glibc 不能在 macOS、Windows、BSD 或任何非 Linux 内核（Hurd 除外）
 
  务实的麻糬立场：
 
- - 默认 Linux 本机构建：动态链接主机 glibc。 记录生成的 glibc 版本依赖性。 
+ - 默认 Linux 本机构建：动态链接到主机 glibc。 记录生成的 glibc 版本依赖性。 
 - 为了`mochi build --portable`或者`mochi build --musl`，使用 musl 代替（参见`01_musl_static.md`）。 
 - 我们不尝试全静态 glibc； 警告是真实的，并且二进制文件很脆弱。 
 - Mochi 的运行时在虚拟机端是纯 Go 的。 当我们发出本机代码时，我们需要的 C 库表面很小：`malloc`/`free`,`read`/`write`,`mmap`,`clock_gettime`，一些系统调用。 独立式模式（参见`runtime/05_no_libc_freestanding.md`）让我们完全绕过 libc 进行系统调用。 

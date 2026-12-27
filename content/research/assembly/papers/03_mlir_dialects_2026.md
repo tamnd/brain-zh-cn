@@ -27,7 +27,7 @@ date: 2026-05-18T18:11:03+07:00
 - 现在由 vLLM、Mamba、DeepSpeed 和许多其他 ML 框架使用。 
 
 ### IREE 方言（Google，2020+）
- - 将 ML 图（TFLite、PyTorch ONNX）映射到 MLIR`linalg`,`affine`,`scf`,`vector`方言。 
+ - 将 ML 图（TFLite、PyTorch ONNX）映射到 MLIR 上`linalg`,`affine`,`scf`,`vector`方言。 
 - 在降低到 LLVM IR 或 SPIR-V 之前执行积极的融合、平铺、矢量化。 
 - IREE 添加了自己的`flow`,`stream`,`hal`用于设备间调度的方言。 
 

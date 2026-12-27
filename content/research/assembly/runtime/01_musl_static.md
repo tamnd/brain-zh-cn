@@ -70,7 +70,7 @@ musl 于 2011 年启动，其明确目标是提供一个小型、正确、经 MI
 ## §5 Mochi 的工程成本
 
  - 许可证：麻省理工学院，微不足道。 
-- 静态链接：完全支持，无 NSS 或 dlopen 问题。 一个`cc -static`生成一个二进制文件，您可以`scp`到任何具有相同架构的 Linux。 
+- 静态链接：完全支持，无 NSS 或 dlopen 陷阱。 一个`cc -static`生成一个二进制文件，您可以`scp`到任何具有相同架构的 Linux。 
 - 静态 PIE：`cc -static-pie`作品。 提供 ASLR 和 no-dynamic-loader。 
 - 大小：与 musl 链接的“hello world”大约为 7 到 15 KB。 即使使用 -Os，对于 glibc 也是 800 KB+。 
 - DNS：工作正常（根据 https://blog.rust-lang.org/2025/12/05/Updating-musl-1.2.5/ 中引用的 1.2.4 解析器重写），与静态 glibc 不同，静态 glibc 可能会在处理大量记录时默默地失败。 

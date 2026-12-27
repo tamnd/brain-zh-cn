@@ -9,11 +9,11 @@ date: 2026-05-18T18:14:16+07:00
 ## §1 出处
 
  - 这种权衡是整个 JIT 社区的民间传说； 在许多发表的论文和博客文章中进行了量化。 关键数据点：
- - Sparkplug：编译速度比 TurboFan 快约 10 倍，代码运行时慢约 5-10 倍。 V8 博客 https://v8.dev/blog/sparkplug。 
+ - Sparkplug：编译速度比 TurboFan 快约 10 倍，代码运行时速度慢约 5-10 倍。 V8 博客 https://v8.dev/blog/sparkplug。 
 - Liftoff：编译速度比 TurboFan 快约 15-20 倍，代码速度慢约 1.1-1.5 倍（Sightglass 基准测试）。 https://v8.dev/blog/liftoff。 
 - 复制和修补：编译速度比 LLVM 快约 100 倍，代码运行时速度慢约 2 倍。 Xu/Kjolstad PLDI 2021，https://fredrikbk.com/publications/copy-and-patch.pdf。 
 - JSC 层比率：DFG ~4 倍基线编译时间； FTL ~6x DFG 编译时间。 皮兹洛，https://webkit.org/blog/10308/speculation-in-javascriptcore/。 
-- Cranelift 与 LLVM：编译速度快约 2-3 倍，代码速度慢约 10-30%。 字节码联盟回顾。 
+- Cranelift 与 LLVM：编译速度提高约 2-3 倍，代码速度降低约 10-30%。 字节码联盟回顾。 
 - QBE 与 LLVM：编译速度加快约 5-10 倍，代码速度减慢约 30%（项目自己的说法：“高级编译器的 70% 性能在 10% 的代码中实现”）。 https://c9x.me/compile/。 
 - Mochi 特定的基准编号：MEP-17（vm2 微基准）和 MEP-23（编译器 1 代码生成预算），引用自 /Users/apple/notes/Spec/（此处未枚举，因为它们是内部的）。 
 
