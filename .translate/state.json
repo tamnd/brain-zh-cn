@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-27T01:04:16.186877Z",
+  "last_run": "2026-12-27T01:33:32.803480Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -350934,6 +350934,86 @@
       "source_hash": "sha256:416d2a15848924de73a86f602fe8a1a5d7cf8f6dd72e7eb0ec1b90485a413c6a",
       "translated_at": "2026-12-27T01:04:16.186851Z",
       "dest_path": "content/research/assembly/aot/08_julia.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/aot/09_mojo.md": {
+      "source_hash": "sha256:546bc9300bbdb65cdbd9132d3889f51a3231f1a6800053adccf36339297eeb23",
+      "translated_at": "2026-12-27T01:32:00.268745Z",
+      "dest_path": "content/research/assembly/aot/09_mojo.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/aot/10_ghc_ncg.md": {
+      "source_hash": "sha256:030f743e4fe325bdd6ad2bd76a4c783c459723f43d03693f7f31d1f53f1f537e",
+      "translated_at": "2026-12-27T01:32:05.877559Z",
+      "dest_path": "content/research/assembly/aot/10_ghc_ncg.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/aot/11_swift_embedded.md": {
+      "source_hash": "sha256:07e06c41deaaf5a7ef01dc76c352766a70631b9740a6bf9ee0915ceae001ccd4",
+      "translated_at": "2026-12-27T01:32:15.963367Z",
+      "dest_path": "content/research/assembly/aot/11_swift_embedded.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/aot/12_static_python_facebook.md": {
+      "source_hash": "sha256:e7c4a4cb4b3bd757075e9a6d965417d3ec8d80a31368b99f569579024e010c9e",
+      "translated_at": "2026-12-27T01:32:20.655552Z",
+      "dest_path": "content/research/assembly/aot/12_static_python_facebook.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/backends/00_backends_summary.md": {
+      "source_hash": "sha256:370aad559fa77ad9e6359f1a1c744cb1f9cf0f800d1abd75ef5c875f77c271be",
+      "translated_at": "2026-12-27T01:32:35.912748Z",
+      "dest_path": "content/research/assembly/backends/00_backends_summary.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/backends/01_llvm.md": {
+      "source_hash": "sha256:a92cc811586435fc645aaa2d1980011fe68f4804ac19f68b80776924b742d051",
+      "translated_at": "2026-12-27T01:32:49.257955Z",
+      "dest_path": "content/research/assembly/backends/01_llvm.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/backends/02_cranelift.md": {
+      "source_hash": "sha256:639576f21c094395d0b3427739cc729696fa238fdaded919a4fa483e90d0397c",
+      "translated_at": "2026-12-27T01:32:58.159066Z",
+      "dest_path": "content/research/assembly/backends/02_cranelift.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/backends/03_qbe.md": {
+      "source_hash": "sha256:8938475524b047d7193715f5919d5a03f2a11f80087ec6f709cb1411243e6e92",
+      "translated_at": "2026-12-27T01:33:11.048414Z",
+      "dest_path": "content/research/assembly/backends/03_qbe.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/backends/04_mir.md": {
+      "source_hash": "sha256:c80f631bf42a835bf02addc37ae1d96d8f8938d6300af18d72453aaba5c6420a",
+      "translated_at": "2026-12-27T01:33:20.090145Z",
+      "dest_path": "content/research/assembly/backends/04_mir.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/backends/05_libgccjit.md": {
+      "source_hash": "sha256:b49ea650597dbf287139536a471cbef9bf2f62dfb8eb627f46cff11adf04bf24",
+      "translated_at": "2026-12-27T01:33:32.803454Z",
+      "dest_path": "content/research/assembly/backends/05_libgccjit.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
