@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-27T06:06:21.569990Z",
+  "last_run": "2026-12-27T06:40:20.818923Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -351654,6 +351654,86 @@
       "source_hash": "sha256:5bb8d0c398f756fdea7c2722e5a80f417075609bb4fc8ec587d43e81c18997c5",
       "translated_at": "2026-12-27T06:06:21.569963Z",
       "dest_path": "content/research/memory-management/ownership/05_austral_linear.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/ownership/06_pony_refcaps.md": {
+      "source_hash": "sha256:391f395355510f6cae55ef12b0c366c53d4a3210a3e15649ae95d27335a7ca46",
+      "translated_at": "2026-12-27T06:37:43.676180Z",
+      "dest_path": "content/research/memory-management/ownership/06_pony_refcaps.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/ownership/07_project_verona_regions.md": {
+      "source_hash": "sha256:2808634695227b459648e7f27c1f09fc18f12e0e7c4b4fe05876b50b42def0d1",
+      "translated_at": "2026-12-27T06:38:00.473422Z",
+      "dest_path": "content/research/memory-management/ownership/07_project_verona_regions.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/ownership/08_swift_consume_borrow.md": {
+      "source_hash": "sha256:48f6271169ec640db7f09fb10a20ca32a8e16663c76456b70877319b83791f25",
+      "translated_at": "2026-12-27T06:38:26.025372Z",
+      "dest_path": "content/research/memory-management/ownership/08_swift_consume_borrow.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/ownership/09_ocaml_modes_uniqueness.md": {
+      "source_hash": "sha256:e53924c8da276ae8960dec3af1d4e8bf0b4703a61cb844de3e7bea9fcb8283cf",
+      "translated_at": "2026-12-27T06:38:50.151218Z",
+      "dest_path": "content/research/memory-management/ownership/09_ocaml_modes_uniqueness.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/ownership/10_linear_haskell.md": {
+      "source_hash": "sha256:04448499298670510474618d6e32ae049f0882f6b63305bcbeb1d4eb8b3cf5d3",
+      "translated_at": "2026-12-27T06:39:06.936857Z",
+      "dest_path": "content/research/memory-management/ownership/10_linear_haskell.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/ownership/11_scala3_capture_checking.md": {
+      "source_hash": "sha256:11b76f29cb9a43464f321043641095a648c2e23c05f346b1350775ce9d08cacf",
+      "translated_at": "2026-12-27T06:39:29.574660Z",
+      "dest_path": "content/research/memory-management/ownership/11_scala3_capture_checking.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/ownership/12_inko_singly_owned.md": {
+      "source_hash": "sha256:91d9aed517e1bc3427e930968e8053bf192d68222ec322f22446bedc7c7d4dd2",
+      "translated_at": "2026-12-27T06:39:49.639897Z",
+      "dest_path": "content/research/memory-management/ownership/12_inko_singly_owned.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/runtime/01_perceus_koka.md": {
+      "source_hash": "sha256:5ef9c505de1f8000b21fb364139c243c279f2dfade925dabbddd8ff3cf65221f",
+      "translated_at": "2026-12-27T06:39:59.230780Z",
+      "dest_path": "content/research/memory-management/runtime/01_perceus_koka.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/runtime/02_roc_rc_reuse.md": {
+      "source_hash": "sha256:3c699133a16f5c9cc6fbab684c9e77617c6ef243eb6e71ca0debd07d5ddd5103",
+      "translated_at": "2026-12-27T06:40:09.498871Z",
+      "dest_path": "content/research/memory-management/runtime/02_roc_rc_reuse.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/runtime/03_lobster_compile_time_rc.md": {
+      "source_hash": "sha256:fd0bee02c701c25ade30b79cbf0ef0ca334076a5003f29926fa7c9a0dbbca13f",
+      "translated_at": "2026-12-27T06:40:20.818893Z",
+      "dest_path": "content/research/memory-management/runtime/03_lobster_compile_time_rc.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
