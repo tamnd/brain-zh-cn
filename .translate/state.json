@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-27T06:40:20.818923Z",
+  "last_run": "2026-12-27T07:04:55.780910Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -351734,6 +351734,86 @@
       "source_hash": "sha256:fd0bee02c701c25ade30b79cbf0ef0ca334076a5003f29926fa7c9a0dbbca13f",
       "translated_at": "2026-12-27T06:40:20.818893Z",
       "dest_path": "content/research/memory-management/runtime/03_lobster_compile_time_rc.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/runtime/04_zgc_2026.md": {
+      "source_hash": "sha256:6d5ecfe4f0b2dff6460e3ca9aabc69c6b5f20ddb6b3df47ff007770a1e89ab85",
+      "translated_at": "2026-12-27T07:01:49.343963Z",
+      "dest_path": "content/research/memory-management/runtime/04_zgc_2026.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/runtime/05_mmtk_lxr.md": {
+      "source_hash": "sha256:1f8665934cf1ccbb047f77aa03c156382cf4429c4a24244015add1cc3a5d5180",
+      "translated_at": "2026-12-27T07:02:09.529766Z",
+      "dest_path": "content/research/memory-management/runtime/05_mmtk_lxr.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/runtime/06_jsc_riptide.md": {
+      "source_hash": "sha256:a9bc0d6e5041fe522953e5071954926271a8f7b25b016cea6abb2cbba9e94a19",
+      "translated_at": "2026-12-27T07:02:18.452952Z",
+      "dest_path": "content/research/memory-management/runtime/06_jsc_riptide.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/runtime/07_v8_oilpan_orinoco.md": {
+      "source_hash": "sha256:32d040adb63379b9a743c8165870c1491b63c97de9639324bc610df4840acf3b",
+      "translated_at": "2026-12-27T07:02:33.336713Z",
+      "dest_path": "content/research/memory-management/runtime/07_v8_oilpan_orinoco.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/runtime/08_v8_heap_sandbox.md": {
+      "source_hash": "sha256:25f377782624eae91a077e520698e837e8f096d01f46548060a6ca639db21422",
+      "translated_at": "2026-12-27T07:02:49.067796Z",
+      "dest_path": "content/research/memory-management/runtime/08_v8_heap_sandbox.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/runtime/09_msword_wasm_memory_safe.md": {
+      "source_hash": "sha256:b70cc4d2d69fe25894d2ead05745b64e7e192300a3ad9b4dc7111dd24156a91b",
+      "translated_at": "2026-12-27T07:03:11.141181Z",
+      "dest_path": "content/research/memory-management/runtime/09_msword_wasm_memory_safe.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/runtime/10_wasm_segmented_memory.md": {
+      "source_hash": "sha256:99af9fa1ada35a05ddd993a5dabba57de68bdecc456cc744a6173768435414fb",
+      "translated_at": "2026-12-27T07:03:29.916300Z",
+      "dest_path": "content/research/memory-management/runtime/10_wasm_segmented_memory.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/runtime/11_wasm_gc_2026.md": {
+      "source_hash": "sha256:fa43779f7443cc2879d80dc790156a825fe76e5de065efffda45f9e53f1f1dd8",
+      "translated_at": "2026-12-27T07:03:57.980205Z",
+      "dest_path": "content/research/memory-management/runtime/11_wasm_gc_2026.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/runtime/12_v8_cage_pointer_compression.md": {
+      "source_hash": "sha256:ad5d67173a21fb1296124085a665ff9646058c61927cc0ddd530ba568e702598",
+      "translated_at": "2026-12-27T07:04:09.856849Z",
+      "dest_path": "content/research/memory-management/runtime/12_v8_cage_pointer_compression.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/runtime/13_jit_w_xor_x_hardening.md": {
+      "source_hash": "sha256:1dd2eb31ab54971ee0585aaa78e77dde6141f9b00378188932855a9fda0c1a9d",
+      "translated_at": "2026-12-27T07:04:55.780880Z",
+      "dest_path": "content/research/memory-management/runtime/13_jit_w_xor_x_hardening.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
