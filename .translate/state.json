@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-27T05:04:06.006968Z",
+  "last_run": "2026-12-27T05:39:33.212613Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -351494,6 +351494,86 @@
       "source_hash": "sha256:f70b99acb43dd60be0cf5b1fae57d24cd3f27da654b1e7bab1a925e375c07bd9",
       "translated_at": "2026-12-27T05:04:06.006938Z",
       "dest_path": "content/research/memory-management/hardware/06_arm_pac_bti.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/hardware/07_intel_cet_shadowstack.md": {
+      "source_hash": "sha256:0a17cd3ea2323c0a8777800b3ec5a7e5b4f5dd4feb5bbf1a1624b2328f810542",
+      "translated_at": "2026-12-27T05:38:40.480365Z",
+      "dest_path": "content/research/memory-management/hardware/07_intel_cet_shadowstack.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/hardware/08_markus_use_after_free.md": {
+      "source_hash": "sha256:12e8c2f64da3d0bc18400ec5b5a925780a99a79572ea8a39cec6c953e3de301a",
+      "translated_at": "2026-12-27T05:38:49.358430Z",
+      "dest_path": "content/research/memory-management/hardware/08_markus_use_after_free.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/hardware/09_scudo_hardened_allocators.md": {
+      "source_hash": "sha256:3856698c67de565583206df280e5363732a242974fe7936b0777905938bcae06",
+      "translated_at": "2026-12-27T05:39:02.403867Z",
+      "dest_path": "content/research/memory-management/hardware/09_scudo_hardened_allocators.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/hardware/10_intel_lam_x86_tag.md": {
+      "source_hash": "sha256:c62958c348faa3e49c6623fb392568cb8905a6158a38d38525b985ab567e38d0",
+      "translated_at": "2026-12-27T05:39:09.816023Z",
+      "dest_path": "content/research/memory-management/hardware/10_intel_lam_x86_tag.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/industry/01_microsoft_70_percent.md": {
+      "source_hash": "sha256:96d7cccbca30a87db2c5d42aa74337f3fd3f4ba2a12f27df1fa292ea3bfc2a15",
+      "translated_at": "2026-12-27T05:39:13.964557Z",
+      "dest_path": "content/research/memory-management/industry/01_microsoft_70_percent.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/industry/02_google_chrome_rust_android.md": {
+      "source_hash": "sha256:236015e931bbbae4e14601d7f8e2270b46485efd43e95b18ce40398f972c0f02",
+      "translated_at": "2026-12-27T05:39:19.640070Z",
+      "dest_path": "content/research/memory-management/industry/02_google_chrome_rust_android.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/industry/03_cisa_secure_by_design_2026.md": {
+      "source_hash": "sha256:bc514e1ac67296569175e3bc8e9041a7a36f1baccd46a400a0aaa65c1441ba69",
+      "translated_at": "2026-12-27T05:39:22.369077Z",
+      "dest_path": "content/research/memory-management/industry/03_cisa_secure_by_design_2026.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/industry/04_nsa_software_memory_safety.md": {
+      "source_hash": "sha256:1ffd051ff45fa846b150a650264d68f49e0cb1a6921eff37fbd219757921803a",
+      "translated_at": "2026-12-27T05:39:25.157834Z",
+      "dest_path": "content/research/memory-management/industry/04_nsa_software_memory_safety.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/industry/05_white_house_omb_2024.md": {
+      "source_hash": "sha256:4dbde9d85e410be7a95897735cb0e4b4995c3a38d936506d4d859f058fd92813",
+      "translated_at": "2026-12-27T05:39:29.807165Z",
+      "dest_path": "content/research/memory-management/industry/05_white_house_omb_2024.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/industry/06_dod_safe_languages_2026.md": {
+      "source_hash": "sha256:63703766ce734e1c655374a962814e76dda9ddcefe15c7c6dc52a80cd7d475f1",
+      "translated_at": "2026-12-27T05:39:33.212583Z",
+      "dest_path": "content/research/memory-management/industry/06_dod_safe_languages_2026.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
