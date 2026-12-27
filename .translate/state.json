@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-27T09:35:51.683923Z",
+  "last_run": "2026-12-27T10:06:19.543775Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -352214,6 +352214,86 @@
       "source_hash": "sha256:b09a0e24b5e220e1649e456875391d834eac9823bfcaa52eb7108317439ae6cc",
       "translated_at": "2026-12-27T09:35:51.683897Z",
       "dest_path": "content/write/book/autodiff/04/2.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/autodiff/04/3.md": {
+      "source_hash": "sha256:82ac76645eaf462aebb22d14bfda2c57da8a7eb7f268e54616c7b0487ea89bbd",
+      "translated_at": "2026-12-27T10:02:29.547531Z",
+      "dest_path": "content/write/book/autodiff/04/3.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/autodiff/04/4.md": {
+      "source_hash": "sha256:4539c596ef6d43809182d3a0c1fee6ae20643b1cab9ab9d70b057d2688a5fa54",
+      "translated_at": "2026-12-27T10:02:59.253212Z",
+      "dest_path": "content/write/book/autodiff/04/4.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/autodiff/04/5.md": {
+      "source_hash": "sha256:4daa7c2d2828a4e509353986919c1dc0ef53ad82c4ffb797942e7aa09cc65516",
+      "translated_at": "2026-12-27T10:03:21.657575Z",
+      "dest_path": "content/write/book/autodiff/04/5.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/autodiff/04/6.md": {
+      "source_hash": "sha256:00aceac545b997d7a8e8324d36a539a374f96c284f2e0f618caab39f945f2edd",
+      "translated_at": "2026-12-27T10:03:43.937712Z",
+      "dest_path": "content/write/book/autodiff/04/6.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/autodiff/04/7.md": {
+      "source_hash": "sha256:1efeebc35b2621119b65b5e88d571064a0caa510fe297a0b50542d71e533a95c",
+      "translated_at": "2026-12-27T10:04:23.986325Z",
+      "dest_path": "content/write/book/autodiff/04/7.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/autodiff/04/8.md": {
+      "source_hash": "sha256:4c3ed633bc93c9181da90995a2638e8e9092bf695b7e7d086c8a292390993d07",
+      "translated_at": "2026-12-27T10:04:41.914098Z",
+      "dest_path": "content/write/book/autodiff/04/8.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/autodiff/04/9.md": {
+      "source_hash": "sha256:ab92d2e433981c6af6b9104be9e183cb9d5cb0996eee46d97a6cf20d877aadf9",
+      "translated_at": "2026-12-27T10:04:51.344035Z",
+      "dest_path": "content/write/book/autodiff/04/9.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/autodiff/05/1.md": {
+      "source_hash": "sha256:1f86b3db7abe0b7ef56023aad471dff601ef0c2189d186297a53ce6d5838c0e2",
+      "translated_at": "2026-12-27T10:05:15.444959Z",
+      "dest_path": "content/write/book/autodiff/05/1.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/autodiff/05/2.md": {
+      "source_hash": "sha256:97aceb0549cac287dad0c5b302b92c13fb5f2ef396c2bc3424f523c262ff7a40",
+      "translated_at": "2026-12-27T10:05:49.139102Z",
+      "dest_path": "content/write/book/autodiff/05/2.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/autodiff/05/3.md": {
+      "source_hash": "sha256:a0cd9166669c89a3f8fddea80c3eac9c375853b2fee0e16f63dbd7d6efaf8198",
+      "translated_at": "2026-12-27T10:06:19.543747Z",
+      "dest_path": "content/write/book/autodiff/05/3.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
