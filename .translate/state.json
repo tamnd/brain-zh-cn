@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-27T07:04:55.780910Z",
+  "last_run": "2026-12-27T07:32:39.592400Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -351814,6 +351814,86 @@
       "source_hash": "sha256:1dd2eb31ab54971ee0585aaa78e77dde6141f9b00378188932855a9fda0c1a9d",
       "translated_at": "2026-12-27T07:04:55.780880Z",
       "dest_path": "content/research/memory-management/runtime/13_jit_w_xor_x_hardening.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/runtime/14_spectre_jit_mitigations.md": {
+      "source_hash": "sha256:d8932fd2ad4b24f9ef22b120487c3d1eca44237894656c44b9fdc89108b4480e",
+      "translated_at": "2026-12-27T07:31:50.324112Z",
+      "dest_path": "content/research/memory-management/runtime/14_spectre_jit_mitigations.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/runtime/15_android_scudo_in_managed_runtime.md": {
+      "source_hash": "sha256:2e12ecfb3c546c349be1ee1e5d8d257dfa43ff49a86b762defe16f4fcb23b343",
+      "translated_at": "2026-12-27T07:31:56.664936Z",
+      "dest_path": "content/research/memory-management/runtime/15_android_scudo_in_managed_runtime.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/verification/01_rustbelt_iris.md": {
+      "source_hash": "sha256:0e57ea64500423f5df478135aa7252cb01cbe1497ff725570e6cbed8d73313f2",
+      "translated_at": "2026-12-27T07:32:05.595824Z",
+      "dest_path": "content/research/memory-management/verification/01_rustbelt_iris.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/verification/02_verus.md": {
+      "source_hash": "sha256:169faef6bcf77c82b8fac02fb82d4759a8dd966e6c2498aa42829259ca089b29",
+      "translated_at": "2026-12-27T07:32:10.000478Z",
+      "dest_path": "content/research/memory-management/verification/02_verus.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/verification/03_creusot.md": {
+      "source_hash": "sha256:dcccdf0318edced8f962bff6a304b708495f8a8b598d40c70289ea284638db7a",
+      "translated_at": "2026-12-27T07:32:15.050811Z",
+      "dest_path": "content/research/memory-management/verification/03_creusot.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/verification/04_kani.md": {
+      "source_hash": "sha256:0e2e31468a39155266cde2c39e7d4d48c31393f59d27a2e44b86aa7c789b115e",
+      "translated_at": "2026-12-27T07:32:22.765972Z",
+      "dest_path": "content/research/memory-management/verification/04_kani.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/verification/05_aeneas.md": {
+      "source_hash": "sha256:567f178d39058226d5ef8df562f1d6a6794129a8c0fde0d5540576489727d402",
+      "translated_at": "2026-12-27T07:32:26.912219Z",
+      "dest_path": "content/research/memory-management/verification/05_aeneas.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/verification/06_compcert_verified_compiler.md": {
+      "source_hash": "sha256:405d1f14ddd21f224bf3a8088366e4e9a1e2295c027ee50108c269d7acf68f58",
+      "translated_at": "2026-12-27T07:32:30.676574Z",
+      "dest_path": "content/research/memory-management/verification/06_compcert_verified_compiler.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/verification/07_cakeml_verified_jit.md": {
+      "source_hash": "sha256:7a3a689a898eea08e254270b9991ee63fcf4624dff64ba5f4e2d00cf80b6d3da",
+      "translated_at": "2026-12-27T07:32:32.975176Z",
+      "dest_path": "content/research/memory-management/verification/07_cakeml_verified_jit.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/verification/08_formal_models_of_borrow_check.md": {
+      "source_hash": "sha256:2e932c990daaa6a8e53796a53f5654ef9479a5a0f4a56cc82814dd94930de340",
+      "translated_at": "2026-12-27T07:32:39.592367Z",
+      "dest_path": "content/research/memory-management/verification/08_formal_models_of_borrow_check.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
