@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-27T04:51:59.201502Z",
+  "last_run": "2026-12-27T05:04:06.006968Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -351414,6 +351414,86 @@
       "source_hash": "sha256:840b4c6aa685fb001d6cb37e5e5de0b4afddf494293a6a1b9b49e629d48f612b",
       "translated_at": "2026-12-27T04:51:59.201471Z",
       "dest_path": "content/research/assembly/targets/03_aarch64_aapcs.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/targets/04_aarch64_windows.md": {
+      "source_hash": "sha256:ba49d5aff4ec4928b50a6f5a9a9a525c5c50ca56d37493bf3b3222b086ef1273",
+      "translated_at": "2026-12-27T05:02:12.580911Z",
+      "dest_path": "content/research/assembly/targets/04_aarch64_windows.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/targets/05_riscv64.md": {
+      "source_hash": "sha256:cb24c8b75e6399c335a975b4c717e38e818468de69beadebd362613d67e9768b",
+      "translated_at": "2026-12-27T05:02:22.386091Z",
+      "dest_path": "content/research/assembly/targets/05_riscv64.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/targets/06_wasm.md": {
+      "source_hash": "sha256:5b80b8bcf4c0196155d8a27841d5d6ea8b486202f647424d14b75cdde16ddbb9",
+      "translated_at": "2026-12-27T05:02:34.481452Z",
+      "dest_path": "content/research/assembly/targets/06_wasm.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/assembly/targets/07_other_isas.md": {
+      "source_hash": "sha256:9f5a795e8eb7ffb5f01316a352e45f0e6452379613dc84bb24165184735fd13e",
+      "translated_at": "2026-12-27T05:02:41.990674Z",
+      "dest_path": "content/research/assembly/targets/07_other_isas.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/hardware/01_cheri_ng.md": {
+      "source_hash": "sha256:8c586513b12066f8fe2e14335ad604b1007e6659b289448d024c03ff8e84b455",
+      "translated_at": "2026-12-27T05:02:57.399801Z",
+      "dest_path": "content/research/memory-management/hardware/01_cheri_ng.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/hardware/02_morello.md": {
+      "source_hash": "sha256:d299b916f99af995caa5a9ca1631b26076cfe4156b56b1aa21876252805cafd4",
+      "translated_at": "2026-12-27T05:03:08.856748Z",
+      "dest_path": "content/research/memory-management/hardware/02_morello.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/hardware/03_cheriot.md": {
+      "source_hash": "sha256:f7600476c622ae8456ba0132cb5ac666ed4cf4a2d1b6937d8bbc18ad40467e1b",
+      "translated_at": "2026-12-27T05:03:15.010625Z",
+      "dest_path": "content/research/memory-management/hardware/03_cheriot.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/hardware/04_mte.md": {
+      "source_hash": "sha256:d3442155567853f79cdd2188e6ad4f03a959c07572ee0c12a847c7a28681c90c",
+      "translated_at": "2026-12-27T05:03:29.922378Z",
+      "dest_path": "content/research/memory-management/hardware/04_mte.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/hardware/05_mte_in_managed_runtime.md": {
+      "source_hash": "sha256:1eb36dcac0a2e94d8dde1377c45f3c3bb1059475a00f98ab2b8c6ff64b59cd2b",
+      "translated_at": "2026-12-27T05:03:38.227388Z",
+      "dest_path": "content/research/memory-management/hardware/05_mte_in_managed_runtime.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/research/memory-management/hardware/06_arm_pac_bti.md": {
+      "source_hash": "sha256:f70b99acb43dd60be0cf5b1fae57d24cd3f27da654b1e7bab1a925e375c07bd9",
+      "translated_at": "2026-12-27T05:04:06.006938Z",
+      "dest_path": "content/research/memory-management/hardware/06_arm_pac_bti.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
