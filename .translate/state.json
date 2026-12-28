@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-28T04:36:41.189212Z",
+  "last_run": "2026-12-28T05:03:17.017750Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -355020,7 +355020,7 @@
     },
     "content/en/write/book/dl-pytorch/08/26/5.md": {
       "source_hash": "sha256:704af2fd59c9541713616bbdc494379d4e4b9bbceb4dc0425b30ed80b98ce9c9",
-      "translated_at": "2026-12-28T04:32:43.903830Z",
+      "translated_at": "2026-12-28T04:08:33.453112Z",
       "dest_path": "content/write/book/dl-pytorch/08/26/5.md",
       "status": "done",
       "tokens_used": 0,
@@ -355028,7 +355028,7 @@
     },
     "content/en/write/book/dl-pytorch/08/26/6.md": {
       "source_hash": "sha256:16aabb16c51944ae441298cb35681babe14532cb6b8cec69b6833440de43a391",
-      "translated_at": "2026-12-28T04:33:03.586149Z",
+      "translated_at": "2026-12-28T04:09:12.893948Z",
       "dest_path": "content/write/book/dl-pytorch/08/26/6.md",
       "status": "done",
       "tokens_used": 0,
@@ -355036,7 +355036,7 @@
     },
     "content/en/write/book/dl-pytorch/08/26/7.md": {
       "source_hash": "sha256:2d29fbf36423c1b2627fda1426791b42f0cc320ba68c13a28d3fd82f48326433",
-      "translated_at": "2026-12-28T04:33:17.979794Z",
+      "translated_at": "2026-12-28T04:09:44.564126Z",
       "dest_path": "content/write/book/dl-pytorch/08/26/7.md",
       "status": "done",
       "tokens_used": 0,
@@ -355044,7 +355044,7 @@
     },
     "content/en/write/book/dl-pytorch/08/26/8.md": {
       "source_hash": "sha256:e35cb6eccc343401fc45e715f332d546f76a3e79aa4c05b08821be9f651b4799",
-      "translated_at": "2026-12-28T04:33:29.422343Z",
+      "translated_at": "2026-12-28T04:10:08.262603Z",
       "dest_path": "content/write/book/dl-pytorch/08/26/8.md",
       "status": "done",
       "tokens_used": 0,
@@ -355052,7 +355052,7 @@
     },
     "content/en/write/book/dl-pytorch/08/27/1.md": {
       "source_hash": "sha256:dda897cf6bff019ede2e41454fb250627e9ecb3de63485c50040cf3aed4c215b",
-      "translated_at": "2026-12-28T04:34:21.651164Z",
+      "translated_at": "2026-12-28T04:11:46.736015Z",
       "dest_path": "content/write/book/dl-pytorch/08/27/1.md",
       "status": "done",
       "tokens_used": 0,
@@ -355060,7 +355060,7 @@
     },
     "content/en/write/book/dl-pytorch/08/27/2.md": {
       "source_hash": "sha256:4935847481672ef90064efbdb09b6fe19ce9068755f22da18999c447cde8e8a6",
-      "translated_at": "2026-12-28T04:34:51.880339Z",
+      "translated_at": "2026-12-28T04:12:36.509470Z",
       "dest_path": "content/write/book/dl-pytorch/08/27/2.md",
       "status": "done",
       "tokens_used": 0,
@@ -355068,7 +355068,7 @@
     },
     "content/en/write/book/dl-pytorch/08/27/3.md": {
       "source_hash": "sha256:f95a587eca34a90f9e3d5c967d6573320bbd9a702bc02aa866d69b280454ed62",
-      "translated_at": "2026-12-28T04:35:20.116784Z",
+      "translated_at": "2026-12-28T04:13:33.760513Z",
       "dest_path": "content/write/book/dl-pytorch/08/27/3.md",
       "status": "done",
       "tokens_used": 0,
@@ -355076,7 +355076,7 @@
     },
     "content/en/write/book/dl-pytorch/08/27/4.md": {
       "source_hash": "sha256:7500064f879a76d7fb5f94dcbd857f1f20f8086cb798fe3c7ca0312b6e377663",
-      "translated_at": "2026-12-28T04:35:54.937723Z",
+      "translated_at": "2026-12-28T04:14:49.808882Z",
       "dest_path": "content/write/book/dl-pytorch/08/27/4.md",
       "status": "done",
       "tokens_used": 0,
@@ -355084,7 +355084,7 @@
     },
     "content/en/write/book/dl-pytorch/08/27/5.md": {
       "source_hash": "sha256:3eed9c473802f1df0846a2f1c46ac8bd42705f14b88250468b317aa5014c94e4",
-      "translated_at": "2026-12-28T04:36:23.694593Z",
+      "translated_at": "2026-12-28T04:15:44.291384Z",
       "dest_path": "content/write/book/dl-pytorch/08/27/5.md",
       "status": "done",
       "tokens_used": 0,
@@ -355092,8 +355092,88 @@
     },
     "content/en/write/book/dl-pytorch/08/27/6.md": {
       "source_hash": "sha256:9e9ef11b15a295d1ac316fdeac4d24c3534e29cdf547f428af7f60436cd51224",
-      "translated_at": "2026-12-28T04:36:41.189185Z",
+      "translated_at": "2026-12-28T04:16:23.612113Z",
       "dest_path": "content/write/book/dl-pytorch/08/27/6.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/dl-pytorch/08/27/7.md": {
+      "source_hash": "sha256:214ae175c290979dfd19119efc54f543c33b9eafd8e120c0cbdafed38da0f7f1",
+      "translated_at": "2026-12-28T04:58:35.777323Z",
+      "dest_path": "content/write/book/dl-pytorch/08/27/7.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/dl-pytorch/08/27/8.md": {
+      "source_hash": "sha256:fe9de17ae926c343a1a9d80af527eb1622f0e355bcb91c0c7362ac0e9a93c1a6",
+      "translated_at": "2026-12-28T04:59:01.082058Z",
+      "dest_path": "content/write/book/dl-pytorch/08/27/8.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/dl-pytorch/08/28/1.md": {
+      "source_hash": "sha256:e83561387b70b0f084520cfeebd8baf7a918fe6bccf34cb1789be7e0b523dba8",
+      "translated_at": "2026-12-28T04:59:34.565509Z",
+      "dest_path": "content/write/book/dl-pytorch/08/28/1.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/dl-pytorch/08/28/2.md": {
+      "source_hash": "sha256:4a6b439b9c336d6e5942528fff0c2270f96065cff5d31e6fa9505e00dfe742df",
+      "translated_at": "2026-12-28T04:59:53.690713Z",
+      "dest_path": "content/write/book/dl-pytorch/08/28/2.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/dl-pytorch/08/28/3.md": {
+      "source_hash": "sha256:5f978b8444094c609bf67d058363248758a2ed29702f6ba043668ad912f34008",
+      "translated_at": "2026-12-28T05:00:05.843287Z",
+      "dest_path": "content/write/book/dl-pytorch/08/28/3.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/dl-pytorch/08/28/4.md": {
+      "source_hash": "sha256:9b8684a94f7a22584286acaa2bb2969200b2b8792a9b27375b3054be15984e78",
+      "translated_at": "2026-12-28T05:00:25.083597Z",
+      "dest_path": "content/write/book/dl-pytorch/08/28/4.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/dl-pytorch/08/28/5.md": {
+      "source_hash": "sha256:9e7c61c736aabf0d5c345b2fdcb3fd3ff6d59c34cc6ceac7be5a184a579949f4",
+      "translated_at": "2026-12-28T05:00:46.184109Z",
+      "dest_path": "content/write/book/dl-pytorch/08/28/5.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/dl-pytorch/08/28/6.md": {
+      "source_hash": "sha256:7ca034e66053896cdc4fa8c3ab5475b605ace89bcfcf7b8f3e411c3cfc6598e8",
+      "translated_at": "2026-12-28T05:01:42.569885Z",
+      "dest_path": "content/write/book/dl-pytorch/08/28/6.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/dl-pytorch/09/29/1.md": {
+      "source_hash": "sha256:cc4e47662c1dcfc364df537540115e8d7a6884ad0e6bb63feef3301db9bf6ba8",
+      "translated_at": "2026-12-28T05:02:51.616591Z",
+      "dest_path": "content/write/book/dl-pytorch/09/29/1.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/dl-pytorch/09/29/2.md": {
+      "source_hash": "sha256:e7b48c5ff8ae81e57b973ff34042f5e27e6a3ccd538ef8f368ea063794a8343b",
+      "translated_at": "2026-12-28T05:03:17.017699Z",
+      "dest_path": "content/write/book/dl-pytorch/09/29/2.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
