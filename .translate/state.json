@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-28T19:04:50.645599Z",
+  "last_run": "2026-12-28T19:39:32.316190Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -357334,6 +357334,86 @@
       "source_hash": "sha256:03c2c7b6e60d27ae0a93de34887a2beb31e741ba1759dddac699cce35bb1a63b",
       "translated_at": "2026-12-28T19:04:50.645568Z",
       "dest_path": "content/write/book/learn/zig/app/5.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/learn/zig/app/6.md": {
+      "source_hash": "sha256:bb37313f3566915644165eed7665615dc7e2d1cfad22fd3f88267cce3b60bc2d",
+      "translated_at": "2026-12-28T19:32:08.649703Z",
+      "dest_path": "content/write/book/learn/zig/app/6.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/learn/zig/app/7.md": {
+      "source_hash": "sha256:16b5fcc6b87fc9c2a8b225feae4a49217b8d9e6e5b93be777def1a3a56830925",
+      "translated_at": "2026-12-28T19:32:32.015336Z",
+      "dest_path": "content/write/book/learn/zig/app/7.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/learn/zig/app/8.md": {
+      "source_hash": "sha256:09a552a03ad4d1833d79472fee6f88a03aded82939bcbfff1aa4ffbd1f40665a",
+      "translated_at": "2026-12-28T19:32:54.957766Z",
+      "dest_path": "content/write/book/learn/zig/app/8.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/learn/zig/app/9.md": {
+      "source_hash": "sha256:9bb358924fc5e5f73ec95804694b966ae9e62fd4e20f4360754aa0896b29a5e4",
+      "translated_at": "2026-12-28T19:33:21.219803Z",
+      "dest_path": "content/write/book/learn/zig/app/9.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/01/1.md": {
+      "source_hash": "sha256:3e00cd2733c6bd88b89d0da3766854d62079d090f39e77c001677e70f2db8833",
+      "translated_at": "2026-12-28T19:34:07.802972Z",
+      "dest_path": "content/write/book/linear-algebra/01/1.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/01/10.md": {
+      "source_hash": "sha256:a27f15565a71e8417d9c7b4c6226165e08f96df0ec70cbe93d3e9631804e6d22",
+      "translated_at": "2026-12-28T19:34:55.478927Z",
+      "dest_path": "content/write/book/linear-algebra/01/10.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/01/11.md": {
+      "source_hash": "sha256:f8823cfb009ce409f1ca32374a1a7ee2fc686c6eb7cb4d51466eaeee9dfe4da2",
+      "translated_at": "2026-12-28T19:36:18.133012Z",
+      "dest_path": "content/write/book/linear-algebra/01/11.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/01/12.md": {
+      "source_hash": "sha256:4eecb7b04f2433c9c22415c25e89cdb812eb0f53e9f323e93a179d71f9433f3c",
+      "translated_at": "2026-12-28T19:37:24.794915Z",
+      "dest_path": "content/write/book/linear-algebra/01/12.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/01/13.md": {
+      "source_hash": "sha256:e83ca8a67d54dd1074e1efe636c63539ab92e091f38fe2a75f8d9d74e9b4e1f5",
+      "translated_at": "2026-12-28T19:38:24.628882Z",
+      "dest_path": "content/write/book/linear-algebra/01/13.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/01/14.md": {
+      "source_hash": "sha256:9415fc08469443c6a650e9fda0b6b434d5bcc96b1caac18a8a4aef4b21ad149d",
+      "translated_at": "2026-12-28T19:39:32.316167Z",
+      "dest_path": "content/write/book/linear-algebra/01/14.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
