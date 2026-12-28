@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-28T22:17:11.574258Z",
+  "last_run": "2026-12-28T22:53:32.634954Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -357814,6 +357814,86 @@
       "source_hash": "sha256:5419311ec277732d07746338c190f1859949264f74a4cb5cccfffedc3d642e28",
       "translated_at": "2026-12-28T22:17:11.574228Z",
       "dest_path": "content/write/book/linear-algebra/04/56.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/04/57.md": {
+      "source_hash": "sha256:ac2e2af711c67a0e22db94a38f53103e9543f97c430c9003176b06fd3ef77abc",
+      "translated_at": "2026-12-28T22:34:06.354384Z",
+      "dest_path": "content/write/book/linear-algebra/04/57.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/04/58.md": {
+      "source_hash": "sha256:e248de5ea13163a239bdc33777f343ad5e7bfb3af469724d973dc3d17b6881ab",
+      "translated_at": "2026-12-28T22:38:52.801529Z",
+      "dest_path": "content/write/book/linear-algebra/04/58.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/05/59.md": {
+      "source_hash": "sha256:8b67ef30497020dc76db17d591c2f58084c09d6ceda24b320a149aac833f3d26",
+      "translated_at": "2026-12-28T22:40:13.223512Z",
+      "dest_path": "content/write/book/linear-algebra/05/59.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/05/60.md": {
+      "source_hash": "sha256:c4a274b07c45a7cd932afc50bdeb77213d76bb5248ab12ee4f0eb7eb7d9a75b9",
+      "translated_at": "2026-12-28T22:41:39.300591Z",
+      "dest_path": "content/write/book/linear-algebra/05/60.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/05/61.md": {
+      "source_hash": "sha256:026be2abed05f030489d3fa31ab5abce6401ea0889581d26207dadfda447151e",
+      "translated_at": "2026-12-28T22:43:14.685073Z",
+      "dest_path": "content/write/book/linear-algebra/05/61.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/05/62.md": {
+      "source_hash": "sha256:75f388e8b9293e5616c772008a4272d36985a20924db0e1e5581920078c60fcf",
+      "translated_at": "2026-12-28T22:44:41.893157Z",
+      "dest_path": "content/write/book/linear-algebra/05/62.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/05/63.md": {
+      "source_hash": "sha256:d1094f0603ee402d55cd2c0663fb0ff6f5263c33a24a255b2bd36a2021d17a80",
+      "translated_at": "2026-12-28T22:47:01.322056Z",
+      "dest_path": "content/write/book/linear-algebra/05/63.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/05/64.md": {
+      "source_hash": "sha256:79cae0e67434826edad0347c0a10233ab3bf693cc5e9d52d9787e00d880bb614",
+      "translated_at": "2026-12-28T22:48:50.544325Z",
+      "dest_path": "content/write/book/linear-algebra/05/64.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/05/65.md": {
+      "source_hash": "sha256:58edd4c4a77809efc7ad3825f1d1d10645b4c5d9e59f33bf0bfc8504b8da48bc",
+      "translated_at": "2026-12-28T22:51:58.386843Z",
+      "dest_path": "content/write/book/linear-algebra/05/65.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/05/66.md": {
+      "source_hash": "sha256:bbaac1b1395de6f3aca8867df47334843362a8159c00f2b7342431e10b01bf68",
+      "translated_at": "2026-12-28T22:53:32.634924Z",
+      "dest_path": "content/write/book/linear-algebra/05/66.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
