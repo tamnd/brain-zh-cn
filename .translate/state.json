@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-28T16:06:03.688719Z",
+  "last_run": "2026-12-28T16:36:04.754607Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -356854,6 +356854,86 @@
       "source_hash": "sha256:53d8607457378db9a463ce26712df69ee0a1c2783bc352a4161176173b752424",
       "translated_at": "2026-12-28T16:06:03.688695Z",
       "dest_path": "content/write/book/learn/zig/14/7.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/learn/zig/14/8.md": {
+      "source_hash": "sha256:dbc79328e068673b9da04dd5c605f9c58e99a6b61b5c6043bd5e51c32780128d",
+      "translated_at": "2026-12-28T16:32:07.607530Z",
+      "dest_path": "content/write/book/learn/zig/14/8.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/learn/zig/14/9.md": {
+      "source_hash": "sha256:aaf0b83ddb1499002fcafe22cdebbe192b3a1da466ddb9947309788db2852eec",
+      "translated_at": "2026-12-28T16:32:33.509218Z",
+      "dest_path": "content/write/book/learn/zig/14/9.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/learn/zig/15/1.md": {
+      "source_hash": "sha256:cc53cce876d5e04e2aa6b15331c78e9f8d0ff6e994776cb5421bf1ee36cbbdb5",
+      "translated_at": "2026-12-28T16:33:04.844660Z",
+      "dest_path": "content/write/book/learn/zig/15/1.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/learn/zig/15/2.md": {
+      "source_hash": "sha256:bc21f4760372c6ecb8c1c1dac877b9abae93f37525b26a4dd0f93bfb1a2d8114",
+      "translated_at": "2026-12-28T16:33:40.494923Z",
+      "dest_path": "content/write/book/learn/zig/15/2.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/learn/zig/15/3.md": {
+      "source_hash": "sha256:f335d93e801a328e3731272276b8fb31982b6e0ecc59d6317727a166bf765153",
+      "translated_at": "2026-12-28T16:34:07.820117Z",
+      "dest_path": "content/write/book/learn/zig/15/3.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/learn/zig/15/4.md": {
+      "source_hash": "sha256:88da7fd33e486c9e9953516c6035f9eeef567fcdea6d2669d442517858ad0e4a",
+      "translated_at": "2026-12-28T16:34:37.060396Z",
+      "dest_path": "content/write/book/learn/zig/15/4.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/learn/zig/15/5.md": {
+      "source_hash": "sha256:46290ef1fd299d005fb1de24d75663a798b1ad51de994a127768a335572a3282",
+      "translated_at": "2026-12-28T16:35:00.227758Z",
+      "dest_path": "content/write/book/learn/zig/15/5.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/learn/zig/15/6.md": {
+      "source_hash": "sha256:12372c1e0a32bb50c70621b53e63d50f1e8314a38e6b805a1554bffc6836930b",
+      "translated_at": "2026-12-28T16:35:19.004366Z",
+      "dest_path": "content/write/book/learn/zig/15/6.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/learn/zig/15/7.md": {
+      "source_hash": "sha256:113ae43072f8e28718d0994019eb6aa6d2b23c90adbfa5814a2ddffa1bab14fe",
+      "translated_at": "2026-12-28T16:35:45.490327Z",
+      "dest_path": "content/write/book/learn/zig/15/7.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/learn/zig/15/8.md": {
+      "source_hash": "sha256:429a1706da5663dfad1da54f3b5315c88300da3d51dc91c34b2f9883ba74ff40",
+      "translated_at": "2026-12-28T16:36:04.754584Z",
+      "dest_path": "content/write/book/learn/zig/15/8.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
