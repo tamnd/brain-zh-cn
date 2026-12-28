@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-28T05:46:28.859611Z",
+  "last_run": "2026-12-28T06:13:55.380774Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -355254,6 +355254,86 @@
       "source_hash": "sha256:e676b1e7936ad6ef589602e905a8b6c22f22beecd8a749959e07f4fff56fed66",
       "translated_at": "2026-12-28T05:46:28.859587Z",
       "dest_path": "content/write/book/dl-pytorch/09/30/5.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/dl-pytorch/09/30/6.md": {
+      "source_hash": "sha256:1e793432d077a56b3e553bb0a343f3873bc2695a473b05888af6a2560f18db27",
+      "translated_at": "2026-12-28T06:10:04.493479Z",
+      "dest_path": "content/write/book/dl-pytorch/09/30/6.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/dl-pytorch/09/31/1.md": {
+      "source_hash": "sha256:8f2d951c06ad87e3cea3dd2464288b48a1b0f03383b2d7d947c49c8531b60008",
+      "translated_at": "2026-12-28T06:10:42.969449Z",
+      "dest_path": "content/write/book/dl-pytorch/09/31/1.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/dl-pytorch/09/31/2.md": {
+      "source_hash": "sha256:5042d9724d967d8113d4dd8b8796acfc16510508d6897cadecb17a60698080ec",
+      "translated_at": "2026-12-28T06:11:07.457495Z",
+      "dest_path": "content/write/book/dl-pytorch/09/31/2.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/dl-pytorch/09/31/3.md": {
+      "source_hash": "sha256:a25c3643c0be0278898c85f3d43dfd7e7599c4fc38bc4a0fe7853f55210a07c6",
+      "translated_at": "2026-12-28T06:11:27.523043Z",
+      "dest_path": "content/write/book/dl-pytorch/09/31/3.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/dl-pytorch/09/31/4.md": {
+      "source_hash": "sha256:820d798f314a70e13e4742913a82fd3b67b05a9b712a01677a9cfcd701b29bd9",
+      "translated_at": "2026-12-28T06:11:55.092480Z",
+      "dest_path": "content/write/book/dl-pytorch/09/31/4.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/dl-pytorch/09/31/5.md": {
+      "source_hash": "sha256:d49f022f429837d6eb8738a8bc44dca3e9812bc4207c2427f436ed960120793d",
+      "translated_at": "2026-12-28T06:12:11.795055Z",
+      "dest_path": "content/write/book/dl-pytorch/09/31/5.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/dl-pytorch/09/32/1.md": {
+      "source_hash": "sha256:4d24c0d7a304d5659b7eb540eb2a6e2977170afd3b6d7530d753dfa9c6819ee3",
+      "translated_at": "2026-12-28T06:12:48.329656Z",
+      "dest_path": "content/write/book/dl-pytorch/09/32/1.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/dl-pytorch/09/32/2.md": {
+      "source_hash": "sha256:3210eaf3c2f81a460c97b0291cc28744f49c4dafc4d7e67ada63714406c9bb12",
+      "translated_at": "2026-12-28T06:13:09.913823Z",
+      "dest_path": "content/write/book/dl-pytorch/09/32/2.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/dl-pytorch/09/32/3.md": {
+      "source_hash": "sha256:869e0cdeb06e057ddd1ad964c8882b8ae97dad3a90c5f3dda26a2edc98a16f10",
+      "translated_at": "2026-12-28T06:13:33.164434Z",
+      "dest_path": "content/write/book/dl-pytorch/09/32/3.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/dl-pytorch/09/32/4.md": {
+      "source_hash": "sha256:8f1f6dfd367163f49887eeb353c16b33bc6ea791777bf6459f1fb9472342ab48",
+      "translated_at": "2026-12-28T06:13:55.380748Z",
+      "dest_path": "content/write/book/dl-pytorch/09/32/4.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
