@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-29T02:15:45.286326Z",
+  "last_run": "2026-12-29T02:54:55.640072Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -358454,6 +358454,86 @@
       "source_hash": "sha256:fc4aeb835428ecf23655e772f94d639da9c3455979480fbfa0aaee01762f505b",
       "translated_at": "2026-12-29T02:15:45.286299Z",
       "dest_path": "content/write/book/linear-algebra/10/136.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/10/137.md": {
+      "source_hash": "sha256:5bfd71e13d398dc55eddd958d8a6b1dbc4c26ca4d5ad0c03aeb9031fd843c93e",
+      "translated_at": "2026-12-29T02:44:50.700516Z",
+      "dest_path": "content/write/book/linear-algebra/10/137.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/10/138.md": {
+      "source_hash": "sha256:92a53c5fd2e74aa9b5ec6a35676e7d09c4f596ee201f32bf65e7751085e5c63e",
+      "translated_at": "2026-12-29T02:45:28.365995Z",
+      "dest_path": "content/write/book/linear-algebra/10/138.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/10/139.md": {
+      "source_hash": "sha256:205a78f445b5cdb639b7454f549a469facf87dc54474dceb8375d318c45d457a",
+      "translated_at": "2026-12-29T02:46:03.389237Z",
+      "dest_path": "content/write/book/linear-algebra/10/139.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/10/140.md": {
+      "source_hash": "sha256:825dae00632542aa9bb9a3acaf823dbecbe397cbb107e14c06fa599ad5b4dec2",
+      "translated_at": "2026-12-29T02:46:33.889790Z",
+      "dest_path": "content/write/book/linear-algebra/10/140.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/app/a.md": {
+      "source_hash": "sha256:8a6034144ad223582dc5fe3bf6138b8603e26676e12b269448c4fbad5604e96a",
+      "translated_at": "2026-12-29T02:48:13.559582Z",
+      "dest_path": "content/write/book/linear-algebra/app/a.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/app/b.md": {
+      "source_hash": "sha256:27db45adae661a8b40bc08409fbbb94c2ecb0b37c0c6711d006eeda40b2ca10d",
+      "translated_at": "2026-12-29T02:48:51.191905Z",
+      "dest_path": "content/write/book/linear-algebra/app/b.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/app/c.md": {
+      "source_hash": "sha256:fd75cd2a3028a12bbaad5f914ed40848b286181243bd3f869c091b785e36289f",
+      "translated_at": "2026-12-29T02:51:14.100080Z",
+      "dest_path": "content/write/book/linear-algebra/app/c.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/app/d.md": {
+      "source_hash": "sha256:d4dd7d2d8244d39bf57573e95672a01f2537382d362799ae7e3d2a0b38438d75",
+      "translated_at": "2026-12-29T02:53:19.287656Z",
+      "dest_path": "content/write/book/linear-algebra/app/d.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/app/e.md": {
+      "source_hash": "sha256:32ffc6f60c6556721a3916fbab46b395169d0b1198609c8a37d3c17be71b4dae",
+      "translated_at": "2026-12-29T02:54:13.671346Z",
+      "dest_path": "content/write/book/linear-algebra/app/e.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/app/f.md": {
+      "source_hash": "sha256:a02e50bfd63921f2cb132720d4b7d3c91d3a77b0dbe3cc0408c74dc625fa4842",
+      "translated_at": "2026-12-29T02:54:55.640037Z",
+      "dest_path": "content/write/book/linear-algebra/app/f.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
