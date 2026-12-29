@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-29T01:16:54.807283Z",
+  "last_run": "2026-12-29T01:53:40.337372Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -358294,6 +358294,86 @@
       "source_hash": "sha256:e82fcb95e46c1c31420900644c3b7e14a02a46610e7dedbb9364aaf789fc334c",
       "translated_at": "2026-12-29T01:16:54.807258Z",
       "dest_path": "content/write/book/linear-algebra/09/116.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/09/117.md": {
+      "source_hash": "sha256:8ead02931054f33beba18a812fb713662ab1d21c3403521aba577d828dbe6e0b",
+      "translated_at": "2026-12-29T01:41:26.521706Z",
+      "dest_path": "content/write/book/linear-algebra/09/117.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/09/118.md": {
+      "source_hash": "sha256:d6c077a3f924abb927b832ef30aab3dab698f75a3c2144524b6f8d4601c93086",
+      "translated_at": "2026-12-29T01:43:05.396486Z",
+      "dest_path": "content/write/book/linear-algebra/09/118.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/09/119.md": {
+      "source_hash": "sha256:cb14c9f07fb4fe6a12833cb6d0d2a412f2de87b66787bf7d1486537569782cc2",
+      "translated_at": "2026-12-29T01:44:33.071655Z",
+      "dest_path": "content/write/book/linear-algebra/09/119.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/09/120.md": {
+      "source_hash": "sha256:28b73384eb6f05c7b46c64b5cc55f2563865a7026f3065246f84e8d5da429f0c",
+      "translated_at": "2026-12-29T01:45:41.808577Z",
+      "dest_path": "content/write/book/linear-algebra/09/120.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/09/121.md": {
+      "source_hash": "sha256:4265f21382276862bac4dcdaf641a436f1423e35a372f64fa6e75b76bc5711d4",
+      "translated_at": "2026-12-29T01:47:03.599125Z",
+      "dest_path": "content/write/book/linear-algebra/09/121.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/09/122.md": {
+      "source_hash": "sha256:9defa3b861080bbeb09b2b6d813df3d133d6d64d07119ae51a45292e3d18fcea",
+      "translated_at": "2026-12-29T01:48:18.518523Z",
+      "dest_path": "content/write/book/linear-algebra/09/122.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/09/123.md": {
+      "source_hash": "sha256:a7c832cfd0ee5bfd19e4e49e1f91610b1bbfaecb2dbfdc331aec9231b07910dd",
+      "translated_at": "2026-12-29T01:50:11.880617Z",
+      "dest_path": "content/write/book/linear-algebra/09/123.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/09/124.md": {
+      "source_hash": "sha256:4ab761c8c108e1f904e73622b35734c0a62853b4f45acaa1c765e645cbd6b523",
+      "translated_at": "2026-12-29T01:51:42.945647Z",
+      "dest_path": "content/write/book/linear-algebra/09/124.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/09/125.md": {
+      "source_hash": "sha256:fa907f5d391b1761bf104cdfbe7915b661665f4a105efdf63ae94195d5a27d8c",
+      "translated_at": "2026-12-29T01:52:50.072909Z",
+      "dest_path": "content/write/book/linear-algebra/09/125.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/linear-algebra/09/126.md": {
+      "source_hash": "sha256:9a6869402d7e7e862a98a3f44b17cdddaa9d39d195332ca4ea1761fee85cc9f4",
+      "translated_at": "2026-12-29T01:53:40.337345Z",
+      "dest_path": "content/write/book/linear-algebra/09/126.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
