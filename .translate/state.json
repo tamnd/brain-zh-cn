@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-29T13:37:55.781038Z",
+  "last_run": "2026-12-29T14:07:29.964065Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -360294,6 +360294,86 @@
       "source_hash": "sha256:32f5baa6f446f9d1f7607162e869bfcf9893554fdcacf6c0b322ac378a31c9b4",
       "translated_at": "2026-12-29T13:37:55.781016Z",
       "dest_path": "content/write/book/number-theory/app/2.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/number-theory/app/3.md": {
+      "source_hash": "sha256:b382c2586adde90b458ba7179d39bd87b58d2d6258282860b979112de81175c3",
+      "translated_at": "2026-12-29T14:02:52.898653Z",
+      "dest_path": "content/write/book/number-theory/app/3.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/number-theory/app/4.md": {
+      "source_hash": "sha256:473af280a2f1ece95cff245d2b5d7198638f3cce54530e1647ab77cfac1f3e13",
+      "translated_at": "2026-12-29T14:03:25.072200Z",
+      "dest_path": "content/write/book/number-theory/app/4.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/number-theory/app/5.md": {
+      "source_hash": "sha256:6c07112f90e468fccf3949f5dd1b54fee93865be464d481e9c2ee2993da029f3",
+      "translated_at": "2026-12-29T14:04:06.172297Z",
+      "dest_path": "content/write/book/number-theory/app/5.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/number-theory/app/6.md": {
+      "source_hash": "sha256:8acd80d9a42898bb1606ef60ee7b879f4104e4cf320b9df6c758dc25b27ae54f",
+      "translated_at": "2026-12-29T14:05:05.166406Z",
+      "dest_path": "content/write/book/number-theory/app/6.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/number-theory/app/7.md": {
+      "source_hash": "sha256:9a890ff96125139371a8d677f482bdb9294aed1a327004188dabca44d797e1ea",
+      "translated_at": "2026-12-29T14:05:30.215159Z",
+      "dest_path": "content/write/book/number-theory/app/7.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/number-theory/app/8.md": {
+      "source_hash": "sha256:c20332b63dc0665cc0708dd7c22c96f6e7d021c122cd1455021a82840b38a02a",
+      "translated_at": "2026-12-29T14:06:07.346222Z",
+      "dest_path": "content/write/book/number-theory/app/8.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/number-theory/app/9.md": {
+      "source_hash": "sha256:89c8616b1229d403b7bf7502c9a6cdee323e822d06fd04aaabc4f79e7e1c23ab",
+      "translated_at": "2026-12-29T14:06:26.993846Z",
+      "dest_path": "content/write/book/number-theory/app/9.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/zig/01/1.md": {
+      "source_hash": "sha256:8848fdb52826579c8b16b9c587e676c4a2b86a9f4c09bb4b907e3a2790cc5c7d",
+      "translated_at": "2026-12-29T14:06:37.078472Z",
+      "dest_path": "content/write/book/zig/01/1.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/zig/01/10.md": {
+      "source_hash": "sha256:706218eb7e2d2402b1dfc4cd3d351dc2d434ff95e6eb87776f7b7f1f0a0aab1d",
+      "translated_at": "2026-12-29T14:06:52.295933Z",
+      "dest_path": "content/write/book/zig/01/10.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/zig/01/11.md": {
+      "source_hash": "sha256:7f1f88ce17b99c00482777a791fecce184f5f12f6c92a375b57dc1441e2c011a",
+      "translated_at": "2026-12-29T14:07:29.964041Z",
+      "dest_path": "content/write/book/zig/01/11.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
