@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-29T04:15:58.139334Z",
+  "last_run": "2026-12-29T04:51:02.414727Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -358774,6 +358774,86 @@
       "source_hash": "sha256:59dc7cb9a26468c35834364327dae403e567345936dda7312ef340e7442a8830",
       "translated_at": "2026-12-29T04:15:58.139311Z",
       "dest_path": "content/write/book/number-theory/01/31.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/number-theory/01/32.md": {
+      "source_hash": "sha256:1456d6f2b9c531aba4eb75281a52a28c4c67b61e61b6e52547817ddfd26791f4",
+      "translated_at": "2026-12-29T04:43:05.193272Z",
+      "dest_path": "content/write/book/number-theory/01/32.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/number-theory/01/33.md": {
+      "source_hash": "sha256:98afd1d0c6c86bfad6dc8f83d44ca50c20f7a1e95c9d7245397b4353faa74acc",
+      "translated_at": "2026-12-29T04:43:36.070301Z",
+      "dest_path": "content/write/book/number-theory/01/33.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/number-theory/01/34.md": {
+      "source_hash": "sha256:6f3c0b44b91289573fdbffa57339d4545ea8cf712f722d2fc1b3e23637b4c397",
+      "translated_at": "2026-12-29T04:43:56.604654Z",
+      "dest_path": "content/write/book/number-theory/01/34.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/number-theory/01/35.md": {
+      "source_hash": "sha256:0f2be2999bea14c6e02166c421b24301941b0115c2dce1329a9aa9bdf6117f62",
+      "translated_at": "2026-12-29T04:44:15.364612Z",
+      "dest_path": "content/write/book/number-theory/01/35.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/number-theory/01/36.md": {
+      "source_hash": "sha256:05b1492e5736f9fcb8499b5487e433306527223026530b40d06c62f5d89101b9",
+      "translated_at": "2026-12-29T04:45:14.752191Z",
+      "dest_path": "content/write/book/number-theory/01/36.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/number-theory/01/37.md": {
+      "source_hash": "sha256:5af920f660f5789c98f860fd08c18096bba31c87101de6474aa1a441fdc8a1f1",
+      "translated_at": "2026-12-29T04:46:57.055043Z",
+      "dest_path": "content/write/book/number-theory/01/37.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/number-theory/01/38.md": {
+      "source_hash": "sha256:50a2ea36169a3bdc7c85793c8bd28e8ef0f0557755b4e3adb7c10d2d5ec0e4ca",
+      "translated_at": "2026-12-29T04:48:00.160433Z",
+      "dest_path": "content/write/book/number-theory/01/38.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/number-theory/01/39.md": {
+      "source_hash": "sha256:ec0e73f42748cb2ef53fe4166b80a98a4ea5f2f2a38c117c5ede6f485ab28d44",
+      "translated_at": "2026-12-29T04:49:52.250580Z",
+      "dest_path": "content/write/book/number-theory/01/39.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/number-theory/01/4.md": {
+      "source_hash": "sha256:a254cf0281dde82685caa1cf5195f01a979453ac5e926ccb523d58c25ceea60d",
+      "translated_at": "2026-12-29T04:50:43.962232Z",
+      "dest_path": "content/write/book/number-theory/01/4.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/number-theory/01/40.md": {
+      "source_hash": "sha256:03bb72895f23785397fbf4967d502366c2cbc122d515046c0ae68ff1be467135",
+      "translated_at": "2026-12-29T04:51:02.414698Z",
+      "dest_path": "content/write/book/number-theory/01/40.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
