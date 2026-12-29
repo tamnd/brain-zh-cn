@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-29T16:06:19.511499Z",
+  "last_run": "2026-12-29T16:36:38.077186Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -360694,6 +360694,86 @@
       "source_hash": "sha256:1effa2dcf8e866ade33ffe56238a4f2957d189555a2efc28156ee0c20ce63808",
       "translated_at": "2026-12-29T16:06:19.511471Z",
       "dest_path": "content/write/book/zig/04/8.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/zig/04/9.md": {
+      "source_hash": "sha256:5954328aa3e16ddfa08acf7d9f7a0f48d7c4333e9a11c95c71a699c1b640885c",
+      "translated_at": "2026-12-29T16:32:15.881453Z",
+      "dest_path": "content/write/book/zig/04/9.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/zig/05/1.md": {
+      "source_hash": "sha256:6cffd7579d8b4b79a32c38f16c45d25c07d1784341838f219553415ca3b4eade",
+      "translated_at": "2026-12-29T16:32:36.284664Z",
+      "dest_path": "content/write/book/zig/05/1.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/zig/05/10.md": {
+      "source_hash": "sha256:bba908380dbd62c478e784e3b9a21046e7cb5fb06ced2bf333c15439ce2e1b08",
+      "translated_at": "2026-12-29T16:32:58.314592Z",
+      "dest_path": "content/write/book/zig/05/10.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/zig/05/2.md": {
+      "source_hash": "sha256:2f124551288d8cfeb81ee83d57a0a592568f6ec1256032e808f3f92e9a59af5a",
+      "translated_at": "2026-12-29T16:33:28.688433Z",
+      "dest_path": "content/write/book/zig/05/2.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/zig/05/3.md": {
+      "source_hash": "sha256:c6b6183b2b02bb2cc5cf7d98cfcb5a6003eb10c6fb873636f97247c830994a21",
+      "translated_at": "2026-12-29T16:34:05.967090Z",
+      "dest_path": "content/write/book/zig/05/3.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/zig/05/4.md": {
+      "source_hash": "sha256:23466483e70d300737829bdfac1b709b1ae4dc61c70dfcbcdc76c715b356430e",
+      "translated_at": "2026-12-29T16:34:45.672262Z",
+      "dest_path": "content/write/book/zig/05/4.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/zig/05/5.md": {
+      "source_hash": "sha256:75a046890d230dd0a98d73a0e475f2f26ac37c53bf27745b1473ed0d6b31eb50",
+      "translated_at": "2026-12-29T16:35:19.189346Z",
+      "dest_path": "content/write/book/zig/05/5.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/zig/05/6.md": {
+      "source_hash": "sha256:8ee0278bf8fc805cbcacc2687ab493406c5a6792e2a9d977554e3d11a8c83df2",
+      "translated_at": "2026-12-29T16:35:47.848370Z",
+      "dest_path": "content/write/book/zig/05/6.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/zig/05/7.md": {
+      "source_hash": "sha256:38233b10a3789b254734a2571aacc11c928cb8b87bb9bd58d2d24be8a4493fa9",
+      "translated_at": "2026-12-29T16:36:11.970682Z",
+      "dest_path": "content/write/book/zig/05/7.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/zig/05/8.md": {
+      "source_hash": "sha256:6c7f4f74af237c04d917b2b73e84ea061b2e6e98f797b2004957c9b1cae6def1",
+      "translated_at": "2026-12-29T16:36:38.077161Z",
+      "dest_path": "content/write/book/zig/05/8.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
