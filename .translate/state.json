@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-30T03:39:40.955611Z",
+  "last_run": "2026-12-30T04:04:44.139903Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -362534,6 +362534,86 @@
       "source_hash": "sha256:9fb88049d23acfa131e843bdfe0f7674c0f65bf9173140d637d2bb46d44b2849",
       "translated_at": "2026-12-30T03:39:40.955582Z",
       "dest_path": "content/languages/chinese/grammar/a1/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/grammar/a2/_index.md": {
+      "source_hash": "sha256:cfec3423f5f2948112a1a8fcaa2180ab977682323188902447b526d5ae2dea73",
+      "translated_at": "2026-12-30T04:03:50.119511Z",
+      "dest_path": "content/languages/chinese/grammar/a2/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/grammar/b1/_index.md": {
+      "source_hash": "sha256:13ac8ca1488adbb4108354e449052a462f539d86e3f2784849e1e9e84ee072d4",
+      "translated_at": "2026-12-30T04:03:58.931706Z",
+      "dest_path": "content/languages/chinese/grammar/b1/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/grammar/b2/_index.md": {
+      "source_hash": "sha256:0002b70df7e45310af5f8399eb32186f51f1a3e13dbb8398da98a9fd55481277",
+      "translated_at": "2026-12-30T04:04:06.173741Z",
+      "dest_path": "content/languages/chinese/grammar/b2/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/grammar/c1/_index.md": {
+      "source_hash": "sha256:7fea51ce85fb8d1dbbecdb2426998dc6f0fe62d939f386d147b59ef57a03a6f9",
+      "translated_at": "2026-12-30T04:04:13.588096Z",
+      "dest_path": "content/languages/chinese/grammar/c1/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/hsk/1/_index.md": {
+      "source_hash": "sha256:5b4c8584a538aaceca7ed1acd696a370840a7bc6b813a75da1e0f97670f0f4e5",
+      "translated_at": "2026-12-30T04:04:18.526423Z",
+      "dest_path": "content/languages/chinese/hsk/1/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/hsk/1/lessons/_index.md": {
+      "source_hash": "sha256:5cdf68ee096c0a3f64cff1fef20ef2cd10504d836ca611d0fc3af83a20fab286",
+      "translated_at": "2026-12-30T04:04:31.677024Z",
+      "dest_path": "content/languages/chinese/hsk/1/lessons/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/hsk/1/vocabulary/_index.md": {
+      "source_hash": "sha256:e40fd21e57da68005ec7c5ba72751be68064bc4d4663c9a794f016a291da255a",
+      "translated_at": "2026-12-30T04:04:32.903665Z",
+      "dest_path": "content/languages/chinese/hsk/1/vocabulary/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/hsk/2/_index.md": {
+      "source_hash": "sha256:e84bc4a7b706154db886369b3b462eadecf45a35467031c7cab50a6cfb6f3891",
+      "translated_at": "2026-12-30T04:04:37.690695Z",
+      "dest_path": "content/languages/chinese/hsk/2/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/hsk/2/lessons/_index.md": {
+      "source_hash": "sha256:a8a1917db2f149646a5c9d3b3a2bf186ec3681e62a4c0815d386a60354121fd7",
+      "translated_at": "2026-12-30T04:04:41.306522Z",
+      "dest_path": "content/languages/chinese/hsk/2/lessons/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/hsk/2/vocabulary/_index.md": {
+      "source_hash": "sha256:fa60d8cddb678091c08a99b63b6823af0651498725e0504f3b771f441dafff8f",
+      "translated_at": "2026-12-30T04:04:44.139877Z",
+      "dest_path": "content/languages/chinese/hsk/2/vocabulary/_index.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
