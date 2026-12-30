@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-30T06:40:00.889011Z",
+  "last_run": "2026-12-30T07:03:30.398972Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -363014,6 +363014,86 @@
       "source_hash": "sha256:e56d12434dcbc6b41d72d6dbab007a69fba27706989954fdf667c73437150f7c",
       "translated_at": "2026-12-30T06:40:00.888978Z",
       "dest_path": "content/languages/esperanto/cefr/b1/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/cefr/b1/lessons/_index.md": {
+      "source_hash": "sha256:cd489d8dddd9fce6ff9a79cc608cbd16160bcf4bcb0cc163fab0a871942dbde7",
+      "translated_at": "2026-12-30T07:02:54.073841Z",
+      "dest_path": "content/languages/esperanto/cefr/b1/lessons/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/cefr/b2/_index.md": {
+      "source_hash": "sha256:76b2ab92e1ca65b89efa20257cc7c91293ba4363b8d2efec134ae11a1cf9f19b",
+      "translated_at": "2026-12-30T07:02:57.919230Z",
+      "dest_path": "content/languages/esperanto/cefr/b2/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/cefr/b2/lessons/_index.md": {
+      "source_hash": "sha256:7f23c995a60e0c24b865ab94b636de4667499a37a0333cec206cb1b3a973e46b",
+      "translated_at": "2026-12-30T07:02:59.904585Z",
+      "dest_path": "content/languages/esperanto/cefr/b2/lessons/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/cefr/c1/_index.md": {
+      "source_hash": "sha256:d03b0f3f442d72f3267eedb67ecce41e1c62a919feb06d6314fa930da1a320e7",
+      "translated_at": "2026-12-30T07:03:03.972817Z",
+      "dest_path": "content/languages/esperanto/cefr/c1/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/cefr/c1/lessons/_index.md": {
+      "source_hash": "sha256:3e8c28632fa41068e28bb12d48a72ae48c6e91ad61eb96975afb09ebabf39471",
+      "translated_at": "2026-12-30T07:03:06.009363Z",
+      "dest_path": "content/languages/esperanto/cefr/c1/lessons/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/cefr/c2/_index.md": {
+      "source_hash": "sha256:37f5c6fd25927fcd84dcae796c2fda7b7a32ae00596cb5807a38095cfcf6abb2",
+      "translated_at": "2026-12-30T07:03:12.360658Z",
+      "dest_path": "content/languages/esperanto/cefr/c2/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/cefr/c2/lessons/_index.md": {
+      "source_hash": "sha256:adc1454c179e21eb751e5f36bbd682dc16c8b6627c75a2cde5662db80f1dc9cf",
+      "translated_at": "2026-12-30T07:03:15.434611Z",
+      "dest_path": "content/languages/esperanto/cefr/c2/lessons/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/grammar/_index.md": {
+      "source_hash": "sha256:0c9ef12d0e44286ca654e09c83ca770411b6ed092ecc5037343a8577f1bfcc9d",
+      "translated_at": "2026-12-30T07:03:20.758531Z",
+      "dest_path": "content/languages/esperanto/grammar/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/grammar/affixes/_index.md": {
+      "source_hash": "sha256:ba155807757e1b56fea89111565f13b3175162f81b45b34fad9681930bf19085",
+      "translated_at": "2026-12-30T07:03:27.000342Z",
+      "dest_path": "content/languages/esperanto/grammar/affixes/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/grammar/correlatives/_index.md": {
+      "source_hash": "sha256:7cc3e75267807fffe2cd9c40d904df1efd63d4b96ede03e5ff3e1f665b3514a4",
+      "translated_at": "2026-12-30T07:03:30.398948Z",
+      "dest_path": "content/languages/esperanto/grammar/correlatives/_index.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
