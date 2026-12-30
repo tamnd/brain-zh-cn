@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-30T11:32:20.652380Z",
+  "last_run": "2026-12-30T12:03:41.661782Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -363814,6 +363814,86 @@
       "source_hash": "sha256:e3d05de657a82534d6d9b465c0de06d4f375f1f524efedb5d9950ffc2df85dff",
       "translated_at": "2026-12-30T11:32:20.652351Z",
       "dest_path": "content/languages/sindarin/levels/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/sindarin/methodology/_index.md": {
+      "source_hash": "sha256:c7729849658f91a44e2360f852dc740ed71102c9498a240db058769078a92a46",
+      "translated_at": "2026-12-30T12:03:02.080075Z",
+      "dest_path": "content/languages/sindarin/methodology/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/sindarin/phonology/_index.md": {
+      "source_hash": "sha256:7f968d2ca6d01bf427e0f3c224176e1e2a2b55734ac5f0f9b34a433831c05a31",
+      "translated_at": "2026-12-30T12:03:09.335769Z",
+      "dest_path": "content/languages/sindarin/phonology/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/sindarin/resources/_index.md": {
+      "source_hash": "sha256:577de6d33ee302203337beed9a1d9df50ca8847533c11ef4d573592daa04f66c",
+      "translated_at": "2026-12-30T12:03:13.307330Z",
+      "dest_path": "content/languages/sindarin/resources/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/sindarin/vocabulary/_index.md": {
+      "source_hash": "sha256:70b152697ba257918ccfae3a0f2dad209a0c02da27622ac7ed0b71d7e527a093",
+      "translated_at": "2026-12-30T12:03:19.043703Z",
+      "dest_path": "content/languages/sindarin/vocabulary/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/sindarin/vocabulary/thematic/_index.md": {
+      "source_hash": "sha256:2d10e98b894e01e3f9e42610a0e25490334343d7ed29b6a3b44004349be6b7d9",
+      "translated_at": "2026-12-30T12:03:20.639955Z",
+      "dest_path": "content/languages/sindarin/vocabulary/thematic/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/sindarin/writing/_index.md": {
+      "source_hash": "sha256:0076a521b8262d3b2a222cf448946000b7e60651765347b015be8c46122997bf",
+      "translated_at": "2026-12-30T12:03:23.780124Z",
+      "dest_path": "content/languages/sindarin/writing/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/maths/00/_index.md": {
+      "source_hash": "sha256:777a279192f5d37996028571d94cd8eebf4a4e35bf88ac6354058d5882c1d8fc",
+      "translated_at": "2026-12-30T12:03:26.959199Z",
+      "dest_path": "content/maths/00/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/maths/01/_index.md": {
+      "source_hash": "sha256:13ca8ec2cdd1929cdb96f542a154dd842d4181f0deca47ed9dc500b10acdb835",
+      "translated_at": "2026-12-30T12:03:30.901716Z",
+      "dest_path": "content/maths/01/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/maths/03/_index.md": {
+      "source_hash": "sha256:4f6f17c4b3b0ff3cc7ec636c2188ae111d481c63f3a95fa33dc0db8cb2d5244d",
+      "translated_at": "2026-12-30T12:03:37.007450Z",
+      "dest_path": "content/maths/03/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/maths/05/_index.md": {
+      "source_hash": "sha256:9475547a852cf374b944db6eeaeb3b07ca1469d40df2400b38de21069ba2e6f4",
+      "translated_at": "2026-12-30T12:03:41.661756Z",
+      "dest_path": "content/maths/05/_index.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
