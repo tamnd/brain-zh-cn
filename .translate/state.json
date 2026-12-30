@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-30T13:02:18.535422Z",
+  "last_run": "2026-12-30T13:32:46.737474Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -364054,6 +364054,86 @@
       "source_hash": "sha256:36d37e633d5224dfa231ba7c73488dc941f846375068b43ef043fa7963990ecb",
       "translated_at": "2026-12-30T13:02:18.535392Z",
       "dest_path": "content/maths/34/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/maths/35/_index.md": {
+      "source_hash": "sha256:f623a713df9a63d36d5f9c5107ccc907a6fa80c2c14d567ab7204ceecdbcbd9f",
+      "translated_at": "2026-12-30T13:32:04.672708Z",
+      "dest_path": "content/maths/35/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/maths/37/_index.md": {
+      "source_hash": "sha256:883cc67164fe398d1a1e71e933e9b5669a7b048db9d2f1ddf0a96da9521b43af",
+      "translated_at": "2026-12-30T13:32:06.706547Z",
+      "dest_path": "content/maths/37/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/maths/39/_index.md": {
+      "source_hash": "sha256:304acca66248cfb577455a1de90f0323f28cc225716622d83f4a34966e38450d",
+      "translated_at": "2026-12-30T13:32:11.043540Z",
+      "dest_path": "content/maths/39/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/maths/40/_index.md": {
+      "source_hash": "sha256:0efe028266844f9e2098bcaa3386331768cb8cf3321f1aa5107879e6cf36a6da",
+      "translated_at": "2026-12-30T13:32:19.158041Z",
+      "dest_path": "content/maths/40/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/maths/41/_index.md": {
+      "source_hash": "sha256:1a5fbff22a43971f3517805b92c3a914e87aec303a846e2dca5c5bab41531fa6",
+      "translated_at": "2026-12-30T13:32:22.211804Z",
+      "dest_path": "content/maths/41/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/maths/42/_index.md": {
+      "source_hash": "sha256:0dadd1fec7f8a396c4a490fefe7f4365b889dd57698e9c453186c246ef05f350",
+      "translated_at": "2026-12-30T13:32:24.698879Z",
+      "dest_path": "content/maths/42/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/maths/43/_index.md": {
+      "source_hash": "sha256:1861024718339bfdc2bc6b8658ada10acc3206d27b440cee93e3aba961bdd3ae",
+      "translated_at": "2026-12-30T13:32:31.084494Z",
+      "dest_path": "content/maths/43/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/maths/44/_index.md": {
+      "source_hash": "sha256:9f82c822e266ccd1cf972b2fc2d39534a8ff847f6b74a6c86ddec793e64aebe8",
+      "translated_at": "2026-12-30T13:32:33.766762Z",
+      "dest_path": "content/maths/44/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/maths/45/_index.md": {
+      "source_hash": "sha256:5f9ce9c6afd1b3de7b2f4da21966779cb11e986447cade95288cd2c94359d5eb",
+      "translated_at": "2026-12-30T13:32:43.667275Z",
+      "dest_path": "content/maths/45/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/maths/46/_index.md": {
+      "source_hash": "sha256:e926141b3fe151a67359b3d0013cf89c79f5561bc4f9c2474e839259386d8eab",
+      "translated_at": "2026-12-30T13:32:46.737450Z",
+      "dest_path": "content/maths/46/_index.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
