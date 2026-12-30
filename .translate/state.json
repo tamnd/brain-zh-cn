@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-30T11:03:18.751088Z",
+  "last_run": "2026-12-30T11:32:20.652380Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -363734,6 +363734,86 @@
       "source_hash": "sha256:df405f0484be7a82295e37e4ca0a435e06017c7a67ef24c60eb5e551bc02de28",
       "translated_at": "2026-12-30T11:03:18.751059Z",
       "dest_path": "content/languages/latin/texts/intermediate/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/texts/novice/_index.md": {
+      "source_hash": "sha256:50fdd1135cdf2c72fdb30a0255726dbfa5dc93ff74f16805ea500877f2be42dd",
+      "translated_at": "2026-12-30T11:31:46.661188Z",
+      "dest_path": "content/languages/latin/texts/novice/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/vocabulary/_index.md": {
+      "source_hash": "sha256:eabe21890b1c6a64ded58f862fd8883c1d7c4ae2f17f33af251e1942544d7538",
+      "translated_at": "2026-12-30T11:31:49.434677Z",
+      "dest_path": "content/languages/latin/vocabulary/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/vocabulary/dcc/_index.md": {
+      "source_hash": "sha256:5b0dbed03cea5d07288e82e3fbb41d92100aa817dc82534216b872cb2c76c8cb",
+      "translated_at": "2026-12-30T11:31:52.310900Z",
+      "dest_path": "content/languages/latin/vocabulary/dcc/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/vocabulary/frequency/_index.md": {
+      "source_hash": "sha256:52ed7bf14bfed5921f0ce1223d77d16a1234e910cb6d0929a9c62211339e2b35",
+      "translated_at": "2026-12-30T11:31:58.305479Z",
+      "dest_path": "content/languages/latin/vocabulary/frequency/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/vocabulary/roots/_index.md": {
+      "source_hash": "sha256:1321d26ed74e13ce04fd16db10a294b8db69267831edd0f7407445602c8a2723",
+      "translated_at": "2026-12-30T11:32:03.893462Z",
+      "dest_path": "content/languages/latin/vocabulary/roots/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/vocabulary/thematic/_index.md": {
+      "source_hash": "sha256:ff10e83f792bfd78a00895fa90543a8be7c2c632ace49b9f88f2f48ed6f91b59",
+      "translated_at": "2026-12-30T11:32:11.961047Z",
+      "dest_path": "content/languages/latin/vocabulary/thematic/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/sindarin/_index.md": {
+      "source_hash": "sha256:2459b60a3c38883820129ac70f1a5f8773e762cf14c561ccb58ad65809e20c11",
+      "translated_at": "2026-12-30T11:32:15.262603Z",
+      "dest_path": "content/languages/sindarin/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/sindarin/grammar/_index.md": {
+      "source_hash": "sha256:000112e749b1f7c48ec0166ed6132316f9719c06e9308b57ce45ddd05afb71cf",
+      "translated_at": "2026-12-30T11:32:17.067864Z",
+      "dest_path": "content/languages/sindarin/grammar/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/sindarin/lessons/_index.md": {
+      "source_hash": "sha256:e5b3dd5dae7373304694078318883b7ca75f834dbe94888365c9e66ccc68fe24",
+      "translated_at": "2026-12-30T11:32:19.051488Z",
+      "dest_path": "content/languages/sindarin/lessons/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/sindarin/levels/_index.md": {
+      "source_hash": "sha256:e3d05de657a82534d6d9b465c0de06d4f375f1f524efedb5d9950ffc2df85dff",
+      "translated_at": "2026-12-30T11:32:20.652351Z",
+      "dest_path": "content/languages/sindarin/levels/_index.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
