@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-30T08:03:41.226228Z",
+  "last_run": "2026-12-30T08:32:46.949700Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -363254,6 +363254,86 @@
       "source_hash": "sha256:845f38f70ccbf988d0e299c1a80a5de24dc3d5ab067bd55c47166a3b3cc18ac0",
       "translated_at": "2026-12-30T08:03:41.226198Z",
       "dest_path": "content/languages/japanese/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/japanese/grammar/_index.md": {
+      "source_hash": "sha256:0dd98073155986c367a5b50b489d793b4ddd130aedad9d6c52881f8a4c4c39d4",
+      "translated_at": "2026-12-30T08:32:16.443286Z",
+      "dest_path": "content/languages/japanese/grammar/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/japanese/grammar/n4/_index.md": {
+      "source_hash": "sha256:7e7b71534b2db9031452e4fea68a56b5d04d423d309b096ff874d644dbd283c0",
+      "translated_at": "2026-12-30T08:32:18.866302Z",
+      "dest_path": "content/languages/japanese/grammar/n4/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/japanese/grammar/n5/_index.md": {
+      "source_hash": "sha256:4a8c13a316974889145734b3c04e2a1f1362850648c23dd8e2fb1b3eef8ba15b",
+      "translated_at": "2026-12-30T08:32:22.372281Z",
+      "dest_path": "content/languages/japanese/grammar/n5/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/japanese/jlpt/_index.md": {
+      "source_hash": "sha256:2ebe238d40c607476779e512e7b481de2b5c38bc02c9d88ff1d2a20654f6e3e7",
+      "translated_at": "2026-12-30T08:32:28.482289Z",
+      "dest_path": "content/languages/japanese/jlpt/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/japanese/jlpt/n1/_index.md": {
+      "source_hash": "sha256:38882c8a7a2372e891992518b5eb8ab72bc59f046255c37ff80aeef8cc30ae98",
+      "translated_at": "2026-12-30T08:32:34.144081Z",
+      "dest_path": "content/languages/japanese/jlpt/n1/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/japanese/jlpt/n1/grammar/_index.md": {
+      "source_hash": "sha256:22c9b9d2ec8125802db5f82403bda425972cee903c33dc4eec9b3d68cfdf3549",
+      "translated_at": "2026-12-30T08:32:36.700383Z",
+      "dest_path": "content/languages/japanese/jlpt/n1/grammar/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/japanese/jlpt/n1/lessons/_index.md": {
+      "source_hash": "sha256:751b04ecb82acd6e02318125d1e90e4900827f44bfa595feb90ab84493bed430",
+      "translated_at": "2026-12-30T08:32:38.491654Z",
+      "dest_path": "content/languages/japanese/jlpt/n1/lessons/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/japanese/jlpt/n2/_index.md": {
+      "source_hash": "sha256:e8bdde74f1cc92f524c8bac4d6cda011625660b59d1a03f9374616a126a6a181",
+      "translated_at": "2026-12-30T08:32:42.936520Z",
+      "dest_path": "content/languages/japanese/jlpt/n2/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/japanese/jlpt/n2/grammar/_index.md": {
+      "source_hash": "sha256:5a55f78e94dad864970cc7d29f0ef31997992df02ef790a8d5b79cff0f157b17",
+      "translated_at": "2026-12-30T08:32:45.256069Z",
+      "dest_path": "content/languages/japanese/jlpt/n2/grammar/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/japanese/jlpt/n2/lessons/_index.md": {
+      "source_hash": "sha256:232edeeea022177e800fdfe722b9a143c9cf84945a765567d127ee695cdbd60f",
+      "translated_at": "2026-12-30T08:32:46.949678Z",
+      "dest_path": "content/languages/japanese/jlpt/n2/lessons/_index.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
