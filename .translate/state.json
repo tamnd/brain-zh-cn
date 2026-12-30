@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-30T09:31:51.851903Z",
+  "last_run": "2026-12-30T10:02:56.710283Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -363494,6 +363494,86 @@
       "source_hash": "sha256:99fbf0eb5385dfd452fe1cf99370f08b176e7766d43962537a4a72c6f6b4250a",
       "translated_at": "2026-12-30T09:31:51.851875Z",
       "dest_path": "content/languages/japanese/vocabulary/frequency/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/japanese/vocabulary/thematic/_index.md": {
+      "source_hash": "sha256:e601d032ebd9cd9583f454effeaa8042dc54ee90a63de50c5efc88bedbc01557",
+      "translated_at": "2026-12-30T10:01:54.220816Z",
+      "dest_path": "content/languages/japanese/vocabulary/thematic/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/japanese/writing-systems/_index.md": {
+      "source_hash": "sha256:1636ca5d2888768ec7cf0410a84091bdbf12b96c6c9b9638307871433475eca7",
+      "translated_at": "2026-12-30T10:01:57.167752Z",
+      "dest_path": "content/languages/japanese/writing-systems/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/_index.md": {
+      "source_hash": "sha256:4c2f3ba860c7097f00cdaf5cbecb338f6c72fe0e4156f8f875b037b80263c31c",
+      "translated_at": "2026-12-30T10:02:00.437585Z",
+      "dest_path": "content/languages/latin/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/grammar/_index.md": {
+      "source_hash": "sha256:c986dcd579d4d23b0ea0b035b222b5d35f950b6d43d23f192c23527a66172069",
+      "translated_at": "2026-12-30T10:02:03.144584Z",
+      "dest_path": "content/languages/latin/grammar/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/grammar/adjectives/_index.md": {
+      "source_hash": "sha256:696fe2f8c404cf350cd72853ec0bbc8ab61a45b1934759c2b6d54007c37c5b13",
+      "translated_at": "2026-12-30T10:02:08.098267Z",
+      "dest_path": "content/languages/latin/grammar/adjectives/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/grammar/nouns/_index.md": {
+      "source_hash": "sha256:7584c0899b0dfcc5c98d46ddb3c22a42e23eea68552671a7db6a41901cbad763",
+      "translated_at": "2026-12-30T10:02:13.843558Z",
+      "dest_path": "content/languages/latin/grammar/nouns/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/grammar/numbers/_index.md": {
+      "source_hash": "sha256:38ffc76702dfefd989e21d2f6ea5342372a022473b8166057a830ce3410e016f",
+      "translated_at": "2026-12-30T10:02:29.907879Z",
+      "dest_path": "content/languages/latin/grammar/numbers/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/grammar/pronouns/_index.md": {
+      "source_hash": "sha256:ba118a3921251e152c76202577dbefa6dd57f5e62db863ae831a73c02127f2fc",
+      "translated_at": "2026-12-30T10:02:34.984217Z",
+      "dest_path": "content/languages/latin/grammar/pronouns/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/grammar/syntax/_index.md": {
+      "source_hash": "sha256:464207b88fcc2834fa71b60f55a0127153506c6df847801fd6f2ade90a3e0735",
+      "translated_at": "2026-12-30T10:02:49.990925Z",
+      "dest_path": "content/languages/latin/grammar/syntax/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/grammar/verbals/_index.md": {
+      "source_hash": "sha256:d5c1e9cf73c7abbcbfc46caaf7a063f5cd10a1994a6c1c107128cefe236b2aa0",
+      "translated_at": "2026-12-30T10:02:56.710253Z",
+      "dest_path": "content/languages/latin/grammar/verbals/_index.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
