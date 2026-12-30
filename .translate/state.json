@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-30T03:07:58.567925Z",
+  "last_run": "2026-12-30T03:39:40.955611Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -362454,6 +362454,86 @@
       "source_hash": "sha256:d672d122e76a059e5c5b4c571c1e457cc067ac641c6b01b5d330842b654facce",
       "translated_at": "2026-12-30T03:07:58.567897Z",
       "dest_path": "content/write/book/zig/app/2.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/zig/app/3.md": {
+      "source_hash": "sha256:69ac1e871267797770a82e07c75eca3d25935c4e3e1dc9f283a95d81d421f4d9",
+      "translated_at": "2026-12-30T03:34:39.680595Z",
+      "dest_path": "content/write/book/zig/app/3.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/zig/app/4.md": {
+      "source_hash": "sha256:f423e017631a4f7d9efee7c7c2e7b83f95096f67c154847279ed0cadd052efba",
+      "translated_at": "2026-12-30T03:35:23.738238Z",
+      "dest_path": "content/write/book/zig/app/4.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/zig/app/5.md": {
+      "source_hash": "sha256:90bb0fad7d7eb884ebfd64595573e7843b137618b989c842d1bfbf877b990f06",
+      "translated_at": "2026-12-30T03:37:04.984766Z",
+      "dest_path": "content/write/book/zig/app/5.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/zig/app/6.md": {
+      "source_hash": "sha256:224bf2c8e53b06bf954899c31da91d932d8f0fc94ff2bdeca0f209af44a9c3dd",
+      "translated_at": "2026-12-30T03:37:56.559389Z",
+      "dest_path": "content/write/book/zig/app/6.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/zig/app/7.md": {
+      "source_hash": "sha256:fdc26100f685d21856a955286347e3fc3b8ec3fb16c97a7e295b8dae0443d869",
+      "translated_at": "2026-12-30T03:38:24.330525Z",
+      "dest_path": "content/write/book/zig/app/7.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/zig/app/8.md": {
+      "source_hash": "sha256:bfe1940fc730d0701cc0fe9b54c6f8132c052af18a789a68012375ae3ef1d2b1",
+      "translated_at": "2026-12-30T03:39:03.237282Z",
+      "dest_path": "content/write/book/zig/app/8.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/write/book/zig/app/9.md": {
+      "source_hash": "sha256:26a5ef4fcb71421d349e38348b106bd5dd998f081920de00610dc33b99956300",
+      "translated_at": "2026-12-30T03:39:20.062886Z",
+      "dest_path": "content/write/book/zig/app/9.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/_index.md": {
+      "source_hash": "sha256:fdbb206f6fc77b30d553325465df62c1c9041b0806d61b11e307d9e37df6d194",
+      "translated_at": "2026-12-30T03:39:22.293775Z",
+      "dest_path": "content/languages/chinese/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/grammar/_index.md": {
+      "source_hash": "sha256:4f39bead517c5bb8169f4f1d5422ac67cd5483ffb22bcb9e064bf372b1c19bd0",
+      "translated_at": "2026-12-30T03:39:33.003906Z",
+      "dest_path": "content/languages/chinese/grammar/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/grammar/a1/_index.md": {
+      "source_hash": "sha256:9fb88049d23acfa131e843bdfe0f7674c0f65bf9173140d637d2bb46d44b2849",
+      "translated_at": "2026-12-30T03:39:40.955582Z",
+      "dest_path": "content/languages/chinese/grammar/a1/_index.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
