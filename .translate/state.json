@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-30T06:04:04.958927Z",
+  "last_run": "2026-12-30T06:40:00.889011Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -362934,6 +362934,86 @@
       "source_hash": "sha256:5d4e96fb05929c06d48431ada9deabc32cb6d9ac0191a06371ae759cbf2ca103",
       "translated_at": "2026-12-30T06:04:04.958895Z",
       "dest_path": "content/languages/chinese/vocabulary/thematic/technology/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/vocabulary/thematic/time/_index.md": {
+      "source_hash": "sha256:ede806219585c6542ecee4e1dec71510dab95af88330880c834f95e1be321715",
+      "translated_at": "2026-12-30T06:39:27.166034Z",
+      "dest_path": "content/languages/chinese/vocabulary/thematic/time/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/vocabulary/thematic/travel/_index.md": {
+      "source_hash": "sha256:abf21b68b26a6b0658da9e680ad91239f1045afe52dd49aba47acd710b79f2cd",
+      "translated_at": "2026-12-30T06:39:30.004997Z",
+      "dest_path": "content/languages/chinese/vocabulary/thematic/travel/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/vocabulary/thematic/work/_index.md": {
+      "source_hash": "sha256:87ae36286a1b968a1bd29cf7db5c1624cef79ee7ba4775b6ea20b85db89208fc",
+      "translated_at": "2026-12-30T06:39:32.666399Z",
+      "dest_path": "content/languages/chinese/vocabulary/thematic/work/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/_index.md": {
+      "source_hash": "sha256:43bb9670f7f101317710ecb75e926ee550628715ed62bf5c1167fd789cbdf622",
+      "translated_at": "2026-12-30T06:39:35.080828Z",
+      "dest_path": "content/languages/esperanto/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/cefr/_index.md": {
+      "source_hash": "sha256:2c276a84178120c22db488d2ffee3c04d22a8be91abc7182c770025724ab500b",
+      "translated_at": "2026-12-30T06:39:36.629738Z",
+      "dest_path": "content/languages/esperanto/cefr/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/cefr/a1/_index.md": {
+      "source_hash": "sha256:eaa7295327b2a7e6478e51e88c0dbc91fa1bb01b0b2ae1913bbeee7429c67e23",
+      "translated_at": "2026-12-30T06:39:40.824508Z",
+      "dest_path": "content/languages/esperanto/cefr/a1/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/cefr/a1/lessons/_index.md": {
+      "source_hash": "sha256:90866a5f52771c2d8d11adbae3b23eddde614076aef268485f64e7dc9f6f56f6",
+      "translated_at": "2026-12-30T06:39:43.534044Z",
+      "dest_path": "content/languages/esperanto/cefr/a1/lessons/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/cefr/a2/_index.md": {
+      "source_hash": "sha256:dc2399e5c3266277660d851f8264a76a95825abfb33f4e51390aaa76122c207f",
+      "translated_at": "2026-12-30T06:39:48.023576Z",
+      "dest_path": "content/languages/esperanto/cefr/a2/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/cefr/a2/lessons/_index.md": {
+      "source_hash": "sha256:eaf9154c20d559a0075bfb777559fb8830d253c5f8b71289741ce2c1d3b54725",
+      "translated_at": "2026-12-30T06:39:57.797050Z",
+      "dest_path": "content/languages/esperanto/cefr/a2/lessons/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/cefr/b1/_index.md": {
+      "source_hash": "sha256:e56d12434dcbc6b41d72d6dbab007a69fba27706989954fdf667c73437150f7c",
+      "translated_at": "2026-12-30T06:40:00.888978Z",
+      "dest_path": "content/languages/esperanto/cefr/b1/_index.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
