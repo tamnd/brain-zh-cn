@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-30T10:02:56.710283Z",
+  "last_run": "2026-12-30T10:32:36.876866Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -363574,6 +363574,86 @@
       "source_hash": "sha256:d5c1e9cf73c7abbcbfc46caaf7a063f5cd10a1994a6c1c107128cefe236b2aa0",
       "translated_at": "2026-12-30T10:02:56.710253Z",
       "dest_path": "content/languages/latin/grammar/verbals/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/grammar/verbs/_index.md": {
+      "source_hash": "sha256:1e10a8f3eb181631799cc1ad267474cf910a4802babd447912b862f11b32c491",
+      "translated_at": "2026-12-30T10:31:46.899774Z",
+      "dest_path": "content/languages/latin/grammar/verbs/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/levels/_index.md": {
+      "source_hash": "sha256:94360f375c218d08419c35b28edda52361335b3d29717e08305383038cb36e4e",
+      "translated_at": "2026-12-30T10:31:49.395051Z",
+      "dest_path": "content/languages/latin/levels/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/levels/advanced/_index.md": {
+      "source_hash": "sha256:73d6911ed15f47de00306cd7a87f148bee22221d4800b936823f8e7bfd9031ac",
+      "translated_at": "2026-12-30T10:31:53.615683Z",
+      "dest_path": "content/languages/latin/levels/advanced/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/levels/intermediate/_index.md": {
+      "source_hash": "sha256:f8ee9ff1285f2280754455964fe289129c709170add85df286dc30a14919aa80",
+      "translated_at": "2026-12-30T10:32:02.655102Z",
+      "dest_path": "content/languages/latin/levels/intermediate/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/levels/novice/_index.md": {
+      "source_hash": "sha256:05575b0ca4a8752ad90565c0ab9226beb5a4c8ade43a2fccf4ef4e5f54ed3842",
+      "translated_at": "2026-12-30T10:32:11.489613Z",
+      "dest_path": "content/languages/latin/levels/novice/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/levels/scholar/_index.md": {
+      "source_hash": "sha256:5c0883e7bccc160edd95002dc567bbac5e56dbb93837550d506cef2dee148382",
+      "translated_at": "2026-12-30T10:32:13.905729Z",
+      "dest_path": "content/languages/latin/levels/scholar/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/living-latin/_index.md": {
+      "source_hash": "sha256:e79cb1069aa39948b110534edc5188477eddff9989719d742cd13b5bec43ecb7",
+      "translated_at": "2026-12-30T10:32:19.775977Z",
+      "dest_path": "content/languages/latin/living-latin/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/methodology/_index.md": {
+      "source_hash": "sha256:b028a6309f69fd4e462b9d9e971690836c5d9b21e117a30c698cbf80ed960747",
+      "translated_at": "2026-12-30T10:32:30.566159Z",
+      "dest_path": "content/languages/latin/methodology/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/pronunciation/_index.md": {
+      "source_hash": "sha256:253d188bc56325e4de3cc2c30f09508d698984c022bca716a02751e7af6cd421",
+      "translated_at": "2026-12-30T10:32:32.906677Z",
+      "dest_path": "content/languages/latin/pronunciation/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/reference/_index.md": {
+      "source_hash": "sha256:d3a9e88d2f79e74e8c12c5ee392ccca2f96534e84c5ff74b66e564ee233f7118",
+      "translated_at": "2026-12-30T10:32:36.876841Z",
+      "dest_path": "content/languages/latin/reference/_index.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
