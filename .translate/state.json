@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-30T05:32:21.952498Z",
+  "last_run": "2026-12-30T06:04:04.958927Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -362854,6 +362854,86 @@
       "source_hash": "sha256:f7e6c8026545b9c2f352e1e6cb9deae362107754ea18f889b47cd377031a1647",
       "translated_at": "2026-12-30T05:32:21.952463Z",
       "dest_path": "content/languages/chinese/skills/pinyin/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/skills/speaking/_index.md": {
+      "source_hash": "sha256:341d0b3c3607222a84216cdc321e22303ee03923867df747b6c2e1cc3bfa5e11",
+      "translated_at": "2026-12-30T06:03:27.494471Z",
+      "dest_path": "content/languages/chinese/skills/speaking/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/skills/tones/_index.md": {
+      "source_hash": "sha256:a8f709264e804fbec686404a87c0c3b2600402781ad4233f7fd5aa49b5153c4a",
+      "translated_at": "2026-12-30T06:03:35.388652Z",
+      "dest_path": "content/languages/chinese/skills/tones/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/vocabulary/_index.md": {
+      "source_hash": "sha256:039d6ac384904b32790403ae0d1840aebe713a39a0973e82b046d89e282fcbca",
+      "translated_at": "2026-12-30T06:03:37.862686Z",
+      "dest_path": "content/languages/chinese/vocabulary/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/vocabulary/frequency/_index.md": {
+      "source_hash": "sha256:e36f97d28a9f0146e814a3bb01a6fcba894b05a4e7260da374d5f9b65736ec56",
+      "translated_at": "2026-12-30T06:03:41.893711Z",
+      "dest_path": "content/languages/chinese/vocabulary/frequency/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/vocabulary/thematic/_index.md": {
+      "source_hash": "sha256:9108363c9485d97900c9465b482daae5a3483d272c289751e1e540282a2544da",
+      "translated_at": "2026-12-30T06:03:44.631320Z",
+      "dest_path": "content/languages/chinese/vocabulary/thematic/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/vocabulary/thematic/body/_index.md": {
+      "source_hash": "sha256:a9a6c86cbce839fdbf6daa9f20b47143cc556366df350d276087224b38dd8d80",
+      "translated_at": "2026-12-30T06:03:50.161262Z",
+      "dest_path": "content/languages/chinese/vocabulary/thematic/body/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/vocabulary/thematic/emotions/_index.md": {
+      "source_hash": "sha256:c4a0853b3043402cb42064120ab2a609585c647b4afc025c368418c8137ee8f1",
+      "translated_at": "2026-12-30T06:03:53.690129Z",
+      "dest_path": "content/languages/chinese/vocabulary/thematic/emotions/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/vocabulary/thematic/family/_index.md": {
+      "source_hash": "sha256:d3eaa5ccfcd4e5320b5884332cd86aca4b0a85f444e2e7643c9976011c28cfa8",
+      "translated_at": "2026-12-30T06:03:58.503379Z",
+      "dest_path": "content/languages/chinese/vocabulary/thematic/family/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/vocabulary/thematic/food/_index.md": {
+      "source_hash": "sha256:62c628ac9cea061ed3289987780d9c41c82b89951ee9cf2f8a65671a04685af6",
+      "translated_at": "2026-12-30T06:04:01.870676Z",
+      "dest_path": "content/languages/chinese/vocabulary/thematic/food/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/vocabulary/thematic/technology/_index.md": {
+      "source_hash": "sha256:5d4e96fb05929c06d48431ada9deabc32cb6d9ac0191a06371ae759cbf2ca103",
+      "translated_at": "2026-12-30T06:04:04.958895Z",
+      "dest_path": "content/languages/chinese/vocabulary/thematic/technology/_index.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
