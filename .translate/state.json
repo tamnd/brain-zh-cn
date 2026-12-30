@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-30T10:32:36.876866Z",
+  "last_run": "2026-12-30T11:03:18.751088Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -363654,6 +363654,86 @@
       "source_hash": "sha256:d3a9e88d2f79e74e8c12c5ee392ccca2f96534e84c5ff74b66e564ee233f7118",
       "translated_at": "2026-12-30T10:32:36.876841Z",
       "dest_path": "content/languages/latin/reference/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/skills/_index.md": {
+      "source_hash": "sha256:ce7f82e35c5c02685f4a2be0acef428742940b064fd42b87fcd8bbeb5e998d7a",
+      "translated_at": "2026-12-30T11:01:52.992071Z",
+      "dest_path": "content/languages/latin/skills/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/skills/composition/_index.md": {
+      "source_hash": "sha256:84a0a67e469539ef400c1a7be740173c6154bae5c94a426e31064b0ed177a2de",
+      "translated_at": "2026-12-30T11:01:56.487139Z",
+      "dest_path": "content/languages/latin/skills/composition/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/skills/listening/_index.md": {
+      "source_hash": "sha256:e64b10800b26f0beecfac0e9944f21adaefa17405d6da8448d71082d32f6036c",
+      "translated_at": "2026-12-30T11:01:58.742287Z",
+      "dest_path": "content/languages/latin/skills/listening/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/skills/reading/_index.md": {
+      "source_hash": "sha256:a8f2a44cb0f4dbab07dbf2917596d9a1509c722b40ff933e0f7928414b9c2563",
+      "translated_at": "2026-12-30T11:02:01.301509Z",
+      "dest_path": "content/languages/latin/skills/reading/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/skills/scansion/_index.md": {
+      "source_hash": "sha256:1d03b19125e4ba51d78fde7ca3658c1bd45e4acc291c08db9dc117d79b453493",
+      "translated_at": "2026-12-30T11:02:31.600320Z",
+      "dest_path": "content/languages/latin/skills/scansion/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/skills/speaking/_index.md": {
+      "source_hash": "sha256:614c7b036bd0f59e87fc23ac7f178ce6bd7c3d75e8df9a8db0a0929615e817db",
+      "translated_at": "2026-12-30T11:02:36.009191Z",
+      "dest_path": "content/languages/latin/skills/speaking/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/skills/translation/_index.md": {
+      "source_hash": "sha256:4b2a33616ec8bbe1948da7d716d1f516c52412c2e2dd7c67775a9c143321e5a5",
+      "translated_at": "2026-12-30T11:02:47.094066Z",
+      "dest_path": "content/languages/latin/skills/translation/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/texts/_index.md": {
+      "source_hash": "sha256:f91ca9d284a5c34721e8f0c1918a33daf4300b53f4d740b49d77fc96a4c50255",
+      "translated_at": "2026-12-30T11:02:52.020580Z",
+      "dest_path": "content/languages/latin/texts/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/texts/advanced/_index.md": {
+      "source_hash": "sha256:dedc50467e8cc73b975354034c7982c059b7b3d749d13be9b87c834fc485ba07",
+      "translated_at": "2026-12-30T11:03:07.182612Z",
+      "dest_path": "content/languages/latin/texts/advanced/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/latin/texts/intermediate/_index.md": {
+      "source_hash": "sha256:df405f0484be7a82295e37e4ca0a435e06017c7a67ef24c60eb5e551bc02de28",
+      "translated_at": "2026-12-30T11:03:18.751059Z",
+      "dest_path": "content/languages/latin/texts/intermediate/_index.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
