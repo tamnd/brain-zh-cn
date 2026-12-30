@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-30T05:02:32.391198Z",
+  "last_run": "2026-12-30T05:32:21.952498Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -362774,6 +362774,86 @@
       "source_hash": "sha256:12b99e0381ce51f8d4811ca323aa7323eafa3075a69b9e61cea97192ad148251",
       "translated_at": "2026-12-30T05:02:32.391172Z",
       "dest_path": "content/languages/chinese/hsk/9/lessons/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/hsk/9/vocabulary/_index.md": {
+      "source_hash": "sha256:81b3923c92f2f264b91428d10ba9cdc2c480943f03dd74c41f72d7950ad6dd45",
+      "translated_at": "2026-12-30T05:31:51.259995Z",
+      "dest_path": "content/languages/chinese/hsk/9/vocabulary/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/hsk/_index.md": {
+      "source_hash": "sha256:308ac596a7df21bd29161bdabc80bbf5824503a7287fccd82151cb55b47570d8",
+      "translated_at": "2026-12-30T05:31:53.340264Z",
+      "dest_path": "content/languages/chinese/hsk/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/methodology/_index.md": {
+      "source_hash": "sha256:9969682950ec8275e11a1a01c73eaeae9be1c893a067c8024bcb006fa72d98a8",
+      "translated_at": "2026-12-30T05:31:55.749534Z",
+      "dest_path": "content/languages/chinese/methodology/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/radicals/_index.md": {
+      "source_hash": "sha256:210e7f21b02bbb7145421458c1236f9b0c999a8865d71a07db300d318146ce3d",
+      "translated_at": "2026-12-30T05:31:58.609956Z",
+      "dest_path": "content/languages/chinese/radicals/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/sentences/_index.md": {
+      "source_hash": "sha256:97573831cc36d76bd90eb6c8fd96f0b023663afae9328dce031fab6e93946641",
+      "translated_at": "2026-12-30T05:32:02.812107Z",
+      "dest_path": "content/languages/chinese/sentences/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/skills/_index.md": {
+      "source_hash": "sha256:8d5c1583e815b84ae62aa639089708f68e355fce0038951bdafc4cb621c586ee",
+      "translated_at": "2026-12-30T05:32:05.473622Z",
+      "dest_path": "content/languages/chinese/skills/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/skills/grammar/_index.md": {
+      "source_hash": "sha256:cc4614bd64b2f7452c81024a59092286e76eafbb158d8b11f6f8db95f8b488f9",
+      "translated_at": "2026-12-30T05:32:12.579728Z",
+      "dest_path": "content/languages/chinese/skills/grammar/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/skills/hanzi/_index.md": {
+      "source_hash": "sha256:36bd8b6ac4c99b56518f0ba602bcc4e2f0dee6e34c8e71907ffdd7bf29e22999",
+      "translated_at": "2026-12-30T05:32:15.536503Z",
+      "dest_path": "content/languages/chinese/skills/hanzi/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/skills/listening/_index.md": {
+      "source_hash": "sha256:73771cbfd7fafc583f901158aefd3a5f1e666f6da8194088fe88a5ceddfbe19c",
+      "translated_at": "2026-12-30T05:32:17.501942Z",
+      "dest_path": "content/languages/chinese/skills/listening/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/chinese/skills/pinyin/_index.md": {
+      "source_hash": "sha256:f7e6c8026545b9c2f352e1e6cb9deae362107754ea18f889b47cd377031a1647",
+      "translated_at": "2026-12-30T05:32:21.952463Z",
+      "dest_path": "content/languages/chinese/skills/pinyin/_index.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
