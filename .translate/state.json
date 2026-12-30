@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-30T07:03:30.398972Z",
+  "last_run": "2026-12-30T07:32:20.693663Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -363094,6 +363094,86 @@
       "source_hash": "sha256:7cc3e75267807fffe2cd9c40d904df1efd63d4b96ede03e5ff3e1f665b3514a4",
       "translated_at": "2026-12-30T07:03:30.398948Z",
       "dest_path": "content/languages/esperanto/grammar/correlatives/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/grammar/nouns/_index.md": {
+      "source_hash": "sha256:3f04c62e6623908fd8cd233bc86a594821e63214713d0cf455e9de97a81efda3",
+      "translated_at": "2026-12-30T07:31:55.419763Z",
+      "dest_path": "content/languages/esperanto/grammar/nouns/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/grammar/numbers/_index.md": {
+      "source_hash": "sha256:6e9fb6b8fecd1c8cc8915cfce73d7a044be297306cf54a4856cfe8d3dcc25ad0",
+      "translated_at": "2026-12-30T07:32:00.476533Z",
+      "dest_path": "content/languages/esperanto/grammar/numbers/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/grammar/prepositions/_index.md": {
+      "source_hash": "sha256:8b1bf470705172c495d017ff9229165e5d843666f4e8b0e44a4b374a0131a146",
+      "translated_at": "2026-12-30T07:32:02.992014Z",
+      "dest_path": "content/languages/esperanto/grammar/prepositions/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/grammar/register/_index.md": {
+      "source_hash": "sha256:08297c5c2d32a4e698a00417f591e8d3a33f5d5aaa3b75369a3e30cecd3841f0",
+      "translated_at": "2026-12-30T07:32:05.855255Z",
+      "dest_path": "content/languages/esperanto/grammar/register/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/grammar/sentence-structure/_index.md": {
+      "source_hash": "sha256:0d4322285097cedd4e985f8938256d86f6303398536701bd73dc4aeccb0abb3b",
+      "translated_at": "2026-12-30T07:32:08.796607Z",
+      "dest_path": "content/languages/esperanto/grammar/sentence-structure/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/grammar/verbs/_index.md": {
+      "source_hash": "sha256:4a93c065dcf50c35f6e68e111199ac862ccfc9dfbc3ef77f84a055bc2d2ba6f7",
+      "translated_at": "2026-12-30T07:32:11.418841Z",
+      "dest_path": "content/languages/esperanto/grammar/verbs/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/grammar/word-building/_index.md": {
+      "source_hash": "sha256:a5360874dd893d256aa89a37aaa3f99b2e5f9d558a131603659c492045678148",
+      "translated_at": "2026-12-30T07:32:14.444942Z",
+      "dest_path": "content/languages/esperanto/grammar/word-building/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/methodology/_index.md": {
+      "source_hash": "sha256:bdaec7eba3f0784e68c6aa1af90e85113f1a2d680e0627df52c5d92d0e712af4",
+      "translated_at": "2026-12-30T07:32:16.366752Z",
+      "dest_path": "content/languages/esperanto/methodology/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/skills/_index.md": {
+      "source_hash": "sha256:836a5ebca4f3bf71a8be8acc242010ff9ce5edc9847df12a6d7ba480abd429c5",
+      "translated_at": "2026-12-30T07:32:18.602273Z",
+      "dest_path": "content/languages/esperanto/skills/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/skills/grammar/_index.md": {
+      "source_hash": "sha256:b04d6892264cba5164d7a251137bca300759f091b5867f24739926042a3d8b0b",
+      "translated_at": "2026-12-30T07:32:20.693636Z",
+      "dest_path": "content/languages/esperanto/skills/grammar/_index.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
