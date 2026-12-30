@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-30T07:32:20.693663Z",
+  "last_run": "2026-12-30T08:03:41.226228Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -363174,6 +363174,86 @@
       "source_hash": "sha256:b04d6892264cba5164d7a251137bca300759f091b5867f24739926042a3d8b0b",
       "translated_at": "2026-12-30T07:32:20.693636Z",
       "dest_path": "content/languages/esperanto/skills/grammar/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/skills/listening/_index.md": {
+      "source_hash": "sha256:79b19f89a999a44219215f3c54b444038cf0f2f9c0f3912b6e91bd6823d9d38e",
+      "translated_at": "2026-12-30T08:03:15.780454Z",
+      "dest_path": "content/languages/esperanto/skills/listening/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/skills/pronunciation/_index.md": {
+      "source_hash": "sha256:3dbeea3eeaf320d101695cb7acd0f48d242629b8f3b41dd54bd4a1b743385e40",
+      "translated_at": "2026-12-30T08:03:18.450983Z",
+      "dest_path": "content/languages/esperanto/skills/pronunciation/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/skills/reading/_index.md": {
+      "source_hash": "sha256:1a67fd5f3fa6e05ccad44795d2391edee1d215a2b756169d676d8f139892d247",
+      "translated_at": "2026-12-30T08:03:21.302073Z",
+      "dest_path": "content/languages/esperanto/skills/reading/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/skills/speaking/_index.md": {
+      "source_hash": "sha256:65f604201da3214bf24bf51d2a5c3e34a9a1858ddfd4117af15a951a92aa161f",
+      "translated_at": "2026-12-30T08:03:23.592444Z",
+      "dest_path": "content/languages/esperanto/skills/speaking/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/skills/vocabulary/_index.md": {
+      "source_hash": "sha256:5114829a720510fef317b5864d4194e2b08fc0da0773268f47ce7ee7774b05a5",
+      "translated_at": "2026-12-30T08:03:26.218380Z",
+      "dest_path": "content/languages/esperanto/skills/vocabulary/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/skills/writing/_index.md": {
+      "source_hash": "sha256:1a05376a297ec068e9b0539844b664e04482220cf229ef040881482d0bfc05e3",
+      "translated_at": "2026-12-30T08:03:29.185392Z",
+      "dest_path": "content/languages/esperanto/skills/writing/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/vocabulary/_index.md": {
+      "source_hash": "sha256:034f946b40ec3e05c28d487909c34e9b6f08a6e98af0b5c4db305cd11876eb97",
+      "translated_at": "2026-12-30T08:03:30.351992Z",
+      "dest_path": "content/languages/esperanto/vocabulary/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/vocabulary/frequency/_index.md": {
+      "source_hash": "sha256:6740bb8facee8c6be1c7569ceeaa49fab11e6958140ebf84ba7b2d2020be1557",
+      "translated_at": "2026-12-30T08:03:33.664703Z",
+      "dest_path": "content/languages/esperanto/vocabulary/frequency/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/esperanto/vocabulary/thematic/_index.md": {
+      "source_hash": "sha256:9bae88640b44700dd94ef48f340acd58bfaa0558047c6462acda09b00571d370",
+      "translated_at": "2026-12-30T08:03:38.626945Z",
+      "dest_path": "content/languages/esperanto/vocabulary/thematic/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/japanese/_index.md": {
+      "source_hash": "sha256:845f38f70ccbf988d0e299c1a80a5de24dc3d5ab067bd55c47166a3b3cc18ac0",
+      "translated_at": "2026-12-30T08:03:41.226198Z",
+      "dest_path": "content/languages/japanese/_index.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
