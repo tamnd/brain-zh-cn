@@ -3,7 +3,7 @@
   "lang": "zh_CN",
   "source_repo": "/tmp/brain",
   "target_repo": "/tmp/bs/zh_CN/repo",
-  "last_run": "2026-12-30T09:03:41.671411Z",
+  "last_run": "2026-12-30T09:31:51.851903Z",
   "batch": 0,
   "translator": {
     "provider": "google",
@@ -363414,6 +363414,86 @@
       "source_hash": "sha256:4f835084eaedfd2fd90872229bd78b97f710624c8dd7eb57971dd874661f89c9",
       "translated_at": "2026-12-30T09:03:41.671382Z",
       "dest_path": "content/languages/japanese/skills/grammar/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/japanese/skills/hiragana/_index.md": {
+      "source_hash": "sha256:2a40e11e5dd2d1075954589a51b84bdfe0b3db57f5c3a2b9e8ef30dd704b6bc0",
+      "translated_at": "2026-12-30T09:31:30.596635Z",
+      "dest_path": "content/languages/japanese/skills/hiragana/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/japanese/skills/kanji/_index.md": {
+      "source_hash": "sha256:393cb3f25d01b9cd1a0874aa81864e919cf0d1dfbe6863ecf1bec70cf6a123f8",
+      "translated_at": "2026-12-30T09:31:32.776707Z",
+      "dest_path": "content/languages/japanese/skills/kanji/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/japanese/skills/katakana/_index.md": {
+      "source_hash": "sha256:4098ef989721a96535ccdb43ceb08eca0f43c6b2ec108a52f754859beaca10ef",
+      "translated_at": "2026-12-30T09:31:35.322225Z",
+      "dest_path": "content/languages/japanese/skills/katakana/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/japanese/skills/listening/_index.md": {
+      "source_hash": "sha256:d359d9ff3dc4c3a1dcc826ffd6443e5d4cb6533c5721e51c3da2824a7a1f51b2",
+      "translated_at": "2026-12-30T09:31:37.683298Z",
+      "dest_path": "content/languages/japanese/skills/listening/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/japanese/skills/reading/_index.md": {
+      "source_hash": "sha256:eb0045d0bf58d6fe277eabb9d0886521e7aac44f42dc445f2a6711e9f199526f",
+      "translated_at": "2026-12-30T09:31:40.316204Z",
+      "dest_path": "content/languages/japanese/skills/reading/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/japanese/skills/speaking/_index.md": {
+      "source_hash": "sha256:246b5fbf75f3b7a77355e8e0bf8123e32cb8f91062637631a946d41e0cc085f7",
+      "translated_at": "2026-12-30T09:31:42.974266Z",
+      "dest_path": "content/languages/japanese/skills/speaking/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/japanese/skills/vocabulary/_index.md": {
+      "source_hash": "sha256:e611bdcd55160709b7a34f53fd1c7a7aed0c815569891532a7ef53bcaab85cc6",
+      "translated_at": "2026-12-30T09:31:44.816305Z",
+      "dest_path": "content/languages/japanese/skills/vocabulary/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/japanese/skills/writing/_index.md": {
+      "source_hash": "sha256:31cfda010bd9d4b967db92d8121faa7d1764bc4ee5e5d2e872e032238f2700c9",
+      "translated_at": "2026-12-30T09:31:47.499291Z",
+      "dest_path": "content/languages/japanese/skills/writing/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/japanese/vocabulary/_index.md": {
+      "source_hash": "sha256:29fca6f853f76e9338be1e888a452c1967dacce67902198b6c2ce4aa6848e14f",
+      "translated_at": "2026-12-30T09:31:49.027373Z",
+      "dest_path": "content/languages/japanese/vocabulary/_index.md",
+      "status": "done",
+      "tokens_used": 0,
+      "provider": "google"
+    },
+    "content/en/languages/japanese/vocabulary/frequency/_index.md": {
+      "source_hash": "sha256:99fbf0eb5385dfd452fe1cf99370f08b176e7766d43962537a4a72c6f6b4250a",
+      "translated_at": "2026-12-30T09:31:51.851875Z",
+      "dest_path": "content/languages/japanese/vocabulary/frequency/_index.md",
       "status": "done",
       "tokens_used": 0,
       "provider": "google"
