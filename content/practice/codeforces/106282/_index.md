@@ -1,0 +1,27 @@
+---
+title: "Муниципальный этап ВсОШ по информатике (программирование) 9 класс, Свердловская область, 2025"
+description: "Муниципальный этап ВсОШ по информатике (программирование) 9 класс, Свердловская область, 2025（比赛 106282）的 5 个问题，难度 -。 2/5 解决方案针对示例 I/O 进行了验证。"
+tags: ["codeforces", "competitive-programming"]
+categories: ["algorithms"]
+contest_id: 106282
+contest_type: "Special"
+rating_range: "-"
+n_problems: 5
+n_verified: 2
+total_solve_s: 147
+date: "2026-06-25T07:39:52+07:00"
+weight: 106282
+draft: false
+---
+
+# [Муниципальный этап ВсОШ по информатике (программирование) 9 класс, Свердловская область, 2025](https://codeforces.com/contest/106282)
+
+ 特别| 5 个问题 | 2/5 已验证 | 难度-| 2米27秒
+
+ | ＃| 问题 | 评级 | 标签 | 已接受 | 时间 | ✓ |
+ |---|---|---|---|---|---|---|
+ | [A](A/) | [\u0421\u043e\u0432\u0443\u043d\u044c\u044f \u0438\u0441\u043e\u043b\u0435\u043d\u0438\u044f](https://codeforces.com/problemset/problem/106282/A) | | | | 28 岁 | ✓ |
+ | [B](B/) | [\u0427\u0438\u0441\u043b\u043e\u0432\u044b\u0435 \u0448\u0435\u0441\u0442\u0435\u0440\u0451\u043d\u043a\u0438](https://codeforces.com/problemset/problem/106282/B) | | | | 25 秒 | |
+ | [C](C/) | [\u0413\u043b\u0438\u043d\u044f\u043d\u0430\u044f \u0442\u0430\u0431\u043b\u0438\u0447\u043a\u0430](https://codeforces.com/problemset/problem/106282/C) | | | | 46 秒 | ✓ |
+ | [D](D/) | [\u0412\u0435\u043b\u0438\u043a\u043e\u0435 \u0442\u043e\u0436\u0434\u0435\u0441\u0442\u0432\u043e](https://codeforces.com/problemset/problem/106282/D) | | | | 26 秒 | |
+ | [E](E/) | [\u041c\u043e\u0434\u043d\u0438\u0446\u0430](https://codeforces.com/problemset/problem/106282/E) | | | | 22 秒 | |
